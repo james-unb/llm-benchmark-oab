@@ -25,6 +25,7 @@ class VersoesBase(unittest.TestCase):
         mock.start()
         self.addCleanup(mock.stop)
         self.addCleanup(V.buscar_base_historica.cache_clear)
+        self.addCleanup(V.buscar_avaliador_historico.cache_clear)
         self.git('init', '-q')
         self.git('config', 'core.autocrlf', 'false')
         self.gravar_base('A', 1)
@@ -116,6 +117,73 @@ class VersoesBase(unittest.TestCase):
         j.write_text(json.dumps(c), encoding='utf-8')
         with self.assertRaisesRegex(ValueError, 'Hash incompatível'):
             V.validar(p, self.base)
+
+    def preparar_avaliador_antigo(self, incompatibilidade=False, aprovado=True):
+        atual = Path(A.__file__).read_bytes()
+        # Uma versão distinta, com as mesmas regras de validação por padrão.
+        antigo = atual.replace(b'\r\n', b'\n') + b'\n# versao historica de teste\n'
+        if incompatibilidade:
+            antigo = antigo.replace(b'SEMENTE = 42', b'SEMENTE = 43', 1)
+        caminho = self.raiz / V.CAMINHO_AVALIADOR
+        caminho.write_bytes(antigo)
+        self.git('add', V.CAMINHO_AVALIADOR)
+        self.git('commit', '-qm', 'avaliador antigo')
+        commit = self.git('rev-parse', 'HEAD').decode().strip()
+        caminho.write_bytes(atual)
+        self.git('add', V.CAMINHO_AVALIADOR)
+        self.git('commit', '-qm', 'avaliador atual')
+        if aprovado:
+            mock = patch.object(V, 'AVALIADORES_HISTORICOS_APROVADOS',
+                                frozenset({V.sha256(antigo)}))
+            mock.start()
+            self.addCleanup(mock.stop)
+        return antigo, commit
+
+    def usar_hash_avaliador(self, p, bruto):
+        j = p.with_suffix('.json')
+        c = json.loads(j.read_text(encoding='utf-8'))
+        c['sha256_script'] = V.sha256(bruto)
+        j.write_text(json.dumps(c), encoding='utf-8')
+
+    def test_avaliador_atual_preferido_sem_git(self):
+        with patch.object(V, 'git_local', side_effect=AssertionError('Git desnecessário')):
+            self.assertEqual(V.resolver_avaliador(V.sha256(Path(A.__file__).read_bytes())), 'Local')
+
+    def test_avaliador_historico_aprovado(self):
+        antigo, commit = self.preparar_avaliador_antigo()
+        p = self.resultado('antiga', self.antiga, 'A', 1)
+        self.usar_hash_avaliador(p, antigo)
+        r = V.validar(p, self.base)
+        self.assertEqual((r['acertos'], r['esperadas']), (1, 1))
+        self.assertEqual(r['origem_avaliador'], 'Git: ' + commit)
+        self.assertIn(commit, V.gerar_resumo([{'arquivo': str(p), 'resultado': r}]))
+
+    def test_avaliador_historico_crlf(self):
+        antigo, commit = self.preparar_avaliador_antigo()
+        crlf = antigo.replace(b'\r\n', b'\n').replace(b'\n', b'\r\n')
+        self.assertEqual(V.resolver_avaliador(V.sha256(crlf)), 'Git: ' + commit)
+
+    def test_avaliador_historico_nao_aprovado(self):
+        antigo, _ = self.preparar_avaliador_antigo(aprovado=False)
+        with self.assertRaisesRegex(ValueError, 'não aprovada'):
+            V.resolver_avaliador(V.sha256(antigo))
+
+    def test_avaliador_historico_com_regras_diferentes(self):
+        antigo, _ = self.preparar_avaliador_antigo(incompatibilidade=True)
+        with self.assertRaisesRegex(ValueError, 'regras .* divergem'):
+            V.resolver_avaliador(V.sha256(antigo))
+
+    def test_cobertura_separa_versoes_do_avaliador(self):
+        antigo, commit = self.preparar_avaliador_antigo()
+        p = self.resultado('antiga', self.atual, 'B', 2)
+        self.usar_hash_avaliador(p, antigo)
+        self.resultado('atual', self.atual, 'B', 2)
+        grupos, excluidos = C.consolidar(self.pasta, self.base)
+        self.assertFalse(excluidos)
+        self.assertEqual(len(grupos), 2)
+        self.assertEqual({g['origem_avaliador'] for g in grupos}, {'Local', 'Git: ' + commit})
+        self.assertTrue(all(not C.indicadores(g)['repetidas'] for g in grupos))
+        self.assertIn(commit, C.gerar_relatorio(grupos, excluidos))
 
 
 if __name__ == '__main__':

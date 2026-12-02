@@ -36,7 +36,7 @@ def consolidar(pasta, base):
         try:
             # Rodadas interrompidas podem contribuir para a cobertura, sem
             # alterar a política estrita do validador usado para novos PRs.
-            V.validar(caminho, base, permitir_parcial=True)
+            validacao = V.validar(caminho, base, permitir_parcial=True)
             config = V.ler_config(caminho.with_suffix('.json'))
             id_grupo = identidade(config)
             with caminho.open(encoding='utf-8-sig', newline='') as f:
@@ -49,7 +49,8 @@ def consolidar(pasta, base):
                     raise ValueError('Questões duplicadas na base elegível.')
                 grupos[id_grupo] = {'config': config, 'elegiveis': elegiveis,
                                     'ocorrencias': defaultdict(dict), 'arquivos': [],
-                                    'origem_base': origem_base}
+                                    'origem_base': origem_base,
+                                    'origem_avaliador': validacao['origem_avaliador']}
             grupo = grupos[id_grupo]
             grupo['arquivos'].append(nome)
             for linha in linhas:
@@ -99,7 +100,8 @@ def gerar_relatorio(grupos, excluidos):
             f"Base SHA-256: `{c['sha256_dados']}`  ",
             f"Origem da base: {md(grupo['origem_base'])}  ",
             f"Prompt SHA-256: `{c['sha256_prompt']}`  ",
-            f"Avaliador SHA-256: `{c['sha256_script']}`", '',
+            f"Avaliador SHA-256: `{c['sha256_script']}`  ",
+            f"Origem do avaliador: {md(grupo['origem_avaliador'])}", '',
             f"**Cobertura: {n}/{total} ({n/total:.1%})** | Exames concluídos: {i['concluidos']}/{len(i['por_exame'])} | Arquivos: {len(grupo['arquivos'])}",
             f"Questões pendentes: {total-n} | Questões sobrepostas: {len(repetidas)} | Acurácia observada: {acuracia}", '',
             '| Exame | Respondidas | Elegíveis | Status |', '|---|---:|---:|---|',
