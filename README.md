@@ -193,3 +193,30 @@ python validar_base.py --comparar-ref main --resumo qualidade_base.md
 ```
 
 Use `--pasta` para auditar outra pasta com os três arquivos `questoes_oab.csv`, `questoes_oab.sql` e `questoes_oab.sqlite`. O argumento `--resumo` acrescenta o relatório ao arquivo indicado.
+
+### Comparação entre versões da base
+
+O script `comparar_bases.py` identifica alterações entre duas versões da base de questões disponíveis no histórico Git, sem restaurar arquivos ou executar modelos de linguagem.
+
+A comparação é realizada pela chave composta por número do exame e número da questão, considerando:
+
+- Alterações nos enunciados e nas alternativas A–D;
+- Diferenças exclusivamente relacionadas a espaços em branco;
+- Mudanças de gabarito e de sua fonte;
+- Questões que passaram a ser elegíveis;
+- Questões que deixaram de ser elegíveis;
+- Recomendações de avaliação, reavaliação ou recálculo dos resultados.
+
+Exemplo de execução:
+
+```bash
+python comparar_bases.py --antes 5fdfceec --depois fa69c80 --gabarito preliminar --saida comparacao.csv
+```
+
+Utilize `--gabarito definitivo` para considerar somente questões com gabarito definitivo.
+
+O script apresenta um resumo em JSON no terminal e gera um CSV detalhado das alterações identificadas.
+
+A comparação textual utiliza o conteúdo individual dos campos, independentemente da diferença de comprimento. As recomendações são conservadoras e não representam uma certificação de alterações semânticas, devendo ser complementadas por revisão humana quando necessário.
+
+A execução não realiza chamadas a modelos de linguagem nem modifica a base de dados.
