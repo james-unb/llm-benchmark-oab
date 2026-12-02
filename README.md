@@ -69,6 +69,7 @@ uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --limite 20              # t
 uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M                          # prova inteira
 uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --prova 46 47            # só os exames XLVI e XLVII
 uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --gabarito preliminar    # inclui questões só com preliminar
+uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --questoes reavaliar/questoes_a_reavaliar.csv --gabarito preliminar
 uv run avaliar_oab.py --modelo google/gemma-4-26b-a4b-it --onde openrouter
 ```
 
@@ -76,6 +77,8 @@ uv run avaliar_oab.py --modelo google/gemma-4-26b-a4b-it --onde openrouter
 
 - `definitivo` (padrão): só questões com gabarito definitivo publicado (1.819 questões na base atual).
 - `preliminar`: usa o preliminar onde não há definitivo (3.485 questões, das quais 1.666 com preliminar). A base não registra se a banca manteve o preliminar, então cada linha do resultado traz `fonte_gabarito` (`definitivo` ou `preliminar`) e o resumo mostra quantas usaram o preliminar.
+
+**Rodar só uma lista de questões.** `--questoes ARQUIVO.csv` aceita um CSV com as colunas `numero_exame` e `numero_questao` e roda apenas essas questões; as que não têm gabarito válido na base são avisadas e puladas. A pasta `reavaliar/` traz a lista das 235 questões cujo texto estava cortado na base anterior ao PR #13 (e que, por isso, precisam ser refeitas por quem rodou antes); o resumo da rodada marca como parcial por ser só uma parte da prova, e o arquivo de saída leva o nome da lista.
 
 **Dividir a prova.** Com `--prova`, cada pessoa roda só os exames combinados; cada divisão vai para um arquivo próprio. Exame pedido que não existe na base dá erro com a lista dos disponíveis.
 

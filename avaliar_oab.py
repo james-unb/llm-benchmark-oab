@@ -10,6 +10,7 @@ Exemplos:
     uv run avaliar_oab.py --modelo google/gemma-4-26b-a4b-it --onde openrouter
     uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --prova 46 47
     uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --gabarito preliminar
+    uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --questoes refazer.csv
 """
 import argparse
 import csv
@@ -114,10 +115,16 @@ def ler_letra(texto):
     return m.group(1) if m else ""
 
 
+def ler_lista_de_questoes(caminho):
+    with open(caminho, encoding="utf-8-sig", newline="") as f:
+        return {(r["numero_exame"].strip(), r["numero_questao"].strip()) for r in csv.DictReader(f)}
+
+
 def nome_saida(a):
     if a.saida:
         return Path(a.saida)
     sufixo = "_prova" + "-".join(a.prova) if a.prova else ""
+    sufixo += "_lista-" + Path(a.questoes).stem if a.questoes else ""
     sufixo += "" if a.gabarito == "definitivo" else "_gabarito-preliminar"
     return PASTA_RESULTADOS / ("resultados_" + re.sub(r"[^\w.-]", "_", a.modelo) + sufixo + ".csv")
 
@@ -144,6 +151,8 @@ def main(argv=None):
     p.add_argument("--onde", choices=["ollama", "openrouter"], default="ollama")
     p.add_argument("--limite", type=int, help="quantas questões rodar (vazio = todas)")
     p.add_argument("--prova", nargs="+", help="só estes exames, pelo numero_exame (ex.: --prova 46 47)")
+    p.add_argument("--questoes", help="CSV com as colunas numero_exame,numero_questao: roda só essas questões "
+                                      "(as que não tiverem gabarito válido na base são avisadas e puladas)")
     p.add_argument("--gabarito", choices=["definitivo", "preliminar"], default="definitivo",
                    help="definitivo: só questões com gabarito definitivo (padrão); "
                         "preliminar: usa o preliminar onde falta o definitivo, marcado no resultado")
@@ -164,13 +173,19 @@ def main(argv=None):
             p.error(f"exame(s) sem questões válidas nesta base: {', '.join(faltam)}. "
                     f"Disponíveis: {', '.join(sorted(existentes, key=lambda s: (len(s), s)))}")
         questoes = [q for q in questoes if q["numero_exame"] in a.prova]
+    if a.questoes:
+        pedidas = ler_lista_de_questoes(a.questoes)
+        questoes = [q for q in questoes if (q["numero_exame"], q["numero_questao"]) in pedidas]
+        if len(questoes) < len(pedidas):
+            print(f"Aviso: {len(pedidas) - len(questoes)} das {len(pedidas)} questões da lista não entram "
+                  f"(sem gabarito {a.gabarito} ou fora da prova escolhida) e foram puladas.")
     total_selecao = len(questoes)
     questoes = questoes[: a.limite]
 
     saida = nome_saida(a)
     saida.parent.mkdir(parents=True, exist_ok=True)
     config = {"modelo": a.modelo, "onde": a.onde, "temperatura": a.temperatura, "max_tokens": a.max_tokens,
-              "gabarito": a.gabarito, "prova": a.prova, "limite": a.limite, "dados": a.dados,
+              "gabarito": a.gabarito, "prova": a.prova, "questoes": a.questoes, "limite": a.limite, "dados": a.dados,
               "sha256_dados": sha_dados, "sha256_prompt": sha256(PROMPT.encode()), "semente": SEMENTE,
               "sha256_script": sha256(Path(__file__).read_bytes())}
     conferir_retomada(saida, config)

@@ -145,6 +145,16 @@ class Validacao(unittest.TestCase):
                 contextlib.redirect_stderr(io.StringIO()):
             rodar(["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv"), "--prova", "99"])
 
+    def test_lista_de_questoes_roda_so_as_pedidas_e_avisa_as_puladas(self):
+        with tempfile.TemporaryDirectory() as t:
+            lista = Path(t) / "lista.csv"
+            lista.write_text("numero_exame,numero_questao\n46,2\n47,1\n", encoding="utf-8")  # 47/1 só tem preliminar
+            texto = rodar(["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv"),
+                           "--questoes", str(lista)])
+            linhas = ler_csv(Path(t) / "r.csv")
+        self.assertEqual([(x["numero_exame"], x["numero_questao"]) for x in linhas], [("46", "2")])
+        self.assertIn("1 das 2 questões da lista não entram", texto)
+
     def test_limite_zero(self):
         with tempfile.TemporaryDirectory() as t, self.assertRaises(SystemExit), \
                 contextlib.redirect_stderr(io.StringIO()):
