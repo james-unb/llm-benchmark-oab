@@ -17,9 +17,13 @@ from functools import lru_cache
 from pathlib import Path
 
 import avaliar_oab as A
+import selecao_questoes as S
 
 RAIZ = Path(__file__).resolve().parent
 LETRAS = set("ABCD")
+# Parâmetros do protocolo, independentes dos filtros que travam uma retomada.
+CONFIG_PROTOCOLO = ("modelo", "onde", "temperatura", "max_tokens", "gabarito",
+                    "sha256_dados", "sha256_prompt", "sha256_script", "semente")
 
 
 def sha256(bruto):
@@ -184,7 +188,7 @@ def ler_config(caminho):
     c = json.loads(caminho.read_text(encoding="utf-8"))
     if not isinstance(c, dict):
         raise ValueError("O JSON deve ser um objeto.")
-    campos = set(A.CONFIG_QUE_TRAVA) | {"prova", "limite", "dados"}
+    campos = set(CONFIG_PROTOCOLO) | {"prova", "limite", "dados"}
     if campos - c.keys():
         raise ValueError(f"Campos ausentes no JSON: {sorted(campos - c.keys())}")
     for k in ("sha256_dados", "sha256_script", "sha256_prompt"):
@@ -210,6 +214,7 @@ def ler_config(caminho):
             or any(not isinstance(x, str) or not x for x in provas)
             or len(provas) != len(set(provas))):
         raise ValueError("Seleção de provas inválida.")
+    S.ler_selecao(c)
     return c
 
 
@@ -231,6 +236,8 @@ def validar(caminho, base, permitir_parcial=False):
         if faltam:
             raise ValueError(f"Provas sem questões elegíveis: {sorted(faltam)}")
         selecionadas = [q for q in selecionadas if q["numero_exame"] in c["prova"]]
+    pedidas = S.ler_selecao(c)
+    selecionadas, puladas = S.filtrar_lista(selecionadas, pedidas)
     selecionadas = selecionadas[:c["limite"]]
     esperadas = {chave(q): q for q in selecionadas}
     if not esperadas or len(esperadas) != len(selecionadas):
@@ -291,7 +298,10 @@ def validar(caminho, base, permitir_parcial=False):
             "acuracia": acertos / n, "sem_letra": invalidas,
             "tempo_medio": sum(tempos) / n, "parcial": bool(ausentes),
             "modelo": c["modelo"], "provas": c["prova"], "gabarito": c["gabarito"],
-            "origem_base": origem_base, "origem_avaliador": origem_avaliador}
+            "origem_base": origem_base, "origem_avaliador": origem_avaliador,
+            "selecao_por_lista": pedidas is not None,
+            "questoes_solicitadas": len(pedidas) if pedidas is not None else None,
+            "questoes_puladas": puladas}
 
 
 def texto_md(valor):
@@ -326,6 +336,9 @@ def gerar_resumo(registros):
             continue
         r = item["resultado"]
         provas = ", ".join(r["provas"]) if r["provas"] is not None else "Todas"
+        if r.get("selecao_por_lista"):
+            provas += (f" (lista: {r['questoes_solicitadas']} solicitadas, "
+                       f"{r['questoes_puladas']} puladas antes do limite)")
         status = "PARCIAL" if r["parcial"] else "OK"
         linhas.append(
             f"| {nome} | {texto_md(r['modelo'])} | {texto_md(provas)} | "
@@ -380,6 +393,10 @@ def main(argv=None):
                   f"{r['acertos']} acertos | {r['acuracia']:.1%} | "
                   f"{r['sem_letra']} sem letra | {r['tempo_medio']:.2f} s/questão | "
                   f"Base: {r['origem_base']} | Avaliador: {r['origem_avaliador']}")
+            if r["selecao_por_lista"]:
+                print(f"Seleção por lista: {r['questoes_solicitadas']} solicitadas; "
+                      f"{r['questoes_puladas']} puladas antes do limite. "
+                      "Acurácia referente à seleção, não necessariamente à base inteira.")
         except (OSError, ValueError, KeyError, TypeError, csv.Error) as e:
             falhou = True
             registros.append({"arquivo": str(caminho), "erro": str(e)})
