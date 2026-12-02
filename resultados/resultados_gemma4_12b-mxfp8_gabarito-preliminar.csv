@@ -1,0 +1,3534 @@
+numero_exame,numero_questao,materia,gabarito,fonte_gabarito,resposta_modelo,acertou,segundos,texto_bruto
+47,24,Direito Financeiro,C,definitivo,C,1,0.2,C
+10,1,,B,definitivo,B,1,0.17,B
+46,41,Direito Civil,A,definitivo,A,1,0.22,A
+44,37,Direito Civil,D,definitivo,B,0,0.18,B
+29,73,Direito do Trabalho,C,preliminar,C,1,0.2,C
+4,42,,A,preliminar,A,1,0.18,A
+29,68,Processo Penal,C,preliminar,C,1,0.29,C
+28,71,Direito do Trabalho,C,preliminar,C,1,0.06,C
+34,29,Direito Tributário,C,preliminar,C,1,0.06,C
+45,78,Processo do Trabalho,B,definitivo,B,1,0.06,B
+19,18,Direitos Humanos,B,definitivo,B,1,0.06,B
+10,20,,D,definitivo,D,1,0.06,D
+18,62,Direito Penal,D,definitivo,C,0,0.06,C
+39,72,Direito do Trabalho,B,definitivo,B,1,0.06,B
+13,36,,C,preliminar,C,1,0.06,C
+11,66,,C,preliminar,C,1,0.06,C
+16,53,Processo Civil,D,definitivo,D,1,0.06,D
+47,36,Direito Ambiental,D,definitivo,D,1,0.06,D
+40,50,Direito Empresarial,C,definitivo,C,1,0.06,C
+9,15,,D,preliminar,D,1,0.09,D)
+43,32,Direito Administrativo,A,definitivo,A,1,0.18,A
+26,7,Ética Profissional,B,preliminar,B,1,0.16,B
+39,38,Direito Civil,D,definitivo,D,1,0.26,D
+10,26,,D,definitivo,D,1,0.16,D)
+43,14,Direito Constitucional,A,definitivo,A,1,0.23,A
+41,74,Direito do Trabalho,C,definitivo,C,1,0.2,C
+14,44,,A,preliminar,D,0,0.27,D
+8,27,,D,definitivo,D,1,0.34,D
+28,64,Processo Penal,B,preliminar,B,1,0.27,B
+46,1,Ética Profissional,C,definitivo,C,1,0.27,C
+5,72,,C,preliminar,C,1,0.44,C
+5,79,,A,preliminar,B,0,0.23,B
+37,4,Ética Profissional,D,definitivo,D,1,0.27,D
+26,3,Ética Profissional,B,preliminar,D,0,0.28,D
+14,42,,A,preliminar,A,1,0.19,A
+31,33,Direito Administrativo,D,preliminar,D,1,0.19,D
+36,78,Processo do Trabalho,B,definitivo,B,1,0.23,B
+27,46,Direito do Consumidor,D,preliminar,D,1,0.23,D
+33,77,Processo do Trabalho,D,definitivo,D,1,0.2,D)
+10,21,,A,definitivo,A,1,0.22,A
+26,14,Direito Constitucional,B,preliminar,B,1,0.31,B
+24,7,Ética Profissional,A,preliminar,D,0,0.2,D
+22,18,Direitos Humanos,B,definitivo,B,1,0.27,B
+6,6,,D,preliminar,D,1,0.19,D)
+34,31,Direito Administrativo,A,preliminar,C,0,0.23,C
+33,33,Direito Administrativo,B,definitivo,B,1,0.29,B
+16,43,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.39,D
+5,28,,B,preliminar,B,1,0.13,B
+14,38,,C,preliminar,C,1,0.23,C
+20,68,Processo Penal,B,definitivo,B,1,0.16,B
+42,16,Direito Constitucional,D,definitivo,D,1,0.25,D)
+21,55,Processo Civil,B,preliminar,B,1,0.24,B
+20,44,Estatuto da Criança e do Adolescente,C,definitivo,C,1,0.39,C
+19,8,Ética Profissional,D,definitivo,D,1,0.31,D
+30,34,Direito Administrativo,B,preliminar,B,1,0.15,B
+40,51,Processo Civil,B,definitivo,B,1,0.27,B
+7,39,,D,preliminar,B,0,0.66,B
+14,68,,A,preliminar,A,1,0.34,A
+8,77,,C,definitivo,C,1,0.15,C
+46,24,Direito Financeiro,C,definitivo,C,1,0.19,C
+37,44,Estatuto da Criança e do Adolescente,D,definitivo,C,0,0.34,C
+12,47,,B,preliminar,B,1,0.36,B
+43,44,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.24,D
+29,34,Direito Administrativo,A,preliminar,A,1,0.22,A
+46,65,Processo Penal,D,definitivo,D,1,0.23,D
+15,47,,B,definitivo,B,1,0.31,B
+11,69,,B,preliminar,B,1,0.27,B
+20,47,Direito Empresarial,C,definitivo,C,1,0.35,C
+4,6,,A,preliminar,B,0,0.16,B
+6,75,,C,preliminar,C,1,0.16,C
+20,37,Direito Civil,A,definitivo,A,1,0.25,A)
+28,12,Direito Constitucional,B,preliminar,B,1,0.31,B
+29,70,Direito Previdenciário,C,preliminar,C,1,0.25,C
+10,32,,B,definitivo,B,1,0.22,B
+33,73,Direito do Trabalho,A,definitivo,A,1,0.23,A
+16,54,Processo Civil,D,definitivo,D,1,0.33,D
+8,37,,A,definitivo,A,1,0.29,A
+13,80,,B,preliminar,B,1,0.19,B
+19,58,Direito Penal,B,definitivo,B,1,0.24,B
+28,66,Processo Penal,D,preliminar,D,1,0.32,D
+16,52,Processo Civil,B,definitivo,B,1,0.24,B
+45,54,Processo Civil,A,definitivo,A,1,0.24,A
+29,69,Direito Previdenciário,A,preliminar,A,1,0.31,A
+12,59,,C,preliminar,C,1,0.2,C
+44,7,Ética Profissional,C,definitivo,C,1,0.32,C
+29,24,Direito Financeiro,B,preliminar,B,1,0.21,B
+21,74,Direito do Trabalho,A,preliminar,A,1,0.2,A
+24,12,Direito Constitucional,B,preliminar,B,1,0.2,B
+20,6,Ética Profissional,B,definitivo,B,1,0.16,B
+20,57,Direito Penal,C,definitivo,C,1,0.29,C
+18,10,Filosofia do Direito,C,definitivo,B,0,0.38,B
+13,73,,C,preliminar,C,1,0.21,C
+23,73,Direito do Trabalho,C,definitivo,C,1,0.2,C
+11,65,,D,preliminar,D,1,0.24,D
+39,33,Direito Administrativo,C,definitivo,B,0,0.31,B
+34,77,Processo do Trabalho,D,preliminar,D,1,0.31,D)
+8,42,,D,definitivo,D,1,0.73,D
+40,33,Direito Administrativo,D,definitivo,D,1,0.22,D
+16,1,Ética Profissional,D,definitivo,D,1,0.22,D)
+10,29,,D,definitivo,D,1,0.19,D)
+19,9,Filosofia do Direito,A,definitivo,B,0,0.3,B
+18,24,Direito Financeiro,C,definitivo,A,0,0.17,A
+27,55,Processo Civil,A,preliminar,A,1,0.25,A
+10,73,,A,definitivo,B,0,0.17,B
+30,67,Processo Penal,B,preliminar,B,1,0.34,B
+46,75,Direito do Trabalho,C,definitivo,C,1,0.32,C
+44,42,Direito Civil,B,definitivo,B,1,0.29,B
+42,72,Direito do Trabalho,C,definitivo,C,1,0.22,C
+40,64,Processo Penal,C,definitivo,C,1,0.21,C
+30,7,Ética Profissional,A,preliminar,A,1,0.36,A
+46,15,Direito Constitucional,C,definitivo,C,1,0.28,C
+6,44,,B,preliminar,B,1,0.2,B
+41,75,Direito do Trabalho,B,definitivo,C,0,0.2,C
+16,76,Processo do Trabalho,C,definitivo,C,1,0.23,C
+46,32,Direito Administrativo,B,definitivo,B,1,0.3,B
+35,80,Processo do Trabalho,C,preliminar,B,0,0.33,B
+23,66,Processo Penal,B,definitivo,C,0,0.22,C
+23,11,Direito Constitucional,D,definitivo,D,1,0.3,D
+46,16,Direito Constitucional,D,definitivo,A,0,0.25,A
+24,51,Processo Civil,B,preliminar,A,0,0.25,A
+33,15,Direito Constitucional,C,definitivo,C,1,0.25,C
+26,32,Direito Administrativo,D,preliminar,D,1,0.25,D
+45,72,Direito do Trabalho,D,definitivo,A,0,0.3,A
+43,62,Direito Penal,C,definitivo,C,1,0.17,C
+18,69,Direito Previdenciário,C,definitivo,D,0,0.29,D)
+38,75,Direito do Trabalho,B,definitivo,B,1,0.32,B
+46,46,Direito do Consumidor,D,definitivo,D,1,0.37,D
+33,54,Processo Civil,B,definitivo,B,1,0.26,B
+22,20,Direito Eleitoral,D,definitivo,D,1,0.41,D
+29,52,Processo Civil,B,preliminar,B,1,0.24,B
+16,26,Direito Tributário,A,definitivo,D,0,0.21,D
+17,16,Direito Constitucional,B,definitivo,B,1,0.23,B
+18,4,Ética Profissional,B,definitivo,A,0,0.22,A
+13,33,,C,preliminar,C,1,0.18,C
+14,75,,C,preliminar,C,1,0.24,C
+36,36,Direito Ambiental,C,definitivo,C,1,0.32,C
+33,32,Direito Administrativo,A,definitivo,A,1,0.25,A
+13,18,,B,preliminar,B,1,0.18,B
+9,57,,B,preliminar,A,0,0.25,A
+17,72,Direito do Trabalho,B,definitivo,B,1,0.21,B
+5,17,,B,preliminar,B,1,0.31,B
+23,56,Processo Civil,B,definitivo,A,0,0.26,A
+33,7,Ética Profissional,A,definitivo,B,0,0.24,B
+21,41,Direito Civil,C,preliminar,D,0,0.22,D
+41,16,Direito Constitucional,A,definitivo,A,1,0.25,A
+42,10,Filosofia do Direito,A,definitivo,A,1,0.3,A
+32,12,Direito Constitucional,C,preliminar,C,1,0.36,C
+31,65,Processo Penal,B,preliminar,A,0,0.33,A
+19,13,Direito Constitucional,B,definitivo,B,1,0.24,B
+17,7,Ética Profissional,B,definitivo,B,1,0.13,B
+10,31,,A,definitivo,A,1,0.23,A
+25,54,Processo Civil,C,preliminar,C,1,0.4,C
+17,22,Direito Internacional,A,definitivo,A,1,0.35,A
+26,29,Direito Tributário,B,preliminar,B,1,0.36,B
+28,23,Direito Financeiro,A,preliminar,A,1,0.34,A
+42,54,Processo Civil,B,definitivo,B,1,0.21,B
+35,43,Estatuto da Criança e do Adolescente,A,preliminar,A,1,0.24,A
+17,32,Direito Administrativo,A,definitivo,A,1,0.25,A
+16,49,Direito Empresarial,C,definitivo,A,0,0.3,A
+20,35,Direito Ambiental,C,definitivo,C,1,0.26,C
+14,15,,B,preliminar,C,0,0.23,C
+24,45,Direito do Consumidor,A,preliminar,A,1,0.39,A
+37,68,Processo Penal,C,definitivo,B,0,0.3,B
+17,46,Direito do Consumidor,B,definitivo,B,1,0.38,B
+4,11,,A,preliminar,B,0,0.16,B
+35,17,Direitos Humanos,B,preliminar,B,1,0.22,B
+16,68,Processo Penal,C,definitivo,C,1,0.21,C
+33,17,Direitos Humanos,D,definitivo,D,1,0.27,D
+20,32,Direito Administrativo,A,definitivo,A,1,0.31,A
+11,46,,D,preliminar,D,1,0.28,D)
+15,1,,C,definitivo,C,1,0.27,C
+34,1,Ética Profissional,B,preliminar,B,1,0.27,B
+27,45,Direito do Consumidor,A,preliminar,A,1,0.3,A
+39,73,Direito do Trabalho,B,definitivo,C,0,0.34,C
+47,69,Direito Previdenciário,B,definitivo,B,1,0.23,B
+9,10,,B,preliminar,B,1,0.31,B
+31,78,Processo do Trabalho,C,preliminar,C,1,0.39,C
+46,49,Direito Empresarial,C,definitivo,C,1,0.39,C
+24,42,Direito Civil,C,preliminar,C,1,0.23,C
+29,42,Direito Civil,A,preliminar,A,1,0.22,A
+20,79,Processo do Trabalho,A,definitivo,B,0,0.25,B
+37,32,Direito Administrativo,D,definitivo,B,0,0.26,B
+4,67,,A,preliminar,D,0,0.21,D
+12,79,,D,preliminar,D,1,0.24,D
+13,31,,C,preliminar,C,1,0.28,C
+36,72,Direito do Trabalho,C,definitivo,C,1,0.37,C
+46,29,Direito Tributário,D,definitivo,A,0,0.28,A
+5,50,,A,preliminar,A,1,0.2,A
+13,48,,B,preliminar,B,1,0.24,B
+5,59,,C,preliminar,C,1,0.2,C
+31,36,Direito Ambiental,C,preliminar,C,1,0.26,C
+35,32,Direito Administrativo,B,preliminar,B,1,0.45,B
+7,2,,B,preliminar,B,1,0.42,B
+43,76,Processo do Trabalho,C,definitivo,D,0,0.35,D
+10,8,,B,definitivo,B,1,0.19,B
+34,48,Direito Empresarial,C,preliminar,C,1,0.4,C
+44,47,Direito Empresarial,C,definitivo,C,1,0.29,C
+20,40,Direito Civil,D,definitivo,D,1,0.44,D
+27,8,Ética Profissional,A,preliminar,A,1,0.37,A
+24,69,Direito Previdenciário,A,preliminar,A,1,0.26,A
+36,35,Direito Ambiental,D,definitivo,D,1,0.37,D
+32,23,Direito Financeiro,C,preliminar,D,0,0.28,D
+36,27,Direito Tributário,D,definitivo,D,1,0.29,D
+19,66,Processo Penal,A,definitivo,A,1,0.32,A
+25,72,Direito do Trabalho,B,preliminar,B,1,0.45,B
+22,54,Processo Civil,B,definitivo,B,1,0.46,B
+46,11,Direito Constitucional,C,definitivo,C,1,0.36,C
+28,57,Direito Penal,A,preliminar,A,1,0.26,A
+30,75,Direito do Trabalho,A,preliminar,A,1,0.26,A
+28,40,Direito Civil,D,preliminar,D,1,0.27,D
+14,80,,B,preliminar,C,0,0.38,C
+47,30,Direito Administrativo,C,definitivo,C,1,0.5,C
+5,42,,D,preliminar,D,1,0.25,D)
+21,51,Processo Civil,D,preliminar,D,1,0.37,D)
+38,58,Direito Penal,B,definitivo,C,0,0.3,C
+36,77,Processo do Trabalho,A,definitivo,B,0,0.24,B
+21,59,Direito Penal,A,preliminar,A,1,0.28,A
+5,67,,C,preliminar,C,1,0.21,C
+12,6,,D,preliminar,D,1,0.31,D)
+21,29,Direito Tributário,B,preliminar,B,1,0.22,B
+37,77,Processo do Trabalho,B,definitivo,B,1,0.33,B
+36,17,Direitos Humanos,A,definitivo,A,1,0.42,A
+47,5,Ética Profissional,C,definitivo,A,0,0.42,A
+47,8,Ética Profissional,B,definitivo,B,1,0.33,B
+44,79,Processo do Trabalho,B,definitivo,A,0,0.43,A
+27,16,Direito Constitucional,D,preliminar,A,0,0.48,A
+6,76,,A,preliminar,D,0,0.19,D
+16,74,Direito do Trabalho,C,definitivo,C,1,0.31,C
+11,2,,B,preliminar,B,1,0.48,B
+27,26,Direito Tributário,A,preliminar,B,0,0.26,B
+39,35,Direito Ambiental,B,definitivo,B,1,0.22,B
+31,61,Direito Penal,C,preliminar,C,1,0.41,C
+37,42,Direito Civil,B,definitivo,A,0,0.35,A
+9,70,,B,preliminar,B,1,0.17,B
+19,61,Direito Penal,D,definitivo,D,1,0.26,D
+35,24,Direito Financeiro,C,preliminar,C,1,0.36,C
+24,31,Direito Administrativo,C,preliminar,C,1,0.42,C
+41,52,Processo Civil,D,definitivo,D,1,0.41,D
+42,29,Direito Tributário,C,definitivo,,0,8.68,"A alternativa correta não está explicitamente listada entre as opções fornecidas como uma resposta juridicamente perfeita (pois a questão parece ter um erro de formulação ou falta de alternativa correta no enunciado padrão), mas analisando a lógica do Direito Tributário e a estrutura da questão:
+
+Nenhuma das alternativas (A, B, C, D) está tecnicamente correta perante o ordenamento jurídico brasileiro. No entanto, se for necessário escolher a que mais se aproxima de uma interpretação de ""garantias"", a questão costuma ser anulada ou possui erro de digitação.
+
+**Contudo, se esta for uma questão de simulado onde se espera que o aluno identifique que a isenção NÃO é cláusula pétrea e PODE ser revogada por lei ordinária (respeitando a anterioridade), a resposta correta deveria ser que a lei é válida.**
+
+Como você pediu apenas a letra e a questão apresenta um erro de formulação (pois a isenção não é cláusula pétrea e a lei respeitou a anterioridade nonagesimal e anual), não há alternativa correta.
+
+Se você precisa de uma letra para um sistema que exige preenchimento:
+**Não há alternativa correta.**"
+26,37,Direito Civil,C,preliminar,C,1,0.35,C
+26,74,Direito do Trabalho,B,preliminar,A,0,0.34,A
+36,75,Direito do Trabalho,A,definitivo,A,1,0.4,A
+20,59,Direito Penal,B,definitivo,B,1,0.27,B
+28,26,Direito Tributário,B,preliminar,B,1,0.5,B
+10,37,,B,definitivo,B,1,0.5,B
+26,8,Ética Profissional,C,preliminar,D,0,0.5,D
+5,60,,A,preliminar,A,1,0.26,A
+28,49,Direito Empresarial,B,preliminar,B,1,0.21,B
+6,55,,D,preliminar,D,1,0.3,D
+10,22,,C,definitivo,C,1,0.32,C
+26,58,Direito Penal,D,preliminar,B,0,0.45,B
+35,25,Direito Tributário,C,preliminar,C,1,0.38,C
+32,63,Processo Penal,A,preliminar,C,0,0.51,C
+28,29,Direito Tributário,A,preliminar,A,1,0.32,A
+9,44,,A,preliminar,C,0,0.32,C
+32,78,Processo do Trabalho,B,preliminar,B,1,0.24,B
+19,47,Direito Empresarial,C,definitivo,C,1,0.35,C
+26,35,Direito Ambiental,C,preliminar,C,1,0.22,C
+5,30,,A,preliminar,A,1,0.18,A
+23,2,Ética Profissional,C,definitivo,C,1,0.29,C
+8,23,,A,definitivo,A,1,0.49,A
+18,15,Direito Constitucional,C,definitivo,A,0,0.32,A
+30,59,Direito Penal,B,preliminar,D,0,0.33,D
+19,54,Processo Civil,B,definitivo,B,1,0.44,B
+26,15,Direito Constitucional,C,preliminar,C,1,0.28,C
+18,33,Direito Administrativo,B,definitivo,B,1,0.21,B
+37,8,Ética Profissional,A,definitivo,C,0,0.23,C
+26,60,Direito Penal,A,preliminar,A,1,0.33,A
+47,76,Processo do Trabalho,A,definitivo,A,1,0.39,A
+10,6,,B,definitivo,B,1,0.24,B
+33,19,Direito Eleitoral,C,definitivo,C,1,0.38,C
+14,14,,A,preliminar,C,0,0.4,C
+28,44,Estatuto da Criança e do Adolescente,D,preliminar,D,1,0.43,D
+12,45,,C,preliminar,C,1,0.23,C
+30,57,Direito Penal,B,preliminar,C,0,0.37,C
+43,35,Direito Ambiental,D,definitivo,D,1,0.36,D
+39,30,Direito Administrativo,D,definitivo,D,1,0.54,D
+41,19,Direito Eleitoral,C,definitivo,C,1,0.3,C
+10,56,,C,definitivo,C,1,0.43,C
+14,58,,A,preliminar,D,0,0.42,D
+35,15,Direito Constitucional,C,preliminar,A,0,0.35,A)
+44,32,Direito Administrativo,A,definitivo,A,1,0.62,A
+10,19,,B,definitivo,B,1,0.46,B
+29,26,Direito Tributário,C,preliminar,C,1,0.31,C
+6,68,,C,preliminar,C,1,0.4,C
+13,20,,D,preliminar,D,1,0.39,D
+38,64,Processo Penal,C,definitivo,D,0,0.39,D)
+22,75,Direito do Trabalho,D,definitivo,D,1,0.34,D
+25,62,Direito Penal,D,preliminar,B,0,0.46,B
+6,9,,D,preliminar,D,1,0.32,D)
+6,3,,B,preliminar,B,1,0.27,B
+27,76,Processo do Trabalho,B,preliminar,B,1,0.46,B
+32,44,Estatuto da Criança e do Adolescente,C,preliminar,C,1,0.58,C
+15,15,,D,definitivo,D,1,0.27,D)
+40,63,Processo Penal,C,definitivo,D,0,0.39,D
+28,62,Direito Penal,C,preliminar,D,0,0.4,D
+14,23,,A,preliminar,A,1,0.26,A
+27,59,Direito Penal,B,preliminar,B,1,0.48,B
+30,1,Ética Profissional,C,preliminar,B,0,0.38,B
+4,28,,A,preliminar,A,1,0.19,A
+10,36,,A,definitivo,A,1,0.25,A
+14,2,,B,preliminar,B,1,0.2,B
+36,67,Processo Penal,D,definitivo,D,1,0.7,D
+32,19,Direito Eleitoral,A,preliminar,A,1,0.39,A
+23,29,Direito Tributário,A,definitivo,A,1,0.26,A
+34,61,Direito Penal,A,preliminar,A,1,0.31,A
+20,8,Ética Profissional,D,definitivo,D,1,0.42,D
+35,21,Direito Internacional,C,preliminar,C,1,0.26,C
+22,11,Direito Constitucional,A,definitivo,A,1,0.25,A
+41,77,Processo do Trabalho,D,definitivo,D,1,0.34,D)
+18,2,Ética Profissional,D,definitivo,D,1,0.48,D
+8,2,,C,definitivo,C,1,0.72,C
+43,38,Direito Civil,A,definitivo,A,1,0.35,A)
+42,19,Direito Eleitoral,B,definitivo,C,0,0.29,C
+12,42,,C,preliminar,B,0,0.31,B
+28,72,Direito do Trabalho,C,preliminar,C,1,0.27,C
+40,10,Filosofia do Direito,C,definitivo,C,1,0.19,C
+38,51,Processo Civil,B,definitivo,C,0,0.31,C
+40,73,Direito do Trabalho,C,definitivo,C,1,0.25,C
+25,2,Ética Profissional,D,preliminar,B,0,0.22,B
+42,2,Ética Profissional,B,definitivo,A,0,0.26,A
+14,61,,A,preliminar,A,1,0.29,A)
+44,61,Direito Penal,D,definitivo,D,1,0.24,D)
+15,50,,B,definitivo,B,1,0.29,B
+28,45,Direito do Consumidor,B,preliminar,D,0,0.46,D
+12,1,,D,preliminar,D,1,0.41,D
+42,14,Direito Constitucional,A,definitivo,A,1,0.36,A
+37,41,Direito Civil,B,definitivo,B,1,0.4,B
+9,8,,B,preliminar,B,1,0.18,B
+40,79,Processo do Trabalho,B,definitivo,C,0,0.29,C
+47,15,Direito Constitucional,C,definitivo,A,0,0.4,A
+40,75,Direito do Trabalho,D,definitivo,D,1,0.36,D)
+46,61,Direito Penal,B,definitivo,B,1,0.27,B
+7,57,,C,preliminar,C,1,0.91,C
+29,79,Processo do Trabalho,B,preliminar,B,1,0.37,B
+23,65,Processo Penal,D,definitivo,B,0,0.43,B
+20,48,Direito Empresarial,D,definitivo,A,0,0.27,A
+27,68,Processo Penal,B,preliminar,B,1,0.43,B
+30,73,Direito do Trabalho,A,preliminar,A,1,0.26,A
+12,11,,B,preliminar,B,1,0.36,B
+9,66,,A,preliminar,B,0,0.19,B
+40,28,Direito Tributário,D,definitivo,D,1,0.24,D
+11,76,,C,preliminar,C,1,0.27,C
+23,36,Direito Ambiental,C,definitivo,B,0,0.32,B
+7,25,,D,preliminar,C,0,0.91,C
+5,34,,C,preliminar,C,1,0.64,C
+35,31,Direito Administrativo,A,preliminar,A,1,0.44,A
+43,36,Direito Ambiental,B,definitivo,B,1,0.47,B
+19,15,Direito Constitucional,A,definitivo,B,0,0.35,B
+34,63,Processo Penal,C,preliminar,B,0,0.28,B
+17,59,Direito Penal,D,definitivo,D,1,0.31,D)
+23,31,Direito Administrativo,A,definitivo,D,0,0.31,D)
+7,37,,C,preliminar,C,1,0.75,C
+36,18,Direitos Humanos,A,definitivo,A,1,0.35,A
+20,5,Ética Profissional,C,definitivo,B,0,0.21,B
+13,8,,B,preliminar,B,1,0.22,B
+4,58,,D,preliminar,A,0,0.27,A
+12,56,,C,preliminar,C,1,0.32,C
+11,62,,D,preliminar,A,0,0.33,A
+40,12,Direito Constitucional,D,definitivo,D,1,0.29,D
+28,24,Direito Financeiro,A,preliminar,A,1,0.38,A
+16,51,Processo Civil,C,definitivo,C,1,0.31,C
+8,46,,C,definitivo,C,1,0.74,C
+13,13,,D,preliminar,D,1,0.22,D)
+14,47,,C,preliminar,C,1,0.27,C
+37,67,Processo Penal,A,definitivo,A,1,0.26,A
+28,17,Direitos Humanos,A,preliminar,A,1,0.42,A
+20,29,Direito Tributário,C,definitivo,C,1,0.23,C
+21,12,Direito Constitucional,D,preliminar,D,1,0.47,D
+24,50,Direito Empresarial,B,preliminar,B,1,0.35,B
+37,50,Direito Empresarial,C,definitivo,C,1,0.27,C
+23,18,Direitos Humanos,D,definitivo,D,1,0.38,D
+13,27,,D,preliminar,D,1,0.34,D)
+41,35,Direito Ambiental,C,definitivo,C,1,0.45,C
+11,45,,A,preliminar,B,0,0.19,B
+39,62,Direito Penal,A,definitivo,A,1,0.32,A
+43,9,Filosofia do Direito,B,definitivo,B,1,0.37,B
+15,57,,D,definitivo,D,1,0.47,D
+24,37,Direito Civil,D,preliminar,D,1,0.34,D)
+47,1,Ética Profissional,A,definitivo,A,1,0.42,A
+4,24,,A,preliminar,B,0,0.2,B
+39,31,Direito Administrativo,A,definitivo,A,1,0.32,A
+37,35,Direito Ambiental,C,definitivo,C,1,0.4,C
+44,4,Ética Profissional,A,definitivo,A,1,0.37,A
+29,33,Direito Administrativo,B,preliminar,B,1,0.33,B
+24,79,Processo do Trabalho,D,preliminar,D,1,0.41,D
+43,39,Direito Civil,B,definitivo,B,1,0.29,B
+8,61,,A,definitivo,B,0,1.14,B
+46,69,Direito Previdenciário,B,definitivo,B,1,0.22,B
+19,17,Direitos Humanos,D,definitivo,D,1,0.28,D
+7,53,,B,preliminar,B,1,0.3,B
+15,17,,D,definitivo,D,1,0.3,D
+37,12,Direito Constitucional,B,definitivo,B,1,0.42,B
+43,26,Direito Tributário,B,definitivo,B,1,0.31,B
+26,47,Direito Empresarial,A,preliminar,A,1,0.27,A)
+39,64,Processo Penal,C,definitivo,C,1,0.28,C
+38,67,Processo Penal,C,definitivo,C,1,0.43,C
+27,14,Direito Constitucional,B,preliminar,B,1,0.49,B
+28,37,Direito Civil,D,preliminar,D,1,0.35,D)
+10,45,,C,definitivo,C,1,0.27,C
+10,68,,C,definitivo,C,1,0.25,C
+37,5,Ética Profissional,B,definitivo,C,0,0.31,C
+46,52,Processo Civil,C,definitivo,B,0,0.44,B
+23,78,Processo do Trabalho,D,definitivo,D,1,0.4,D
+6,65,,C,preliminar,C,1,0.42,C
+29,15,Direito Constitucional,B,preliminar,A,0,0.96,A
+27,15,Direito Constitucional,C,preliminar,C,1,0.68,C
+7,31,,D,preliminar,A,0,0.77,A
+24,5,Ética Profissional,C,preliminar,C,1,0.88,C
+28,19,Direito Eleitoral,D,preliminar,D,1,0.48,D
+45,67,Processo Penal,B,definitivo,B,1,0.48,B
+43,15,Direito Constitucional,B,definitivo,B,1,0.46,B
+30,23,Direito Financeiro,A,preliminar,B,0,0.4,B
+43,69,Direito Previdenciário,B,definitivo,B,1,0.34,B
+9,71,,C,preliminar,C,1,0.46,C
+17,10,Filosofia do Direito,D,definitivo,D,1,0.36,D)
+36,24,Direito Financeiro,C,definitivo,C,1,0.4,C
+39,13,Direito Constitucional,A,definitivo,A,1,0.49,A
+19,74,Direito do Trabalho,D,definitivo,B,0,0.36,B
+7,75,,B,preliminar,B,1,0.88,B
+37,1,Ética Profissional,D,definitivo,D,1,0.4,D
+9,21,,B,preliminar,B,1,0.4,B
+34,41,Direito Civil,B,preliminar,B,1,0.42,B
+14,46,,A,preliminar,A,1,0.44,A
+32,4,Ética Profissional,B,preliminar,A,0,0.73,A
+7,73,,B,preliminar,B,1,0.62,B
+26,23,Direito Financeiro,C,preliminar,B,0,0.41,B
+39,79,Processo do Trabalho,A,definitivo,A,1,0.41,A
+35,64,Processo Penal,C,preliminar,B,0,0.48,B
+18,49,Direito Empresarial,B,definitivo,B,1,0.44,B
+5,61,,B,preliminar,B,1,0.42,B
+8,73,,B,definitivo,A,0,1.22,A
+42,35,Direito Ambiental,C,definitivo,B,0,0.42,B
+9,12,,B,preliminar,B,1,0.46,B
+47,26,Direito Tributário,B,definitivo,B,1,0.66,B
+35,42,Direito Civil,C,preliminar,C,1,1.62,C
+45,34,Direito Administrativo,D,definitivo,B,0,0.3,B
+43,64,Processo Penal,B,definitivo,B,1,0.58,B
+27,56,Processo Civil,C,preliminar,C,1,0.7,C
+32,33,Direito Administrativo,A,preliminar,A,1,0.61,A
+21,37,Direito Civil,C,preliminar,C,1,0.48,C
+8,21,,D,definitivo,D,1,1.21,D
+5,74,,B,preliminar,B,1,0.76,B
+42,7,Ética Profissional,C,definitivo,C,1,0.66,C
+14,5,,A,preliminar,A,1,0.47,A
+27,9,Filosofia do Direito,D,preliminar,D,1,0.49,D
+29,59,Direito Penal,C,preliminar,C,1,0.77,C
+9,29,,C,preliminar,C,1,0.27,C
+41,68,Processo Penal,C,definitivo,A,0,0.42,A
+13,65,,A,preliminar,A,1,0.35,A
+31,69,Direito Previdenciário,A,preliminar,A,1,0.63,A
+30,66,Processo Penal,D,preliminar,A,0,0.69,A
+36,4,Ética Profissional,D,definitivo,D,1,0.46,D
+12,15,,A,preliminar,A,1,0.48,A
+39,70,Direito Previdenciário,B,definitivo,B,1,0.46,B
+19,32,Direito Administrativo,D,definitivo,D,1,0.45,D
+47,78,Processo do Trabalho,D,definitivo,D,1,0.66,D
+17,11,Direito Constitucional,C,definitivo,C,1,0.47,C
+42,12,Direito Constitucional,A,definitivo,A,1,0.59,A
+10,28,,B,definitivo,B,1,0.26,B
+36,32,Direito Administrativo,D,definitivo,D,1,0.57,D
+27,3,Ética Profissional,C,preliminar,C,1,0.83,C
+25,74,Direito do Trabalho,A,preliminar,A,1,0.72,A
+46,34,Direito Administrativo,A,definitivo,D,0,0.68,D)
+47,29,Direito Tributário,D,definitivo,D,1,0.73,D
+39,34,Direito Administrativo,A,definitivo,A,1,0.58,A
+32,79,Processo do Trabalho,B,preliminar,B,1,0.76,B
+43,54,Processo Civil,A,definitivo,A,1,0.75,A
+4,13,,B,preliminar,B,1,0.4,B
+9,18,,C,preliminar,C,1,0.55,C
+42,46,Direito do Consumidor,B,definitivo,B,1,0.79,B
+27,73,Direito do Trabalho,A,preliminar,A,1,0.74,A)
+38,65,Processo Penal,A,definitivo,A,1,0.83,A
+33,31,Direito Administrativo,B,definitivo,B,1,0.54,B
+14,27,,A,preliminar,A,1,0.55,A
+12,40,,A,preliminar,B,0,0.5,B
+31,15,Direito Constitucional,C,preliminar,C,1,0.56,C
+36,64,Processo Penal,D,definitivo,C,0,0.81,C
+7,16,,B,preliminar,B,1,0.51,B
+11,44,,A,preliminar,A,1,0.65,A
+25,45,Direito do Consumidor,A,preliminar,A,1,0.97,A
+46,26,Direito Tributário,D,definitivo,C,0,0.9,C
+20,49,Direito Empresarial,B,definitivo,B,1,0.55,B
+9,72,,C,preliminar,C,1,0.73,C
+40,15,Direito Constitucional,B,definitivo,B,1,0.79,B
+12,44,,B,preliminar,B,1,1.05,B
+37,73,Direito do Trabalho,D,definitivo,D,1,0.89,D
+14,45,,C,preliminar,C,1,0.8,C
+42,13,Direito Constitucional,D,definitivo,D,1,0.79,D
+8,51,,C,definitivo,C,1,1.63,C
+10,74,,C,definitivo,C,1,0.21,C
+4,60,,D,preliminar,D,1,0.44,D
+30,9,Filosofia do Direito,A,preliminar,A,1,1.18,A
+28,79,Processo do Trabalho,C,preliminar,C,1,0.74,C
+5,57,,D,preliminar,D,1,0.89,D
+43,20,Direito Eleitoral,D,definitivo,D,1,0.7,D)
+35,48,Direito Empresarial,D,preliminar,A,0,0.9,A
+37,28,Direito Tributário,A,definitivo,D,0,0.95,D
+40,45,Direito do Consumidor,D,definitivo,D,1,0.75,D
+17,4,Ética Profissional,A,definitivo,A,1,0.66,A
+14,17,,D,preliminar,D,1,0.71,D)
+25,15,Direito Constitucional,C,preliminar,A,0,0.96,A
+5,21,,D,preliminar,C,0,0.44,C
+8,80,,C,definitivo,D,0,0.92,D
+35,54,Processo Civil,C,preliminar,C,1,0.99,C
+25,9,Filosofia do Direito,A,preliminar,A,1,1.01,A
+4,22,,B,preliminar,B,1,0.4,B
+23,12,Direito Constitucional,B,definitivo,C,0,1.11,C
+4,50,,D,preliminar,C,0,0.57,C
+29,58,Direito Penal,A,preliminar,A,1,0.94,A
+19,79,Processo do Trabalho,A,definitivo,A,1,0.78,A
+47,21,Direito Internacional,A,definitivo,A,1,0.67,A
+29,29,Direito Tributário,C,preliminar,D,0,0.87,D
+17,43,Estatuto da Criança e do Adolescente,B,definitivo,B,1,0.65,B
+10,44,,D,definitivo,D,1,0.8,D
+21,52,Processo Civil,C,preliminar,C,1,0.64,C
+30,49,Direito Empresarial,C,preliminar,C,1,0.88,C
+5,47,,C,preliminar,C,1,0.5,C
+17,39,Direito Civil,D,definitivo,D,1,0.92,D
+42,48,Direito Empresarial,A,definitivo,B,0,0.58,B
+28,73,Direito do Trabalho,B,preliminar,B,1,0.73,B
+46,62,Direito Penal,C,definitivo,C,1,0.94,C
+19,11,Direito Constitucional,A,definitivo,A,1,0.88,A
+16,10,Filosofia do Direito,C,definitivo,C,1,0.64,C
+30,62,Direito Penal,C,preliminar,C,1,0.95,C
+47,67,Processo Penal,B,definitivo,B,1,0.76,B
+16,57,Direito Penal,B,definitivo,A,0,0.71,A
+11,16,,C,preliminar,C,1,0.53,C
+24,54,Processo Civil,D,preliminar,D,1,1.01,D
+19,68,Processo Penal,D,definitivo,B,0,0.99,B
+27,72,Direito do Trabalho,D,preliminar,D,1,0.74,D)
+12,72,,B,preliminar,B,1,0.64,B
+5,68,,D,preliminar,C,0,0.87,C
+41,23,Direito Financeiro,A,definitivo,C,0,1.14,C
+30,5,Ética Profissional,D,preliminar,D,1,0.51,D)
+29,19,Direito Eleitoral,D,preliminar,D,1,0.99,D
+34,60,Direito Penal,A,preliminar,A,1,0.93,A
+28,22,Direito Internacional,D,preliminar,D,1,0.82,D
+27,52,Processo Civil,D,preliminar,D,1,1.91,D
+4,20,,C,preliminar,A,0,0.69,A
+30,43,Estatuto da Criança e do Adolescente,A,preliminar,B,0,0.74,B
+36,55,Processo Civil,C,definitivo,C,1,0.89,C
+12,37,,D,preliminar,B,0,0.99,B
+24,22,Direito Internacional,B,preliminar,B,1,0.6,B
+25,66,Processo Penal,B,preliminar,B,1,0.98,B
+47,68,Processo Penal,B,definitivo,B,1,0.52,B
+11,19,,D,preliminar,D,1,0.7,D
+22,21,Direito Internacional,D,definitivo,D,1,0.94,D
+12,24,,D,preliminar,D,1,0.51,D)
+9,2,,C,preliminar,C,1,0.73,C
+29,72,Direito do Trabalho,D,preliminar,D,1,1.09,D)
+24,21,Direito Internacional,B,preliminar,B,1,0.78,B
+20,3,Ética Profissional,B,definitivo,B,1,1.03,B
+36,26,Direito Tributário,A,definitivo,B,0,0.76,B
+38,15,Direito Constitucional,C,definitivo,C,1,1.26,C
+31,18,Direitos Humanos,A,preliminar,A,1,1.22,A
+10,18,,B,definitivo,B,1,1.08,B
+44,44,Estatuto da Criança e do Adolescente,A,definitivo,D,0,1.0,D
+47,55,Processo Civil,B,definitivo,C,0,1.21,C
+30,6,Ética Profissional,A,preliminar,C,0,1.02,C
+46,35,Direito Ambiental,C,definitivo,C,1,0.85,C
+5,3,,B,preliminar,B,1,0.5,B
+16,22,Direito Internacional,A,definitivo,A,1,1.78,A
+42,45,Direito do Consumidor,C,definitivo,C,1,0.41,C
+46,67,Processo Penal,A,definitivo,D,0,0.62,D)
+6,39,,C,preliminar,C,1,0.74,C
+42,49,Direito Empresarial,A,definitivo,A,1,0.88,A)
+20,55,Processo Civil,D,definitivo,D,1,0.96,D)
+30,51,Processo Civil,C,preliminar,C,1,0.95,C
+26,54,Processo Civil,D,preliminar,D,1,0.89,D
+32,72,Direito do Trabalho,C,preliminar,C,1,0.52,C
+10,70,,D,definitivo,C,0,0.64,C
+12,77,,B,preliminar,B,1,0.84,B
+11,61,,C,preliminar,C,1,0.99,C
+36,43,Estatuto da Criança e do Adolescente,B,definitivo,B,1,0.66,B
+39,5,Ética Profissional,A,definitivo,A,1,0.55,A
+5,2,,B,preliminar,B,1,0.68,B
+10,77,,D,definitivo,C,0,0.83,C
+39,42,Direito Civil,D,definitivo,A,0,0.65,A
+42,73,Direito do Trabalho,D,definitivo,D,1,0.86,D)
+27,79,Processo do Trabalho,C,preliminar,B,0,0.67,B
+33,13,Direito Constitucional,B,definitivo,B,1,0.84,B
+42,22,Direito Internacional,D,definitivo,D,1,0.85,D
+4,19,,C,preliminar,C,1,0.73,C
+38,12,Direito Constitucional,C,definitivo,C,1,0.77,C
+23,47,Direito Empresarial,C,definitivo,B,0,0.89,B
+37,19,Direito Eleitoral,D,definitivo,D,1,0.85,D
+40,40,Direito Civil,B,definitivo,B,1,1.01,B
+31,77,Processo do Trabalho,B,preliminar,B,1,0.86,B
+5,15,,A,preliminar,A,1,0.77,A
+16,25,Direito Tributário,D,definitivo,D,1,0.72,D)
+20,39,Direito Civil,B,definitivo,B,1,1.01,B
+9,60,,A,preliminar,A,1,0.53,A
+6,71,,D,preliminar,B,0,0.47,B
+17,6,Ética Profissional,B,definitivo,B,1,0.8,B
+39,47,Direito Empresarial,A,definitivo,A,1,2.32,A
+7,32,,D,preliminar,C,0,0.63,C
+33,20,Direito Eleitoral,C,definitivo,C,1,1.27,C
+6,21,,A,preliminar,A,1,0.59,A
+34,56,Processo Civil,A,preliminar,A,1,1.29,A
+9,74,,C,preliminar,C,1,0.49,C
+38,16,Direito Constitucional,A,definitivo,C,0,0.96,C
+8,10,,D,definitivo,D,1,1.16,D
+21,13,Direito Constitucional,B,preliminar,B,1,0.9,B
+38,59,Direito Penal,B,definitivo,B,1,1.18,B
+34,40,Direito Civil,B,preliminar,B,1,0.82,B
+17,42,Direito Civil,A,definitivo,A,1,1.23,A
+7,17,,D,preliminar,D,1,0.64,D
+21,64,Processo Penal,D,preliminar,B,0,0.74,B
+34,68,Processo Penal,C,preliminar,A,0,1.31,A
+25,41,Direito Civil,A,preliminar,A,1,0.68,A
+18,75,Direito do Trabalho,B,definitivo,D,0,0.75,D)
+25,56,Processo Civil,D,preliminar,D,1,0.9,D
+23,22,Direito Internacional,D,definitivo,D,1,0.75,D
+34,34,Direito Administrativo,B,preliminar,B,1,0.85,B
+14,1,,B,preliminar,B,1,0.71,B
+27,12,Direito Constitucional,A,preliminar,A,1,0.91,A)
+5,48,,B,preliminar,B,1,0.62,B
+26,16,Direito Constitucional,A,preliminar,C,0,1.2,C
+16,3,Ética Profissional,D,definitivo,B,0,0.57,B
+45,77,Processo do Trabalho,B,definitivo,C,0,1.02,C
+34,80,Processo do Trabalho,D,preliminar,D,1,0.95,D)
+9,26,,B,preliminar,B,1,0.67,B
+20,31,Direito Administrativo,D,definitivo,D,1,0.96,D
+37,39,Direito Civil,A,definitivo,A,1,0.81,A
+21,33,Direito Administrativo,C,preliminar,C,1,0.7,C
+20,23,Direito Financeiro,C,definitivo,A,0,1.0,A
+14,48,,C,preliminar,C,1,0.56,C
+4,54,,B,preliminar,B,1,0.89,B
+39,7,Ética Profissional,B,definitivo,B,1,1.91,B
+35,77,Processo do Trabalho,A,preliminar,A,1,0.57,A
+31,34,Direito Administrativo,D,preliminar,D,1,1.06,D)
+40,80,Processo do Trabalho,A,definitivo,C,0,1.14,C
+17,8,Ética Profissional,D,definitivo,D,1,0.84,D)
+34,6,Ética Profissional,A,preliminar,A,1,0.84,A
+22,37,Direito Civil,A,definitivo,A,1,0.7,A
+12,50,,C,preliminar,C,1,0.81,C
+25,47,Direito Empresarial,B,preliminar,B,1,0.76,B
+23,69,Direito Previdenciário,D,definitivo,D,1,0.82,D
+32,52,Processo Civil,C,preliminar,A,0,1.52,A
+38,57,Direito Penal,A,definitivo,B,0,1.38,B
+12,35,,B,preliminar,B,1,0.87,B
+45,48,Direito Empresarial,C,definitivo,A,0,0.76,A
+41,8,Ética Profissional,C,definitivo,C,1,1.24,C
+41,76,Processo do Trabalho,C,definitivo,C,1,0.75,C
+14,21,,D,preliminar,D,1,0.55,D
+46,8,Ética Profissional,D,definitivo,D,1,0.96,D
+38,46,Direito do Consumidor,A,definitivo,A,1,0.89,A
+19,12,Direito Constitucional,D,definitivo,D,1,0.62,D
+22,51,Processo Civil,D,definitivo,D,1,1.06,D
+27,66,Processo Penal,C,preliminar,D,0,1.0,D
+8,6,,C,definitivo,C,1,1.18,C
+21,71,Direito do Trabalho,A,preliminar,B,0,0.81,B
+10,41,,B,definitivo,A,0,0.59,A
+35,29,Direito Tributário,A,preliminar,A,1,0.79,A
+17,63,Processo Penal,C,definitivo,B,0,0.96,B
+46,40,Direito Civil,B,definitivo,B,1,0.9,B
+24,58,Direito Penal,C,preliminar,C,1,1.03,C
+10,53,,A,definitivo,B,0,0.58,B
+12,36,,D,preliminar,D,1,0.84,D
+16,71,Direito do Trabalho,D,definitivo,D,1,0.95,D
+11,15,,D,preliminar,C,0,1.07,C
+9,31,,D,preliminar,D,1,0.56,D)
+9,24,,B,preliminar,B,1,1.0,B
+9,59,,C,preliminar,C,1,1.93,C
+18,27,Direito Tributário,D,definitivo,D,1,0.37,D)
+26,39,Direito Civil,B,preliminar,C,0,1.78,C
+9,69,,D,preliminar,A,0,0.96,A
+31,16,Direito Constitucional,C,preliminar,C,1,1.04,C
+28,15,Direito Constitucional,C,preliminar,C,1,1.07,C
+30,27,Direito Tributário,A,preliminar,A,1,1.11,A
+23,54,Processo Civil,C,definitivo,C,1,0.71,C
+6,73,,B,preliminar,C,0,0.97,C
+29,10,Filosofia do Direito,A,preliminar,A,1,1.16,A
+46,44,Estatuto da Criança e do Adolescente,C,definitivo,C,1,0.98,C
+15,23,,B,definitivo,B,1,0.96,B
+17,18,Direitos Humanos,D,definitivo,D,1,0.97,D
+7,52,,B,preliminar,A,0,1.02,A
+29,3,Ética Profissional,B,preliminar,B,1,0.78,B
+43,18,Direitos Humanos,A,definitivo,A,1,1.08,A
+24,34,Direito Administrativo,B,preliminar,B,1,0.66,B
+12,71,,A,preliminar,B,0,0.68,B
+42,6,Ética Profissional,B,definitivo,B,1,1.14,B
+37,29,Direito Tributário,D,definitivo,D,1,0.71,D
+27,2,Ética Profissional,C,preliminar,C,1,0.83,C
+38,69,Direito Previdenciário,A,definitivo,C,0,0.64,C
+8,56,,B,definitivo,B,1,1.9,B
+43,67,Processo Penal,A,definitivo,A,1,0.87,A
+43,51,Processo Civil,C,definitivo,C,1,0.89,C
+20,2,Ética Profissional,D,definitivo,D,1,0.97,D
+15,27,,B,definitivo,B,1,0.65,B
+46,51,Processo Civil,B,definitivo,B,1,1.02,B
+16,60,Direito Penal,C,definitivo,C,1,1.2,C
+26,27,Direito Tributário,D,preliminar,D,1,0.85,D
+43,77,Processo do Trabalho,C,definitivo,C,1,1.13,C
+37,37,Direito Civil,B,definitivo,B,1,0.53,B
+20,66,Processo Penal,A,definitivo,D,0,0.97,D
+10,49,,A,definitivo,A,1,0.62,A)
+22,35,Direito Ambiental,A,definitivo,A,1,1.28,A
+17,12,Direito Constitucional,B,definitivo,B,1,1.01,B
+9,4,,B,preliminar,B,1,0.81,B
+36,11,Direito Constitucional,C,definitivo,C,1,0.83,C
+42,34,Direito Administrativo,D,definitivo,D,1,0.92,D
+21,65,Processo Penal,B,preliminar,B,1,0.88,B
+38,35,Direito Ambiental,D,definitivo,D,1,0.87,D)
+27,7,Ética Profissional,B,preliminar,B,1,0.94,B
+7,4,,A,preliminar,B,0,2.23,B
+25,69,Direito Previdenciário,D,preliminar,D,1,0.76,D
+44,54,Processo Civil,A,definitivo,A,1,0.61,A
+15,24,,B,definitivo,B,1,0.72,B
+21,10,Filosofia do Direito,B,preliminar,B,1,0.92,B
+26,76,Processo do Trabalho,A,preliminar,C,0,0.98,C
+5,43,,C,preliminar,C,1,0.74,C
+11,67,,D,preliminar,B,0,0.66,B
+35,60,Direito Penal,D,preliminar,A,0,1.55,A
+13,3,,D,preliminar,D,1,0.86,D)
+44,64,Processo Penal,D,definitivo,C,0,0.76,C
+8,31,,A,definitivo,A,1,1.07,A
+41,67,Processo Penal,C,definitivo,C,1,0.65,C
+23,32,Direito Administrativo,A,definitivo,D,0,0.96,D
+25,3,Ética Profissional,C,preliminar,B,0,0.91,B
+37,66,Processo Penal,C,definitivo,C,1,0.97,C
+19,14,Direito Constitucional,D,definitivo,B,0,0.89,B
+23,72,Direito do Trabalho,D,definitivo,D,1,0.77,D
+36,71,Direito do Trabalho,C,definitivo,C,1,0.85,C
+26,66,Processo Penal,B,preliminar,B,1,0.76,B
+44,22,Direito Internacional,A,definitivo,A,1,0.67,A
+40,29,Direito Tributário,B,definitivo,B,1,0.63,B
+29,28,Direito Tributário,B,preliminar,A,0,0.81,A
+5,41,,C,preliminar,C,1,0.54,C
+8,5,,C,definitivo,A,0,1.18,A
+31,9,Filosofia do Direito,A,preliminar,A,1,0.92,A
+10,46,,A,definitivo,A,1,0.85,A
+34,26,Direito Tributário,D,preliminar,B,0,0.86,B
+10,50,,D,definitivo,D,1,0.8,D)
+22,38,Direito Civil,D,definitivo,D,1,0.75,D
+31,14,Direito Constitucional,D,preliminar,D,1,0.8,D
+32,59,Direito Penal,D,preliminar,A,0,0.8,A
+8,70,,D,definitivo,B,0,2.09,B
+46,22,Direito Internacional,C,definitivo,C,1,0.25,C
+45,61,Direito Penal,A,definitivo,A,1,0.96,A
+38,18,Direitos Humanos,C,definitivo,C,1,1.22,C
+10,69,,C,definitivo,C,1,0.63,C
+32,2,Ética Profissional,B,preliminar,D,0,0.69,D)
+41,53,Processo Civil,B,definitivo,B,1,1.09,B
+24,61,Direito Penal,D,preliminar,D,1,0.91,D
+40,39,Direito Civil,C,definitivo,B,0,0.52,B
+15,30,,C,definitivo,C,1,0.51,C
+9,54,,A,preliminar,A,1,0.74,A
+8,20,,B,definitivo,B,1,1.8,B
+22,3,Ética Profissional,B,definitivo,A,0,0.85,A
+24,48,Direito Empresarial,D,preliminar,D,1,0.67,D)
+31,48,Direito Empresarial,D,preliminar,D,1,0.94,D
+47,4,Ética Profissional,C,definitivo,C,1,0.96,C
+6,29,,A,preliminar,A,1,0.94,A
+8,62,,A,definitivo,A,1,0.78,A
+33,76,Processo do Trabalho,D,definitivo,D,1,0.79,D
+20,70,Direito Previdenciário,D,definitivo,D,1,0.66,D
+43,37,Direito Civil,B,definitivo,B,1,0.65,B
+25,4,Ética Profissional,D,preliminar,B,0,0.72,B
+16,67,Processo Penal,A,definitivo,C,0,0.51,C
+15,36,,D,definitivo,D,1,0.57,D)
+34,45,Direito do Consumidor,C,preliminar,C,1,0.79,C
+19,21,Direito Internacional,A,definitivo,A,1,0.83,A
+42,63,Processo Penal,B,definitivo,B,1,0.62,B
+40,36,Direito Ambiental,C,definitivo,C,1,0.77,C
+37,52,Processo Civil,C,definitivo,C,1,1.3,C
+10,24,,D,definitivo,D,1,0.62,D
+35,18,Direitos Humanos,C,preliminar,A,0,0.93,A
+12,69,,D,preliminar,D,1,0.43,D)
+31,64,Processo Penal,C,preliminar,A,0,1.34,A
+9,64,,A,preliminar,A,1,0.88,A
+23,40,Direito Civil,C,definitivo,B,0,0.78,B
+8,17,,A,definitivo,A,1,2.34,A
+22,9,Filosofia do Direito,B,definitivo,C,0,1.12,C
+12,23,,C,preliminar,C,1,0.87,C
+21,26,Direito Tributário,C,preliminar,C,1,0.7,C
+38,68,Processo Penal,C,definitivo,B,0,0.85,B
+34,44,Estatuto da Criança e do Adolescente,A,preliminar,A,1,1.13,A
+21,8,Ética Profissional,B,preliminar,B,1,0.89,B
+16,75,Direito do Trabalho,B,definitivo,A,0,0.68,A
+18,42,Direito Civil,C,definitivo,C,1,0.7,C
+30,79,Processo do Trabalho,B,preliminar,B,1,0.67,B
+47,19,Direito Eleitoral,C,definitivo,C,1,0.84,C
+14,65,,D,preliminar,D,1,0.89,D
+6,27,,A,preliminar,A,1,0.56,A
+31,52,Processo Civil,D,preliminar,D,1,0.71,D)
+36,25,Direito Tributário,B,definitivo,B,1,0.72,B
+42,59,Direito Penal,C,definitivo,D,0,0.69,D
+15,31,,A,definitivo,A,1,0.63,A
+22,62,Direito Penal,D,definitivo,D,1,1.18,D
+30,44,Estatuto da Criança e do Adolescente,D,preliminar,D,1,0.92,D
+23,76,Processo do Trabalho,D,definitivo,D,1,1.44,D
+27,24,Direito Financeiro,C,preliminar,C,1,0.29,C
+34,35,Direito Ambiental,C,preliminar,B,0,0.51,B
+22,59,Direito Penal,A,definitivo,A,1,1.08,A
+24,75,Direito do Trabalho,D,preliminar,D,1,0.69,D)
+34,15,Direito Constitucional,D,preliminar,D,1,0.62,D
+9,58,,B,preliminar,A,0,0.94,A
+8,18,,D,definitivo,C,0,0.59,C
+27,28,Direito Tributário,D,preliminar,D,1,0.65,D)
+4,5,,B,preliminar,B,1,0.51,B
+10,62,,A,definitivo,D,0,0.74,D
+16,77,Processo do Trabalho,B,definitivo,B,1,0.52,B
+10,66,,D,definitivo,D,1,0.47,D
+35,41,Direito Civil,C,preliminar,C,1,1.24,C
+14,33,,D,preliminar,D,1,0.58,D
+15,35,,B,definitivo,B,1,0.56,B
+10,47,,A,definitivo,A,1,0.79,A
+31,25,Direito Tributário,B,preliminar,B,1,0.56,B
+33,49,Direito Empresarial,C,definitivo,C,1,0.77,C
+35,58,Direito Penal,C,preliminar,C,1,0.57,C
+31,63,Processo Penal,C,preliminar,C,1,0.87,C
+6,17,,D,preliminar,D,1,0.29,D
+36,41,Direito Civil,D,definitivo,D,1,0.58,D
+37,18,Direitos Humanos,D,definitivo,D,1,0.73,D
+45,59,Direito Penal,D,definitivo,D,1,0.81,D
+26,64,Processo Penal,A,preliminar,A,1,0.8,A
+41,61,Direito Penal,D,definitivo,D,1,0.55,D
+24,10,Filosofia do Direito,C,preliminar,C,1,0.57,C
+46,74,Direito do Trabalho,A,definitivo,A,1,0.68,A
+24,40,Direito Civil,B,preliminar,B,1,0.83,B
+43,42,Direito Civil,B,definitivo,B,1,0.91,B
+28,68,Processo Penal,C,preliminar,C,1,0.98,C
+9,5,,D,preliminar,B,0,0.52,B
+8,44,,D,definitivo,D,1,2.85,D
+23,13,Direito Constitucional,B,definitivo,B,1,0.28,B
+11,56,,D,preliminar,D,1,0.72,D)
+40,3,Ética Profissional,A,definitivo,A,1,0.99,A
+44,76,Processo do Trabalho,A,definitivo,A,1,0.79,A
+7,42,,B,preliminar,B,1,1.31,B
+7,58,,C,preliminar,C,1,1.7,C
+44,50,Direito Empresarial,A,definitivo,A,1,0.59,A
+25,57,Direito Penal,C,preliminar,C,1,0.62,C
+35,59,Direito Penal,D,preliminar,B,0,1.08,B
+17,41,Direito Civil,C,definitivo,C,1,0.64,C
+42,25,Direito Tributário,C,definitivo,C,1,0.78,C
+27,64,Processo Penal,B,preliminar,A,0,0.73,A
+41,49,Direito Empresarial,A,definitivo,D,0,0.76,D
+11,40,,B,preliminar,B,1,0.63,B
+15,54,,A,definitivo,B,0,0.54,B
+35,62,Direito Penal,A,preliminar,B,0,0.87,B
+41,72,Direito do Trabalho,C,definitivo,C,1,0.56,C
+43,53,Processo Civil,C,definitivo,B,0,0.66,B
+27,44,Estatuto da Criança e do Adolescente,D,preliminar,D,1,0.85,D
+16,72,Direito do Trabalho,A,definitivo,A,1,0.82,A
+22,76,Processo do Trabalho,C,definitivo,B,0,0.49,B
+42,74,Direito do Trabalho,B,definitivo,B,1,0.52,B
+5,16,,B,preliminar,B,1,0.54,B
+32,53,Processo Civil,C,preliminar,C,1,0.89,C
+9,34,,A,preliminar,A,1,0.5,A
+45,63,Processo Penal,C,definitivo,B,0,1.1,B
+11,35,,C,preliminar,A,0,0.74,A)
+30,20,Direito Eleitoral,C,preliminar,C,1,0.41,C
+35,39,Direito Civil,D,preliminar,D,1,0.89,D
+41,6,Ética Profissional,B,definitivo,B,1,0.57,B
+44,70,Direito Previdenciário,A,definitivo,A,1,0.48,A)
+16,63,Processo Penal,B,definitivo,A,0,0.62,A
+21,42,Direito Civil,A,preliminar,A,1,0.85,A
+38,1,Ética Profissional,C,definitivo,C,1,0.56,C
+44,9,Filosofia do Direito,A,definitivo,A,1,0.68,A
+23,39,Direito Civil,A,definitivo,A,1,1.59,A
+41,65,Processo Penal,C,definitivo,C,1,0.36,C
+39,41,Direito Civil,C,definitivo,D,0,1.1,D)
+4,71,,A,preliminar,A,1,0.72,A
+13,14,,B,preliminar,A,0,0.49,A
+5,14,,B,preliminar,B,1,0.49,B
+41,57,Direito Penal,D,definitivo,C,0,0.85,C
+6,38,,A,preliminar,A,1,0.65,A
+5,9,,C,preliminar,C,1,0.45,C
+20,26,Direito Tributário,D,definitivo,D,1,0.52,D
+4,35,,C,preliminar,B,0,0.87,B
+36,30,Direito Administrativo,B,definitivo,B,1,0.74,B
+7,76,,D,preliminar,C,0,0.81,C
+25,75,Direito do Trabalho,A,preliminar,B,0,0.59,B
+44,62,Direito Penal,C,definitivo,B,0,0.54,B
+15,26,,C,definitivo,A,0,0.45,A
+27,80,Processo do Trabalho,C,preliminar,C,1,0.55,C
+25,73,Direito do Trabalho,A,preliminar,C,0,0.64,C
+4,80,,B,preliminar,B,1,0.43,B
+39,76,Processo do Trabalho,C,definitivo,C,1,0.56,C
+33,18,Direitos Humanos,A,definitivo,A,1,0.63,A
+30,31,Direito Administrativo,C,preliminar,C,1,0.87,C
+9,68,,D,preliminar,C,0,0.42,C
+41,5,Ética Profissional,A,definitivo,A,1,0.6,A
+12,67,,A,preliminar,C,0,0.61,C
+17,73,Direito do Trabalho,D,definitivo,D,1,0.62,D)
+14,57,,C,preliminar,C,1,0.64,C
+30,22,Direito Internacional,D,preliminar,D,1,0.63,D
+47,60,Direito Penal,A,definitivo,B,0,0.89,B
+11,41,,A,preliminar,A,1,0.56,A
+44,68,Processo Penal,B,definitivo,B,1,0.7,B
+34,52,Processo Civil,C,preliminar,C,1,0.74,C
+42,44,Estatuto da Criança e do Adolescente,C,definitivo,C,1,0.58,C
+32,40,Direito Civil,C,preliminar,C,1,0.88,C
+16,37,Direito Civil,A,definitivo,D,0,0.47,D)
+18,67,Processo Penal,B,definitivo,B,1,0.54,B
+24,6,Ética Profissional,C,preliminar,B,0,0.64,B
+30,52,Processo Civil,D,preliminar,D,1,0.74,D
+45,17,Direitos Humanos,B,definitivo,C,0,0.77,C
+23,1,Ética Profissional,D,definitivo,D,1,0.83,D
+11,42,,C,preliminar,C,1,0.77,C
+18,48,Direito Empresarial,B,definitivo,D,0,0.52,D
+7,59,,D,preliminar,D,1,0.81,D
+24,72,Direito do Trabalho,D,preliminar,D,1,0.75,D)
+36,22,Direito Internacional,C,definitivo,C,1,0.64,C
+14,49,,B,preliminar,B,1,0.54,B
+8,57,,C,definitivo,C,1,0.59,C
+47,63,Processo Penal,B,definitivo,B,1,0.59,B
+45,27,Direito Tributário,B,definitivo,B,1,0.63,B
+38,49,Direito Empresarial,B,definitivo,C,0,0.56,C
+22,52,Processo Civil,C,definitivo,C,1,0.81,C
+33,66,Processo Penal,C,definitivo,D,0,0.66,D)
+5,76,,D,preliminar,D,1,0.38,D)
+26,6,Ética Profissional,A,preliminar,C,0,0.78,C
+6,60,,D,preliminar,B,0,0.61,B
+9,77,,B,preliminar,B,1,0.46,B
+15,59,,C,definitivo,C,1,0.63,C
+27,61,Direito Penal,B,preliminar,B,1,0.94,B
+14,73,,C,preliminar,C,1,0.54,C
+40,16,Direito Constitucional,D,definitivo,C,0,0.86,C
+46,66,Processo Penal,B,definitivo,B,1,0.52,B
+46,54,Processo Civil,C,definitivo,D,0,0.89,D
+35,74,Direito do Trabalho,B,preliminar,B,1,0.51,B
+29,21,Direito Internacional,B,preliminar,B,1,0.41,B
+11,64,,A,preliminar,A,1,0.72,A
+45,76,Processo do Trabalho,C,definitivo,C,1,0.72,C
+28,11,Direito Constitucional,D,preliminar,D,1,0.74,D
+44,25,Direito Tributário,C,definitivo,C,1,0.51,C
+15,11,,B,definitivo,B,1,0.47,B
+11,9,,D,preliminar,D,1,0.42,D
+46,38,Direito Civil,D,definitivo,D,1,0.59,D)
+16,50,Direito Empresarial,D,definitivo,D,1,0.78,D
+15,39,,C,definitivo,C,1,0.65,C
+35,2,Ética Profissional,D,preliminar,A,0,0.44,A
+15,16,,B,definitivo,B,1,0.51,B
+29,40,Direito Civil,C,preliminar,C,1,1.45,C
+26,62,Direito Penal,B,preliminar,B,1,0.32,B
+45,8,Ética Profissional,B,definitivo,B,1,0.79,B
+35,71,Direito do Trabalho,C,preliminar,C,1,0.61,C
+6,77,,D,preliminar,D,1,0.57,D
+32,64,Processo Penal,B,preliminar,B,1,0.53,B
+19,60,Direito Penal,B,definitivo,B,1,0.38,B
+18,55,Processo Civil,B,definitivo,B,1,0.75,B
+39,40,Direito Civil,D,definitivo,D,1,0.91,D
+40,68,Processo Penal,B,definitivo,B,1,0.59,B
+34,19,Direito Eleitoral,D,preliminar,D,1,0.58,D
+25,68,Processo Penal,C,preliminar,C,1,0.71,C
+8,29,,A,definitivo,A,1,0.51,A
+4,8,,D,preliminar,D,1,0.45,D)
+25,46,Direito do Consumidor,A,preliminar,A,1,0.39,A
+19,20,Direito Eleitoral,D,definitivo,D,1,0.81,D
+24,38,Direito Civil,C,preliminar,C,1,0.59,C
+18,28,Direito Tributário,C,definitivo,C,1,0.4,C
+43,73,Direito do Trabalho,A,definitivo,A,1,0.61,A
+24,32,Direito Administrativo,A,preliminar,C,0,0.71,C
+33,61,Direito Penal,C,definitivo,C,1,0.73,C
+14,19,,A,preliminar,A,1,0.48,A
+32,41,Direito Civil,A,preliminar,A,1,0.4,A
+42,80,Processo do Trabalho,B,definitivo,B,1,0.46,B
+12,38,,B,preliminar,C,0,0.56,C
+13,40,,A,preliminar,A,1,0.96,A
+39,10,Filosofia do Direito,D,definitivo,D,1,0.76,D
+9,50,,D,preliminar,D,1,0.42,D)
+20,76,Processo do Trabalho,D,definitivo,D,1,0.73,D)
+6,62,,C,preliminar,B,0,0.53,B
+37,26,Direito Tributário,B,definitivo,B,1,0.68,B
+21,35,Direito Ambiental,B,preliminar,B,1,0.64,B
+16,28,Direito Tributário,C,definitivo,C,1,0.53,C
+46,56,Processo Civil,B,definitivo,B,1,0.5,B
+29,32,Direito Administrativo,B,preliminar,B,1,0.59,B
+18,21,Direito Internacional,B,definitivo,B,1,0.49,B
+42,78,Processo do Trabalho,A,definitivo,A,1,0.58,A
+41,29,Direito Tributário,B,definitivo,D,0,0.57,D
+44,41,Direito Civil,D,definitivo,D,1,0.59,D
+32,67,Processo Penal,D,preliminar,D,1,0.61,D
+29,65,Processo Penal,D,preliminar,C,0,0.75,C
+34,58,Direito Penal,B,preliminar,B,1,0.82,B
+30,36,Direito Ambiental,D,preliminar,D,1,0.7,D
+5,63,,A,preliminar,C,0,0.59,C
+10,10,,C,definitivo,C,1,0.44,C
+22,49,Direito Empresarial,B,definitivo,B,1,0.68,B
+5,71,,D,preliminar,D,1,0.44,D)
+13,57,,C,preliminar,C,1,0.56,C
+41,33,Direito Administrativo,D,definitivo,D,1,0.49,D
+33,64,Processo Penal,B,definitivo,B,1,1.01,B
+22,30,Direito Administrativo,A,definitivo,A,1,0.43,A)
+19,51,Processo Civil,D,definitivo,D,1,0.58,D
+5,46,,D,preliminar,D,1,0.39,D
+12,31,,D,preliminar,D,1,0.46,D
+32,42,Direito Civil,A,preliminar,D,0,0.58,D
+24,36,Direito Ambiental,A,preliminar,D,0,0.67,D
+36,8,Ética Profissional,D,definitivo,D,1,0.48,D)
+42,65,Processo Penal,B,definitivo,B,1,0.45,B
+7,20,,B,preliminar,D,0,0.45,D
+30,64,Processo Penal,A,preliminar,A,1,0.41,A
+42,60,Direito Penal,C,definitivo,C,1,0.65,C
+4,70,,B,preliminar,D,0,0.84,D
+23,60,Direito Penal,C,definitivo,C,1,0.98,C
+41,30,Direito Administrativo,C,definitivo,A,0,0.88,A
+15,28,,D,definitivo,D,1,0.63,D
+37,78,Processo do Trabalho,A,definitivo,C,0,0.65,C
+21,68,Processo Penal,A,preliminar,C,0,0.46,C
+31,20,Direito Eleitoral,C,preliminar,A,0,0.47,A
+23,63,Processo Penal,D,definitivo,D,1,0.53,D
+22,4,Ética Profissional,D,definitivo,D,1,0.58,D)
+8,43,,C,definitivo,C,1,2.01,C
+7,29,,D,preliminar,D,1,0.84,D
+19,41,Direito Civil,C,definitivo,C,1,0.58,C
+42,28,Direito Tributário,A,definitivo,A,1,0.58,A
+7,22,,C,preliminar,D,0,1.03,D
+9,47,,A,preliminar,D,0,0.78,D
+18,32,Direito Administrativo,D,definitivo,D,1,0.46,D)
+11,12,,D,preliminar,D,1,0.39,D
+32,21,Direito Internacional,A,preliminar,C,0,0.75,C
+43,29,Direito Tributário,A,definitivo,A,1,0.84,A
+36,54,Processo Civil,A,definitivo,A,1,0.97,A)
+40,24,Direito Financeiro,C,definitivo,C,1,0.86,C
+7,49,,D,preliminar,B,0,0.71,B
+44,56,Processo Civil,D,definitivo,D,1,0.67,D)
+34,18,Direitos Humanos,C,preliminar,C,1,0.72,C
+35,45,Direito do Consumidor,B,preliminar,B,1,0.81,B
+19,59,Direito Penal,B,definitivo,B,1,0.41,B
+28,25,Direito Tributário,C,preliminar,C,1,0.54,C
+44,6,Ética Profissional,B,definitivo,B,1,0.67,B
+36,9,Filosofia do Direito,A,definitivo,A,1,0.62,A
+40,22,Direito Internacional,B,definitivo,B,1,0.5,B
+33,39,Direito Civil,D,definitivo,D,1,0.57,D
+29,38,Direito Civil,B,preliminar,B,1,0.37,B
+45,70,Direito Previdenciário,D,definitivo,D,1,0.56,D)
+42,3,Ética Profissional,D,definitivo,D,1,0.74,D
+35,9,Filosofia do Direito,B,preliminar,B,1,0.52,B
+44,52,Processo Civil,D,definitivo,D,1,0.73,D
+20,51,Processo Civil,B,definitivo,B,1,0.72,B
+4,40,,B,preliminar,B,1,0.39,B
+8,28,,B,definitivo,B,1,0.25,B
+15,79,,A,definitivo,A,1,0.63,A)
+15,64,,B,definitivo,B,1,0.75,B
+41,11,Direito Constitucional,B,definitivo,B,1,0.69,B
+23,67,Processo Penal,D,definitivo,B,0,0.75,B
+16,13,Direito Constitucional,C,definitivo,C,1,0.66,C
+7,44,,C,preliminar,B,0,1.22,B
+7,64,,A,preliminar,B,0,1.83,B
+16,79,Processo do Trabalho,A,definitivo,A,1,0.47,A
+37,25,Direito Tributário,C,definitivo,C,1,0.66,C
+8,79,,A,definitivo,D,0,0.72,D
+30,80,Processo do Trabalho,C,preliminar,D,0,0.66,D
+22,26,Direito Tributário,D,definitivo,D,1,0.45,D
+7,10,,C,preliminar,C,1,1.34,C
+32,47,Direito Empresarial,B,preliminar,B,1,0.79,B
+18,74,Direito do Trabalho,C,definitivo,C,1,0.61,C
+5,8,,D,preliminar,D,1,0.47,D)
+41,66,Processo Penal,A,definitivo,A,1,0.61,A)
+27,51,Processo Civil,C,preliminar,C,1,0.75,C
+47,14,Direito Constitucional,C,definitivo,C,1,0.59,C
+43,16,Direito Constitucional,C,definitivo,C,1,0.63,C
+28,53,Processo Civil,B,preliminar,B,1,0.43,B
+20,13,Direito Constitucional,C,definitivo,C,1,0.61,C
+36,80,Processo do Trabalho,A,definitivo,A,1,0.57,A)
+29,23,Direito Financeiro,C,preliminar,B,0,0.5,B
+17,33,Direito Administrativo,D,definitivo,D,1,0.52,D
+38,39,Direito Civil,C,definitivo,C,1,0.61,C
+36,58,Direito Penal,B,definitivo,B,1,0.75,B
+41,45,Direito do Consumidor,A,definitivo,A,1,0.92,A
+45,41,Direito Civil,B,definitivo,B,1,0.68,B
+22,46,Direito do Consumidor,D,definitivo,D,1,0.85,D
+39,12,Direito Constitucional,B,definitivo,B,1,0.66,B
+9,33,,C,preliminar,C,1,0.57,C
+30,12,Direito Constitucional,B,preliminar,C,0,0.67,C
+15,62,,B,definitivo,B,1,0.5,B
+46,6,Ética Profissional,A,definitivo,B,0,0.94,B
+8,24,,A,definitivo,D,0,1.74,D
+16,27,Direito Tributário,B,definitivo,C,0,0.66,C
+7,72,,A,preliminar,B,0,1.46,B
+25,36,Direito Ambiental,B,preliminar,B,1,0.81,B
+8,39,,D,definitivo,D,1,0.88,D
+43,28,Direito Tributário,B,definitivo,C,0,0.51,C
+18,66,Processo Penal,D,definitivo,D,1,0.54,D
+33,62,Direito Penal,D,definitivo,D,1,0.69,D
+4,72,,C,preliminar,B,0,0.49,B
+8,38,,C,definitivo,C,1,0.7,C
+4,39,,B,preliminar,A,0,0.84,A
+43,45,Direito do Consumidor,A,definitivo,A,1,0.59,A
+8,49,,B,definitivo,B,1,0.5,B
+33,45,Direito do Consumidor,B,definitivo,B,1,0.79,B
+4,36,,B,preliminar,B,1,0.51,B
+6,74,,C,preliminar,B,0,0.42,B
+44,14,Direito Constitucional,D,definitivo,D,1,0.54,D)
+36,29,Direito Tributário,D,definitivo,D,1,0.53,D
+22,10,Filosofia do Direito,D,definitivo,B,0,0.84,B
+22,72,Direito do Trabalho,A,definitivo,A,1,0.43,A
+36,70,Direito Previdenciário,B,definitivo,B,1,0.58,B
+25,34,Direito Administrativo,B,preliminar,B,1,0.52,B
+20,50,Direito Empresarial,A,definitivo,A,1,0.62,A
+13,71,,B,preliminar,B,1,0.49,B
+30,15,Direito Constitucional,C,preliminar,C,1,0.69,C
+18,7,Ética Profissional,A,definitivo,C,0,0.76,C
+44,63,Processo Penal,B,definitivo,D,0,0.47,D)
+29,36,Direito Ambiental,A,preliminar,A,1,0.71,A)
+14,71,,D,preliminar,A,0,0.63,A
+12,66,,B,preliminar,B,1,0.5,B
+36,48,Direito Empresarial,B,definitivo,C,0,0.54,C
+16,19,Direito Eleitoral,A,definitivo,A,1,0.74,A
+9,48,,A,preliminar,A,1,0.38,A)
+33,79,Processo do Trabalho,A,definitivo,A,1,0.42,A
+31,68,Processo Penal,D,preliminar,D,1,0.74,D
+35,67,Processo Penal,D,preliminar,B,0,1.26,B
+22,28,Direito Tributário,C,definitivo,C,1,0.65,C
+36,56,Processo Civil,A,definitivo,A,1,0.59,A
+15,68,,B,definitivo,B,1,0.54,B
+16,66,Processo Penal,A,definitivo,A,1,0.47,A
+38,25,Direito Tributário,C,definitivo,C,1,0.72,C
+32,70,Direito Previdenciário,A,preliminar,A,1,0.57,A
+39,80,Processo do Trabalho,C,definitivo,B,0,0.72,B
+35,19,Direito Eleitoral,B,preliminar,B,1,0.56,B
+12,65,,C,preliminar,C,1,0.43,C
+18,43,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.56,D)
+19,39,Direito Civil,B,definitivo,B,1,0.5,B
+10,35,,B,definitivo,B,1,0.29,B
+22,17,Direitos Humanos,A,definitivo,B,0,0.74,B
+17,57,Direito Penal,A,definitivo,A,1,0.75,A
+9,75,,C,preliminar,C,1,0.44,C
+6,20,,C,preliminar,C,1,0.27,C
+46,70,Direito Previdenciário,A,definitivo,A,1,0.52,A
+38,76,Processo do Trabalho,C,definitivo,B,0,0.67,B
+18,53,Processo Civil,B,definitivo,B,1,0.59,B
+17,56,Processo Civil,D,definitivo,D,1,0.46,D)
+20,9,Filosofia do Direito,A,definitivo,C,0,0.56,C
+6,12,,C,preliminar,C,1,0.57,C
+29,55,Processo Civil,B,preliminar,B,1,0.92,B
+44,18,Direitos Humanos,A,definitivo,A,1,0.93,A
+46,58,Direito Penal,D,definitivo,D,1,0.85,D
+30,3,Ética Profissional,B,preliminar,C,0,0.69,C
+13,66,,B,preliminar,B,1,0.53,B
+46,50,Direito Empresarial,C,definitivo,C,1,0.4,C
+31,30,Direito Administrativo,D,preliminar,D,1,0.53,D
+22,15,Direito Constitucional,C,definitivo,B,0,0.75,B
+31,38,Direito Civil,D,preliminar,C,0,0.68,C
+39,1,Ética Profissional,A,definitivo,C,0,0.46,C
+44,21,Direito Internacional,D,definitivo,C,0,0.49,C
+47,45,Direito do Consumidor,A,definitivo,A,1,0.75,A
+11,3,,B,preliminar,B,1,0.81,B
+33,75,Direito do Trabalho,A,definitivo,A,1,0.53,A)
+42,11,Direito Constitucional,B,definitivo,B,1,0.68,B
+23,7,Ética Profissional,B,definitivo,B,1,0.76,B
+15,8,,C,definitivo,C,1,0.55,C
+13,56,,D,preliminar,C,0,0.49,C
+19,33,Direito Administrativo,D,definitivo,D,1,0.48,D
+6,53,,D,preliminar,D,1,0.47,D
+28,1,Ética Profissional,D,preliminar,A,0,0.54,A
+47,62,Direito Penal,C,definitivo,C,1,0.7,C
+20,11,Direito Constitucional,D,definitivo,D,1,0.36,D)
+7,7,,B,preliminar,B,1,0.9,B
+7,80,,C,preliminar,B,0,1.33,B
+13,4,,A,preliminar,A,1,0.26,A
+37,33,Direito Administrativo,D,definitivo,D,1,0.76,D
+46,59,Direito Penal,A,definitivo,A,1,0.45,A
+32,3,Ética Profissional,D,preliminar,C,0,0.71,C
+22,77,Processo do Trabalho,C,definitivo,C,1,0.57,C
+28,2,Ética Profissional,B,preliminar,B,1,0.57,B
+43,61,Direito Penal,D,definitivo,A,0,0.54,A
+17,35,Direito Ambiental,A,definitivo,A,1,0.4,A
+4,10,,B,preliminar,B,1,0.35,B
+31,3,Ética Profissional,B,preliminar,B,1,0.52,B
+37,27,Direito Tributário,D,definitivo,A,0,0.83,A
+25,24,Direito Financeiro,D,preliminar,D,1,0.48,D
+11,25,,D,preliminar,D,1,0.46,D)
+39,43,Estatuto da Criança e do Adolescente,B,definitivo,B,1,0.74,B
+11,13,,B,preliminar,B,1,0.38,B
+43,75,Direito do Trabalho,D,definitivo,D,1,0.89,D
+20,30,Direito Administrativo,A,definitivo,A,1,0.56,A
+19,34,Direito Administrativo,C,definitivo,C,1,0.68,C
+37,74,Direito do Trabalho,B,definitivo,B,1,0.69,B
+36,34,Direito Administrativo,A,definitivo,A,1,0.67,A
+21,7,Ética Profissional,C,preliminar,A,0,0.72,A
+12,61,,B,preliminar,B,1,0.47,B
+10,17,,D,definitivo,D,1,0.55,D
+6,15,,C,preliminar,C,1,0.52,C
+35,57,Direito Penal,C,preliminar,C,1,0.77,C
+7,14,,C,preliminar,C,1,1.63,C
+22,58,Direito Penal,C,definitivo,C,1,0.53,C
+37,59,Direito Penal,C,definitivo,C,1,0.64,C
+37,64,Processo Penal,D,definitivo,D,1,0.81,D
+11,20,,C,preliminar,C,1,0.46,C
+27,50,Direito Empresarial,B,preliminar,B,1,0.34,B
+39,50,Direito Empresarial,A,definitivo,A,1,0.54,A
+28,52,Processo Civil,A,preliminar,A,1,0.65,A)
+29,17,Direitos Humanos,D,preliminar,C,0,0.6,C
+22,80,Processo do Trabalho,B,definitivo,B,1,0.38,B
+20,10,Filosofia do Direito,C,definitivo,C,1,0.67,C
+7,56,,C,preliminar,D,0,0.62,D)
+7,69,,A,preliminar,C,0,1.65,C
+47,28,Direito Tributário,B,definitivo,D,0,0.39,D
+6,32,,B,preliminar,D,0,0.58,D
+22,66,Processo Penal,B,definitivo,B,1,1.01,B
+39,37,Direito Civil,C,definitivo,C,1,0.87,C
+25,25,Direito Tributário,C,preliminar,C,1,0.5,C
+5,39,,C,preliminar,C,1,0.36,C
+9,1,,D,preliminar,D,1,0.35,D
+14,69,,B,preliminar,B,1,0.47,B
+9,56,,B,preliminar,A,0,0.49,A
+8,30,,A,definitivo,A,1,0.43,A
+43,72,Direito do Trabalho,B,definitivo,B,1,0.6,B
+39,60,Direito Penal,B,definitivo,B,1,0.37,B
+16,31,Direito Administrativo,D,definitivo,C,0,0.78,C
+20,61,Direito Penal,D,definitivo,D,1,0.58,D
+19,71,Direito do Trabalho,D,definitivo,D,1,0.47,D)
+26,57,Direito Penal,B,preliminar,B,1,0.48,B
+11,24,,A,preliminar,A,1,0.42,A
+12,39,,B,preliminar,B,1,0.58,B
+13,49,,D,preliminar,A,0,0.67,A
+45,37,Direito Civil,C,definitivo,D,0,0.54,D)
+7,9,,D,preliminar,B,0,0.47,B
+36,23,Direito Financeiro,C,definitivo,C,1,0.73,C
+13,11,,B,preliminar,B,1,0.37,B
+21,80,Processo do Trabalho,D,preliminar,A,0,0.48,A
+29,7,Ética Profissional,B,preliminar,B,1,0.77,B
+38,34,Direito Administrativo,D,definitivo,D,1,0.54,D)
+12,58,,D,preliminar,D,1,0.6,D
+42,52,Processo Civil,C,definitivo,B,0,0.6,B
+23,19,Direito Eleitoral,B,definitivo,B,1,0.58,B
+42,39,Direito Civil,C,definitivo,C,1,0.71,C
+41,80,Processo do Trabalho,A,definitivo,A,1,0.59,A
+44,10,Filosofia do Direito,D,definitivo,D,1,0.63,D)
+18,72,Direito do Trabalho,C,definitivo,C,1,0.39,C
+9,41,,B,preliminar,B,1,0.69,B
+18,5,Ética Profissional,A,definitivo,A,1,0.7,A
+29,5,Ética Profissional,A,preliminar,B,0,0.7,B
+38,55,Processo Civil,A,definitivo,A,1,0.79,A
+43,58,Direito Penal,D,definitivo,D,1,0.64,D
+47,13,Direito Constitucional,D,definitivo,D,1,0.53,D
+22,36,Direito Ambiental,C,definitivo,C,1,0.49,C
+41,50,Direito Empresarial,B,definitivo,B,1,0.49,B
+47,16,Direito Constitucional,A,definitivo,A,1,0.59,A
+38,53,Processo Civil,D,definitivo,D,1,0.62,D
+9,63,,A,preliminar,C,0,0.58,C
+11,70,,A,preliminar,A,1,0.6,A
+21,53,Processo Civil,A,preliminar,A,1,0.43,A
+17,53,Processo Civil,B,definitivo,B,1,0.63,B
+27,41,Direito Civil,D,preliminar,D,1,0.5,D
+16,24,Direito Financeiro,B,definitivo,B,1,0.48,B
+22,34,Direito Administrativo,D,definitivo,C,0,0.68,C
+17,62,Direito Penal,C,definitivo,C,1,0.54,C
+17,37,Direito Civil,C,definitivo,C,1,0.45,C
+43,52,Processo Civil,D,definitivo,D,1,0.65,D
+22,64,Processo Penal,A,definitivo,A,1,0.84,A
+34,73,Direito do Trabalho,A,preliminar,B,0,0.62,B
+41,56,Processo Civil,A,definitivo,C,0,0.67,C
+24,56,Processo Civil,B,preliminar,D,0,0.54,D)
+15,32,,D,definitivo,D,1,0.56,D
+4,55,,C,preliminar,C,1,0.43,C
+24,66,Processo Penal,B,preliminar,B,1,0.65,B
+34,21,Direito Internacional,B,preliminar,B,1,0.53,B
+31,37,Direito Civil,B,preliminar,B,1,0.67,B
+10,59,,B,definitivo,B,1,0.45,B
+32,15,Direito Constitucional,A,preliminar,A,1,0.77,A
+32,65,Processo Penal,D,preliminar,A,0,0.71,A
+18,56,Processo Civil,D,definitivo,D,1,0.89,D
+46,2,Ética Profissional,D,definitivo,D,1,0.57,D
+42,76,Processo do Trabalho,A,definitivo,D,0,0.56,D
+30,55,Processo Civil,C,preliminar,C,1,0.58,C
+24,74,Direito do Trabalho,B,preliminar,B,1,0.48,B
+25,17,Direitos Humanos,C,preliminar,C,1,0.45,C
+14,26,,C,preliminar,C,1,0.62,C
+26,12,Direito Constitucional,A,preliminar,A,1,0.75,A
+31,10,Filosofia do Direito,A,preliminar,A,1,0.71,A
+47,38,Direito Civil,A,definitivo,A,1,1.64,A
+25,63,Processo Penal,A,preliminar,D,0,0.24,D
+32,45,Direito do Consumidor,C,preliminar,C,1,1.04,C
+26,25,Direito Tributário,B,preliminar,A,0,0.69,A)
+28,39,Direito Civil,B,preliminar,B,1,0.8,B
+24,13,Direito Constitucional,B,preliminar,B,1,0.62,B
+15,3,,B,definitivo,B,1,0.39,B
+16,36,Direito Ambiental,A,definitivo,A,1,0.51,A
+27,71,Direito do Trabalho,A,preliminar,B,0,0.51,B
+31,44,Estatuto da Criança e do Adolescente,A,preliminar,A,1,0.59,A
+23,27,Direito Tributário,C,definitivo,C,1,0.58,C
+18,73,Direito do Trabalho,A,definitivo,A,1,0.4,A
+15,63,,D,definitivo,D,1,0.45,D)
+18,25,Direito Tributário,A,definitivo,A,1,0.37,A
+30,14,Direito Constitucional,A,preliminar,D,0,0.7,D
+14,18,,C,preliminar,D,0,0.5,D
+17,66,Processo Penal,D,definitivo,D,1,0.59,D
+32,76,Processo do Trabalho,B,preliminar,B,1,0.58,B
+45,31,Direito Administrativo,D,definitivo,D,1,0.67,D
+28,7,Ética Profissional,D,preliminar,B,0,0.58,B
+47,9,Filosofia do Direito,D,definitivo,D,1,0.58,D
+30,17,Direitos Humanos,C,preliminar,D,0,0.65,D
+42,37,Direito Civil,D,definitivo,D,1,0.79,D
+31,27,Direito Tributário,A,preliminar,A,1,0.64,A
+8,8,,B,definitivo,B,1,0.77,B
+25,8,Ética Profissional,C,preliminar,C,1,0.56,C
+30,8,Ética Profissional,B,preliminar,D,0,0.56,D
+6,63,,A,preliminar,A,1,0.48,A
+18,70,Direito Previdenciário,D,definitivo,D,1,0.51,D
+23,24,Direito Financeiro,A,definitivo,A,1,0.61,A
+36,66,Processo Penal,B,definitivo,B,1,0.63,B
+27,43,Estatuto da Criança e do Adolescente,B,preliminar,B,1,0.68,B
+28,60,Direito Penal,D,preliminar,C,0,0.89,C
+18,14,Direito Constitucional,A,definitivo,A,1,0.41,A
+13,17,,C,preliminar,C,1,0.36,C
+28,10,Filosofia do Direito,B,preliminar,B,1,0.47,B
+29,8,Ética Profissional,B,preliminar,A,0,0.68,A
+20,43,Estatuto da Criança e do Adolescente,C,definitivo,C,1,0.69,C
+40,44,Estatuto da Criança e do Adolescente,C,definitivo,A,0,0.61,A
+8,19,,C,definitivo,D,0,0.63,D
+47,11,Direito Constitucional,C,definitivo,C,1,0.78,C
+5,13,,C,preliminar,C,1,0.37,C
+30,30,Direito Administrativo,A,preliminar,B,0,0.9,B
+31,50,Direito Empresarial,A,preliminar,A,1,0.76,A
+12,17,,C,preliminar,C,1,0.63,C
+26,73,Direito do Trabalho,D,preliminar,A,0,1.05,A
+13,26,,C,preliminar,C,1,0.48,C
+24,14,Direito Constitucional,A,preliminar,A,1,0.79,A
+42,40,Direito Civil,B,definitivo,B,1,0.44,B
+46,77,Processo do Trabalho,D,definitivo,C,0,0.6,C
+45,60,Direito Penal,C,definitivo,C,1,0.56,C
+28,65,Processo Penal,A,preliminar,D,0,0.74,D)
+19,24,Direito Financeiro,C,definitivo,C,1,0.56,C
+31,35,Direito Ambiental,A,preliminar,D,0,0.72,D
+32,68,Processo Penal,D,preliminar,D,1,0.7,D
+16,7,Ética Profissional,B,definitivo,B,1,0.5,B
+29,44,Estatuto da Criança e do Adolescente,A,preliminar,A,1,0.59,A)
+38,74,Direito do Trabalho,B,definitivo,B,1,0.61,B
+37,3,Ética Profissional,B,definitivo,C,0,0.58,C
+45,66,Processo Penal,C,definitivo,C,1,0.52,C
+31,6,Ética Profissional,B,preliminar,C,0,0.58,C
+19,25,Direito Tributário,C,definitivo,A,0,0.39,A
+9,67,,A,preliminar,D,0,0.48,D)
+26,31,Direito Administrativo,C,preliminar,C,1,0.53,C
+34,51,Processo Civil,B,preliminar,B,1,0.66,B
+17,58,Direito Penal,D,definitivo,B,0,0.82,B
+17,38,Direito Civil,A,definitivo,A,1,0.48,A
+23,75,Direito do Trabalho,A,definitivo,D,0,0.46,D
+36,15,Direito Constitucional,C,definitivo,C,1,0.66,C
+11,53,,B,preliminar,B,1,0.67,B
+41,44,Estatuto da Criança e do Adolescente,B,definitivo,B,1,0.82,B
+18,19,Direito Eleitoral,B,definitivo,B,1,0.73,B
+12,20,,D,preliminar,D,1,0.69,D
+47,31,Direito Administrativo,B,definitivo,B,1,0.65,B
+31,74,Direito do Trabalho,A,preliminar,A,1,0.6,A
+32,35,Direito Ambiental,C,preliminar,A,0,0.68,A
+41,1,Ética Profissional,B,definitivo,C,0,1.71,C
+13,38,,A,preliminar,A,1,0.21,A
+13,12,,D,preliminar,D,1,0.6,D
+4,68,,D,preliminar,D,1,0.76,D)
+43,23,Direito Financeiro,D,definitivo,D,1,0.83,D
+17,28,Direito Tributário,B,definitivo,B,1,0.65,B
+25,58,Direito Penal,C,preliminar,C,1,0.59,C
+15,41,,A,definitivo,B,0,0.63,B
+39,48,Direito Empresarial,B,definitivo,B,1,0.49,B
+16,56,Processo Civil,A,definitivo,A,1,0.8,A
+40,19,Direito Eleitoral,D,definitivo,B,0,0.47,B
+6,50,,D,preliminar,D,1,0.41,D)
+24,35,Direito Ambiental,D,preliminar,D,1,0.51,D
+9,51,,C,preliminar,C,1,0.41,C
+23,25,Direito Tributário,B,definitivo,B,1,0.53,B
+47,57,Direito Penal,B,definitivo,A,0,0.7,A)
+35,66,Processo Penal,D,preliminar,A,0,1.04,A
+7,74,,C,preliminar,C,1,2.16,C
+7,36,,B,preliminar,D,0,0.71,D
+9,19,,B,preliminar,D,0,0.39,D
+40,46,Direito do Consumidor,C,definitivo,B,0,0.8,B
+26,55,Processo Civil,A,preliminar,A,1,0.58,A
+45,39,Direito Civil,A,definitivo,A,1,0.96,A
+8,71,,C,definitivo,D,0,0.98,D
+6,1,,B,preliminar,B,1,0.44,B
+8,25,,B,definitivo,B,1,0.89,B
+29,49,Direito Empresarial,D,preliminar,D,1,0.48,D
+39,29,Direito Tributário,C,definitivo,C,1,0.68,C
+43,27,Direito Tributário,A,definitivo,A,1,0.5,A
+27,54,Processo Civil,D,preliminar,D,1,0.76,D
+7,48,,A,preliminar,A,1,0.45,A
+19,44,Estatuto da Criança e do Adolescente,A,definitivo,A,1,0.57,A
+33,26,Direito Tributário,A,definitivo,B,0,0.58,B
+13,75,,A,preliminar,C,0,0.52,C
+32,8,Ética Profissional,A,preliminar,B,0,0.71,B
+10,67,,C,definitivo,C,1,0.27,C
+24,46,Direito do Consumidor,A,preliminar,A,1,0.36,A
+42,38,Direito Civil,B,definitivo,B,1,0.52,B
+31,5,Ética Profissional,A,preliminar,A,1,0.57,A)
+19,35,Direito Ambiental,C,definitivo,C,1,0.63,C
+33,6,Ética Profissional,C,definitivo,B,0,0.58,B
+33,3,Ética Profissional,D,definitivo,C,0,0.38,C
+11,58,,B,preliminar,B,1,0.53,B
+37,38,Direito Civil,C,definitivo,C,1,0.75,C
+10,72,,B,definitivo,B,1,0.58,B
+38,11,Direito Constitucional,D,definitivo,D,1,0.7,D)
+35,70,Direito Previdenciário,C,preliminar,C,1,0.53,C
+41,71,Direito do Trabalho,A,definitivo,A,1,0.49,A
+41,17,Direitos Humanos,A,definitivo,A,1,0.86,A
+10,64,,C,definitivo,C,1,0.52,C
+14,8,,D,preliminar,D,1,0.56,D)
+27,36,Direito Ambiental,C,preliminar,C,1,0.5,C
+23,15,Direito Constitucional,A,definitivo,A,1,0.81,A
+43,10,Filosofia do Direito,D,definitivo,D,1,0.82,D
+20,36,Direito Ambiental,A,definitivo,A,1,0.43,A
+26,30,Direito Administrativo,B,preliminar,B,1,1.15,B
+27,19,Direito Eleitoral,B,preliminar,B,1,0.79,B
+11,74,,B,preliminar,D,0,0.79,D
+43,13,Direito Constitucional,B,definitivo,B,1,0.61,B
+45,16,Direito Constitucional,A,definitivo,A,1,0.61,A
+41,10,Filosofia do Direito,B,definitivo,B,1,0.48,B
+21,15,Direito Constitucional,D,preliminar,D,1,0.72,D)
+8,72,,C,definitivo,C,1,0.36,C
+28,80,Processo do Trabalho,B,preliminar,C,0,0.56,C
+33,65,Processo Penal,A,definitivo,C,0,0.66,C
+21,40,Direito Civil,A,preliminar,A,1,0.69,A
+33,9,Filosofia do Direito,D,definitivo,D,1,0.78,D
+8,14,,B,definitivo,C,0,0.37,C
+14,22,,C,preliminar,C,1,0.67,C
+20,77,Processo do Trabalho,C,definitivo,C,1,0.47,C
+31,40,Direito Civil,D,preliminar,D,1,0.67,D
+47,25,Direito Tributário,B,definitivo,B,1,0.46,B
+17,71,Direito do Trabalho,A,definitivo,A,1,0.55,A
+30,71,Direito do Trabalho,A,preliminar,A,1,0.42,A
+6,46,,C,preliminar,C,1,0.59,C
+34,7,Ética Profissional,C,preliminar,B,0,0.59,B
+40,78,Processo do Trabalho,C,definitivo,C,1,0.58,C
+5,56,,A,preliminar,A,1,0.61,A
+18,22,Direito Internacional,B,definitivo,B,1,0.72,B
+17,45,Direito do Consumidor,C,definitivo,C,1,0.51,C
+44,60,Direito Penal,C,definitivo,C,1,0.6,C
+35,26,Direito Tributário,A,preliminar,D,0,0.73,D
+32,77,Processo do Trabalho,B,preliminar,B,1,0.55,B
+34,2,Ética Profissional,C,preliminar,C,1,0.44,C
+5,54,,B,preliminar,B,1,0.39,B
+20,74,Direito do Trabalho,B,definitivo,B,1,0.57,B
+12,10,,C,preliminar,A,0,0.49,A
+45,47,Direito Empresarial,B,definitivo,D,0,0.69,D
+23,28,Direito Tributário,D,definitivo,D,1,0.65,D)
+35,38,Direito Civil,D,preliminar,D,1,0.69,D
+45,15,Direito Constitucional,D,definitivo,D,1,0.78,D
+27,62,Direito Penal,D,preliminar,A,0,0.56,A
+41,69,Direito Previdenciário,D,definitivo,D,1,0.53,D)
+46,4,Ética Profissional,A,definitivo,A,1,0.61,A
+18,59,Direito Penal,C,definitivo,C,1,0.4,C
+43,43,Estatuto da Criança e do Adolescente,B,definitivo,B,1,1.78,B
+47,72,Direito do Trabalho,D,definitivo,D,1,0.48,D
+20,24,Direito Financeiro,B,definitivo,D,0,1.08,D
+9,16,,C,preliminar,C,1,0.68,C
+36,2,Ética Profissional,A,definitivo,B,0,0.39,B
+13,15,,A,preliminar,B,0,0.61,B
+34,37,Direito Civil,B,preliminar,B,1,0.92,B
+41,15,Direito Constitucional,B,definitivo,D,0,0.67,D
+32,73,Direito do Trabalho,B,preliminar,B,1,0.43,B
+43,65,Processo Penal,A,definitivo,D,0,0.44,D
+28,55,Processo Civil,D,preliminar,D,1,0.64,D
+8,26,,C,definitivo,C,1,0.54,C
+14,72,,B,preliminar,B,1,0.55,B
+40,37,Direito Civil,B,definitivo,B,1,0.58,B
+10,75,,C,definitivo,C,1,0.28,C
+42,21,Direito Internacional,B,definitivo,C,0,0.47,C
+9,22,,C,preliminar,C,1,0.65,C
+45,18,Direitos Humanos,A,definitivo,A,1,0.64,A
+4,1,,D,preliminar,B,0,0.53,B
+29,9,Filosofia do Direito,C,preliminar,C,1,0.53,C
+31,32,Direito Administrativo,A,preliminar,A,1,0.64,A
+4,49,,A,preliminar,A,1,0.34,A)
+11,6,,C,preliminar,C,1,0.56,C
+30,13,Direito Constitucional,D,preliminar,D,1,0.84,D
+28,61,Direito Penal,A,preliminar,A,1,0.77,A
+15,13,,C,definitivo,A,0,0.56,A
+17,44,Estatuto da Criança e do Adolescente,C,definitivo,C,1,0.58,C
+10,76,,D,definitivo,D,1,0.43,D)
+40,72,Direito do Trabalho,A,definitivo,C,0,0.59,C
+28,31,Direito Administrativo,A,preliminar,A,1,0.58,A
+11,50,,B,preliminar,B,1,0.59,B
+6,48,,C,preliminar,C,1,0.36,C
+35,68,Processo Penal,B,preliminar,B,1,1.31,B
+45,22,Direito Internacional,C,definitivo,C,1,0.49,C
+40,13,Direito Constitucional,B,definitivo,B,1,0.55,B
+27,69,Direito Previdenciário,C,preliminar,C,1,0.51,C
+38,48,Direito Empresarial,D,definitivo,D,1,0.56,D
+27,47,Direito Empresarial,B,preliminar,B,1,0.51,B
+14,39,,D,preliminar,D,1,0.57,D
+43,46,Direito do Consumidor,D,definitivo,D,1,0.7,D
+18,58,Direito Penal,D,definitivo,D,1,0.58,D
+24,3,Ética Profissional,A,preliminar,D,0,0.66,D
+43,34,Direito Administrativo,C,definitivo,C,1,0.79,C
+11,11,,B,preliminar,B,1,0.4,B
+13,34,,B,preliminar,B,1,0.44,B
+18,45,Direito do Consumidor,B,definitivo,A,0,0.78,A
+24,76,Processo do Trabalho,A,preliminar,A,1,0.5,A
+35,51,Processo Civil,A,preliminar,A,1,1.91,A
+32,69,Direito Previdenciário,A,preliminar,A,1,0.28,A
+8,65,,A,definitivo,A,1,1.16,A)
+16,16,Direito Constitucional,B,definitivo,B,1,1.0,B
+45,74,Direito do Trabalho,B,definitivo,B,1,0.62,B
+28,70,Direito Previdenciário,D,preliminar,D,1,0.55,D
+47,6,Ética Profissional,D,definitivo,D,1,0.59,D
+39,26,Direito Tributário,D,definitivo,D,1,0.68,D
+36,44,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.73,D
+19,49,Direito Empresarial,A,definitivo,B,0,0.49,B
+19,77,Processo do Trabalho,D,definitivo,D,1,0.45,D
+45,40,Direito Civil,A,definitivo,A,1,0.6,A
+33,43,Estatuto da Criança e do Adolescente,B,definitivo,A,0,0.39,A
+46,3,Ética Profissional,C,definitivo,C,1,0.69,C
+20,4,Ética Profissional,D,definitivo,A,0,0.86,A
+8,53,,B,definitivo,B,1,0.67,B
+24,19,Direito Eleitoral,D,preliminar,D,1,0.54,D
+28,67,Processo Penal,A,preliminar,C,0,0.55,C
+46,31,Direito Administrativo,A,definitivo,A,1,0.81,A
+23,79,Processo do Trabalho,A,definitivo,C,0,0.47,C
+23,42,Direito Civil,B,definitivo,A,0,0.58,A)
+11,59,,B,preliminar,B,1,0.65,B
+19,23,Direito Financeiro,C,definitivo,A,0,0.53,A
+4,4,,D,preliminar,D,1,0.58,D)
+12,16,,A,preliminar,D,0,0.45,D)
+33,72,Direito do Trabalho,A,definitivo,A,1,0.56,A
+6,11,,B,preliminar,B,1,0.38,B
+9,62,,B,preliminar,A,0,0.46,A)
+20,58,Direito Penal,A,definitivo,A,1,0.56,A
+30,24,Direito Financeiro,B,preliminar,A,0,0.66,A)
+16,15,Direito Constitucional,C,definitivo,A,0,0.75,A
+19,7,Ética Profissional,D,definitivo,B,0,0.63,B
+8,34,,B,definitivo,B,1,1.0,B
+10,4,,B,definitivo,B,1,0.38,B
+40,2,Ética Profissional,C,definitivo,C,1,0.49,C
+45,43,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.63,D
+13,55,,D,preliminar,C,0,0.64,C
+28,36,Direito Ambiental,C,preliminar,B,0,0.72,B
+6,16,,A,preliminar,D,0,0.29,D
+4,62,,D,preliminar,D,1,0.72,D
+23,20,Direito Eleitoral,B,definitivo,B,1,0.64,B
+26,19,Direito Eleitoral,C,preliminar,,0,28.72,"A alternativa correta não está explicitamente listada entre as opções de forma tecnicamente precisa conforme a literalidade da CF/88 para o caso de arquivamento de inquérito policial por falta de diligências (que seria o *Audiência de Custódia* ou *Mandado de Segurança* ou *Ação Civil Pública* dependendo do contexto), mas analisando as opções dadas e a estrutura da questão:
+
+Nenhuma das alternativas (A, B, C, D) descreve o remédio constitucional padrão para o arquivamento de inquérito policial por falha investigativa (que seria o controle judicial do arquivamento ou ação civil pública). No entanto, em provas da OAB, quando a questão foca em ""violação de direitos humanos"" e ""institucional"", e as opções são limitadas, a questão pode estar mal formulada ou buscar uma interpretação específica.
+
+Reavaliando as opções sob a ótica da Constituição:
+A) Incorreto (MPF não entra direto no STF para isso).
+B) Incorreto (Não existe ""pedido de avocatória"" no STJ para continuidade de investigação policial).
+C) Incorreto (Não há deslocamento de competência para a Justiça Federal por falta de autoria).
+D) Incorreto (Ação internacional é subsidiária e não a ""opção processual prevista pela Constituição"" para o caso imediato).
+
+**Nota:** Como a questão parece conter um erro de formulação nas alternativas (pois nenhuma descreve o procedimento correto de controle de arquivamento ou ação civil pública), e você solicitou apenas a letra, não há uma resposta juridicamente correta entre as opções. Se for necessário escolher a ""menos incorreta"" em um contexto de direitos humanos, a D seria a única que menciona a Corte de Direitos Humanos, mas ela não é a via processual constitucional primária.
+
+Considerando que em exames da OAB, se a questão for anulada ou houver erro, não há resposta. Mas, se houver uma alternativa ""E"" omitida ou se a questão for de um simulado específico, a resposta correta deveria ser uma **Ação Civil Pública** ou **Mandado de Segurança**.
+
+Como não há alternativa correta, não é possível fornecer uma letra."
+38,17,Direitos Humanos,C,definitivo,C,1,0.75,C
+23,62,Direito Penal,B,definitivo,B,1,0.72,B
+40,67,Processo Penal,A,definitivo,A,1,0.55,A
+5,78,,A,preliminar,B,0,0.71,B
+29,27,Direito Tributário,A,preliminar,A,1,0.72,A
+6,47,,B,preliminar,B,1,0.71,B
+21,61,Direito Penal,B,preliminar,B,1,0.56,B
+25,80,Processo do Trabalho,A,preliminar,B,0,0.37,B
+26,33,Direito Administrativo,B,preliminar,B,1,0.49,B
+34,67,Processo Penal,C,preliminar,A,0,0.84,A
+16,11,Direito Constitucional,B,definitivo,A,0,0.41,A
+11,18,,B,preliminar,B,1,0.64,B
+46,9,Filosofia do Direito,B,definitivo,B,1,0.8,B
+17,60,Direito Penal,D,definitivo,A,0,0.51,A
+45,64,Processo Penal,A,definitivo,A,1,0.6,A
+39,17,Direitos Humanos,B,definitivo,B,1,0.49,B
+46,63,Processo Penal,D,definitivo,D,1,0.62,D
+46,48,Direito Empresarial,B,definitivo,D,0,0.5,D
+30,16,Direito Constitucional,B,preliminar,B,1,0.92,B
+7,13,,B,preliminar,B,1,1.29,B
+45,32,Direito Administrativo,A,definitivo,A,1,0.83,A
+42,20,Direito Eleitoral,D,definitivo,D,1,0.69,D)
+39,14,Direito Constitucional,C,definitivo,C,1,0.58,C
+36,40,Direito Civil,B,definitivo,B,1,0.61,B
+42,68,Processo Penal,C,definitivo,C,1,0.49,C
+33,63,Processo Penal,A,definitivo,A,1,0.68,A
+9,43,,B,preliminar,B,1,0.56,B
+39,57,Direito Penal,A,definitivo,A,1,0.55,A
+25,65,Processo Penal,B,preliminar,B,1,0.6,B
+46,53,Processo Civil,C,definitivo,A,0,0.6,A
+30,28,Direito Tributário,D,preliminar,B,0,0.79,B
+28,9,Filosofia do Direito,A,preliminar,A,1,0.5,A
+45,68,Processo Penal,D,definitivo,D,1,0.52,D)
+47,18,Direitos Humanos,A,definitivo,A,1,0.92,A
+41,13,Direito Constitucional,B,definitivo,B,1,0.73,B
+37,9,Filosofia do Direito,D,definitivo,D,1,0.57,D
+41,64,Processo Penal,A,definitivo,A,1,0.42,A
+10,79,,A,definitivo,D,0,0.29,D)
+33,5,Ética Profissional,B,definitivo,B,1,0.5,B
+36,39,Direito Civil,B,definitivo,B,1,0.54,B
+18,51,Processo Civil,C,definitivo,C,1,0.76,C
+36,14,Direito Constitucional,B,definitivo,B,1,0.84,B
+28,28,Direito Tributário,A,preliminar,A,1,0.61,A
+12,43,,C,preliminar,C,1,0.7,C
+47,37,Direito Civil,C,definitivo,C,1,0.57,C
+43,30,Direito Administrativo,D,definitivo,A,0,0.9,A
+38,50,Direito Empresarial,A,definitivo,A,1,0.54,A
+19,52,Processo Civil,A,definitivo,B,0,0.56,B
+42,8,Ética Profissional,A,definitivo,A,1,0.65,A
+19,75,Direito do Trabalho,A,definitivo,A,1,0.52,A
+16,5,Ética Profissional,B,definitivo,B,1,0.43,B
+19,50,Direito Empresarial,B,definitivo,B,1,0.7,B
+4,15,,D,preliminar,D,1,0.53,D
+20,16,Direito Constitucional,B,definitivo,A,0,0.58,A
+11,30,,A,preliminar,A,1,0.7,A
+20,54,Processo Civil,B,definitivo,B,1,0.58,B
+10,55,,A,definitivo,D,0,0.45,D
+41,38,Direito Civil,B,definitivo,B,1,0.49,B
+21,48,Direito Empresarial,A,preliminar,D,0,0.47,D
+15,56,,D,definitivo,D,1,0.51,D
+34,72,Direito do Trabalho,B,preliminar,B,1,0.63,B
+9,61,,B,preliminar,B,1,1.25,B
+36,21,Direito Internacional,D,definitivo,D,1,0.23,D)
+23,16,Direito Constitucional,C,definitivo,C,1,0.91,C
+40,4,Ética Profissional,C,definitivo,C,1,0.85,C
+17,1,Ética Profissional,C,definitivo,C,1,0.43,C
+39,9,Filosofia do Direito,D,definitivo,D,1,0.75,D
+42,53,Processo Civil,D,definitivo,D,1,0.73,D
+47,64,Processo Penal,D,definitivo,D,1,0.54,D)
+35,79,Processo do Trabalho,A,preliminar,D,0,0.54,D
+44,80,Processo do Trabalho,A,definitivo,C,0,0.7,C
+23,21,Direito Internacional,C,definitivo,C,1,0.47,C
+28,21,Direito Internacional,C,preliminar,C,1,0.35,C
+6,4,,B,preliminar,B,1,0.28,B
+32,18,Direitos Humanos,B,preliminar,B,1,0.83,B
+19,45,Direito do Consumidor,C,definitivo,C,1,0.55,C
+42,71,Direito do Trabalho,C,definitivo,B,0,0.59,B
+26,38,Direito Civil,D,preliminar,D,1,0.68,D
+11,27,,A,preliminar,B,0,0.35,B
+16,35,Direito Ambiental,C,definitivo,C,1,0.49,C
+7,15,,D,preliminar,D,1,2.03,D
+45,25,Direito Tributário,B,definitivo,D,0,0.35,D)
+39,22,Direito Internacional,A,definitivo,A,1,0.46,A
+14,12,,A,preliminar,A,1,0.52,A
+20,62,Direito Penal,D,definitivo,D,1,0.72,D
+23,45,Direito do Consumidor,C,definitivo,C,1,0.83,C
+42,47,Direito Empresarial,C,definitivo,C,1,0.39,C
+9,80,,A,preliminar,A,1,0.37,A
+29,78,Processo do Trabalho,C,preliminar,C,1,0.47,C
+17,21,Direito Internacional,D,definitivo,D,1,0.48,D
+38,28,Direito Tributário,D,definitivo,D,1,0.75,D
+32,36,Direito Ambiental,C,preliminar,B,0,0.72,B
+6,56,,B,preliminar,D,0,0.52,D
+5,53,,B,preliminar,B,1,0.49,B
+31,46,Direito do Consumidor,A,preliminar,A,1,0.48,A)
+19,38,Direito Civil,C,definitivo,A,0,0.84,A
+33,12,Direito Constitucional,A,definitivo,A,1,0.59,A
+41,54,Processo Civil,B,definitivo,A,0,0.72,A
+30,11,Direito Constitucional,D,preliminar,D,1,1.04,D
+6,78,,B,preliminar,B,1,0.35,B
+6,52,,A,preliminar,A,1,0.28,A
+7,30,,C,preliminar,C,1,1.33,C
+16,2,Ética Profissional,A,definitivo,C,0,0.28,C
+38,73,Direito do Trabalho,B,definitivo,B,1,0.51,B
+30,10,Filosofia do Direito,A,preliminar,A,1,0.75,A
+35,72,Direito do Trabalho,B,preliminar,A,0,0.58,A
+29,25,Direito Tributário,B,preliminar,B,1,0.55,B
+17,27,Direito Tributário,B,definitivo,B,1,0.59,B
+41,55,Processo Civil,C,definitivo,C,1,0.72,C
+21,34,Direito Administrativo,C,preliminar,C,1,0.51,C
+16,9,Filosofia do Direito,A,definitivo,D,0,0.48,D
+28,38,Direito Civil,A,preliminar,D,0,0.76,D
+27,30,Direito Administrativo,C,preliminar,C,1,0.66,C
+19,31,Direito Administrativo,C,definitivo,C,1,0.53,C
+20,46,Direito do Consumidor,C,definitivo,C,1,0.79,C
+38,20,Direito Eleitoral,B,definitivo,A,0,0.47,A
+31,70,Direito Previdenciário,B,preliminar,B,1,0.54,B
+28,41,Direito Civil,C,preliminar,B,0,0.5,B
+14,20,,B,preliminar,B,1,0.73,B
+40,62,Direito Penal,A,definitivo,C,0,0.86,C
+29,64,Processo Penal,C,preliminar,C,1,0.88,C
+27,63,Processo Penal,D,preliminar,B,0,0.61,B
+38,77,Processo do Trabalho,A,definitivo,A,1,0.59,A
+41,47,Direito Empresarial,C,definitivo,C,1,0.44,C
+13,76,,B,preliminar,B,1,0.65,B
+31,21,Direito Internacional,D,preliminar,D,1,0.86,D
+44,69,Direito Previdenciário,A,definitivo,A,1,0.59,A)
+13,29,,C,preliminar,C,1,0.59,C
+4,65,,A,preliminar,C,0,0.54,C
+41,39,Direito Civil,D,definitivo,D,1,0.52,D
+18,54,Processo Civil,B,definitivo,B,1,0.63,B
+34,43,Estatuto da Criança e do Adolescente,C,preliminar,C,1,0.53,C
+32,34,Direito Administrativo,D,preliminar,D,1,0.55,D)
+40,47,Direito Empresarial,B,definitivo,C,0,0.77,C
+47,70,Direito Previdenciário,D,definitivo,D,1,0.51,D
+8,54,,A,definitivo,B,0,0.53,B
+29,63,Processo Penal,D,preliminar,C,0,0.63,C
+40,17,Direitos Humanos,A,definitivo,A,1,0.62,A
+36,74,Direito do Trabalho,A,definitivo,A,1,0.68,A
+30,19,Direito Eleitoral,C,preliminar,C,1,0.65,C
+17,49,Direito Empresarial,C,definitivo,C,1,0.47,C
+47,33,Direito Administrativo,C,definitivo,C,1,0.67,C
+45,21,Direito Internacional,D,definitivo,C,0,0.44,C
+45,42,Direito Civil,D,definitivo,A,0,0.96,A
+35,33,Direito Administrativo,B,preliminar,A,0,0.77,A
+14,74,,C,preliminar,C,1,0.39,C
+6,31,,B,preliminar,B,1,0.72,B
+29,54,Processo Civil,D,preliminar,D,1,0.8,D
+18,64,Processo Penal,D,definitivo,C,0,0.74,C
+4,31,,D,preliminar,D,1,0.51,D
+35,12,Direito Constitucional,B,preliminar,B,1,0.61,B
+35,8,Ética Profissional,A,preliminar,C,0,0.51,C
+19,27,Direito Tributário,C,definitivo,D,0,0.5,D
+10,38,,B,definitivo,A,0,0.6,A
+33,38,Direito Civil,C,definitivo,C,1,0.69,C
+23,6,Ética Profissional,A,definitivo,B,0,0.7,B
+7,1,,B,preliminar,B,1,1.18,B
+27,18,Direitos Humanos,D,preliminar,D,1,0.86,D
+31,75,Direito do Trabalho,A,preliminar,A,1,0.61,A)
+12,32,,C,preliminar,C,1,0.58,C
+7,50,,C,preliminar,C,1,0.59,C
+27,48,Direito Empresarial,D,preliminar,D,1,0.79,D
+32,16,Direito Constitucional,D,preliminar,D,1,0.6,D
+37,17,Direitos Humanos,B,definitivo,B,1,0.77,B
+46,5,Ética Profissional,D,definitivo,D,1,0.7,D
+13,22,,C,preliminar,C,1,0.57,C
+30,70,Direito Previdenciário,B,preliminar,B,1,0.65,B
+18,37,Direito Civil,A,definitivo,A,1,0.79,A)
+32,17,Direitos Humanos,B,preliminar,B,1,0.64,B
+26,42,Direito Civil,D,preliminar,D,1,0.55,D
+19,56,Processo Civil,D,definitivo,B,0,0.75,B
+45,2,Ética Profissional,A,definitivo,A,1,0.68,A
+5,45,,A,preliminar,B,0,0.42,B
+34,55,Processo Civil,A,preliminar,A,1,0.67,A
+6,23,,B,preliminar,B,1,0.62,B
+25,23,Direito Financeiro,C,preliminar,C,1,0.43,C
+4,73,,A,preliminar,C,0,0.58,C
+20,7,Ética Profissional,A,definitivo,C,0,0.76,C
+47,10,Filosofia do Direito,C,definitivo,C,1,0.6,C
+27,75,Direito do Trabalho,C,preliminar,C,1,0.49,C
+37,40,Direito Civil,C,definitivo,C,1,0.61,C
+32,37,Direito Civil,A,preliminar,A,1,0.9,A
+19,1,Ética Profissional,D,definitivo,D,1,0.54,D)
+13,50,,D,preliminar,D,1,0.49,D
+41,12,Direito Constitucional,C,definitivo,C,1,0.51,C
+24,78,Processo do Trabalho,A,preliminar,C,0,0.41,C
+12,7,,B,preliminar,B,1,0.47,B
+33,21,Direito Internacional,C,definitivo,C,1,0.84,C
+4,44,,C,preliminar,A,0,0.52,A
+25,39,Direito Civil,B,preliminar,B,1,0.62,B
+35,46,Direito do Consumidor,C,preliminar,C,1,0.68,C
+36,38,Direito Civil,B,definitivo,C,0,0.9,C
+36,16,Direito Constitucional,A,definitivo,A,1,0.79,A
+17,25,Direito Tributário,D,definitivo,D,1,0.68,D)
+6,36,,D,preliminar,D,1,0.43,D
+34,27,Direito Tributário,C,preliminar,C,1,0.59,C
+43,21,Direito Internacional,C,definitivo,C,1,0.6,C
+12,34,,D,preliminar,D,1,0.42,D
+18,40,Direito Civil,B,definitivo,B,1,0.6,B
+37,14,Direito Constitucional,B,definitivo,B,1,0.61,B
+18,50,Direito Empresarial,A,definitivo,A,1,0.62,A
+26,50,Direito Empresarial,C,preliminar,C,1,0.49,C
+42,42,Direito Civil,C,definitivo,C,1,0.69,C
+46,64,Processo Penal,B,definitivo,B,1,0.47,B
+34,53,Processo Civil,B,preliminar,B,1,0.58,B
+25,29,Direito Tributário,A,preliminar,A,1,0.45,A
+27,35,Direito Ambiental,B,preliminar,A,0,0.59,A
+18,57,Direito Penal,D,definitivo,D,1,0.68,D
+29,71,Direito do Trabalho,C,preliminar,C,1,0.79,C
+20,42,Direito Civil,D,definitivo,D,1,0.49,D
+19,78,Processo do Trabalho,C,definitivo,C,1,0.49,C
+17,23,Direito Financeiro,D,definitivo,D,1,0.56,D
+19,48,Direito Empresarial,C,definitivo,C,1,0.52,C
+19,30,Direito Administrativo,B,definitivo,B,1,0.61,B
+14,6,,B,preliminar,B,1,0.76,B
+25,53,Processo Civil,B,preliminar,B,1,0.62,B
+23,35,Direito Ambiental,A,definitivo,A,1,0.7,A
+33,29,Direito Tributário,C,definitivo,C,1,0.56,C
+8,50,,A,definitivo,A,1,1.25,A
+45,56,Processo Civil,D,definitivo,D,1,0.54,D)
+28,14,Direito Constitucional,D,preliminar,D,1,0.76,D
+16,30,Direito Administrativo,B,definitivo,B,1,0.58,B
+44,75,Direito do Trabalho,C,definitivo,B,0,0.67,B
+14,34,,A,preliminar,A,1,0.57,A
+26,48,Direito Empresarial,A,preliminar,A,1,0.49,A
+40,38,Direito Civil,C,definitivo,C,1,0.5,C
+12,13,,B,preliminar,B,1,0.29,B
+28,27,Direito Tributário,C,preliminar,A,0,0.67,A)
+18,68,Processo Penal,C,definitivo,C,1,0.53,C
+31,39,Direito Civil,C,preliminar,C,1,0.7,C
+30,65,Processo Penal,C,preliminar,C,1,0.85,C
+40,23,Direito Financeiro,A,definitivo,A,1,0.74,A
+21,47,Direito Empresarial,C,preliminar,C,1,1.35,C
+11,47,,C,preliminar,A,0,0.35,A
+41,3,Ética Profissional,B,definitivo,B,1,1.01,B
+36,59,Direito Penal,C,definitivo,C,1,1.21,C
+36,52,Processo Civil,D,definitivo,C,0,0.93,C
+5,36,,B,preliminar,B,1,0.97,B
+41,37,Direito Civil,D,definitivo,C,0,0.52,C
+14,66,,B,preliminar,B,1,0.69,B
+26,59,Direito Penal,D,preliminar,D,1,0.65,D
+45,20,Direito Eleitoral,A,definitivo,A,1,0.67,A
+30,63,Processo Penal,A,preliminar,D,0,0.86,D
+21,46,Direito do Consumidor,B,preliminar,B,1,0.68,B
+40,69,Direito Previdenciário,C,definitivo,B,0,0.54,B
+4,51,,C,preliminar,A,0,0.48,A
+40,20,Direito Eleitoral,A,definitivo,C,0,0.37,C
+36,62,Direito Penal,A,definitivo,A,1,0.92,A
+24,73,Direito do Trabalho,C,preliminar,C,1,0.49,C
+45,11,Direito Constitucional,C,definitivo,C,1,0.79,C
+9,9,,B,preliminar,C,0,0.51,C
+23,3,Ética Profissional,A,definitivo,C,0,0.91,C
+25,21,Direito Internacional,B,preliminar,A,0,0.6,A)
+4,25,,C,preliminar,C,1,0.61,C
+12,25,,A,preliminar,A,1,0.99,A
+47,79,Processo do Trabalho,C,definitivo,D,0,1.04,D
+34,54,Processo Civil,D,preliminar,D,1,0.74,D
+43,56,Processo Civil,B,definitivo,D,0,0.77,D
+11,78,,C,preliminar,B,0,0.7,B
+17,31,Direito Administrativo,C,definitivo,C,1,0.58,C
+33,40,Direito Civil,A,definitivo,A,1,0.77,A
+44,49,Direito Empresarial,B,definitivo,B,1,0.62,B
+11,37,,C,preliminar,D,0,0.51,D
+10,78,,C,definitivo,C,1,0.3,C
+21,50,Direito Empresarial,A,preliminar,C,0,0.51,C
+21,70,Direito Previdenciário,A,preliminar,C,0,0.68,C
+33,25,Direito Tributário,B,definitivo,D,0,0.58,D
+43,17,Direitos Humanos,C,definitivo,C,1,0.87,C
+35,49,Direito Empresarial,A,preliminar,D,0,0.65,D
+35,52,Processo Civil,B,preliminar,B,1,0.78,B
+11,36,,B,preliminar,B,1,0.53,B
+38,22,Direito Internacional,A,definitivo,A,1,0.36,A
+17,5,Ética Profissional,A,definitivo,B,0,0.66,B
+39,21,Direito Internacional,B,definitivo,B,1,0.49,B
+17,64,Processo Penal,A,definitivo,A,1,0.5,A
+26,18,Direitos Humanos,B,preliminar,B,1,0.69,B
+44,72,Direito do Trabalho,C,definitivo,D,0,0.55,D)
+8,66,,C,definitivo,C,1,2.38,C
+11,60,,D,preliminar,D,1,0.15,D)
+21,25,Direito Tributário,D,preliminar,C,0,0.26,C
+13,70,,D,preliminar,D,1,0.9,D
+6,59,,D,preliminar,B,0,0.67,B
+46,78,Processo do Trabalho,A,definitivo,A,1,0.58,A
+40,77,Processo do Trabalho,C,definitivo,C,1,0.79,C
+4,3,,C,preliminar,C,1,0.55,C
+35,53,Processo Civil,C,preliminar,C,1,0.52,C
+26,26,Direito Tributário,D,preliminar,D,1,0.59,D
+35,22,Direito Internacional,C,preliminar,A,0,0.52,A
+24,41,Direito Civil,B,preliminar,B,1,0.47,B
+32,51,Processo Civil,B,preliminar,A,0,0.58,A
+43,5,Ética Profissional,C,definitivo,C,1,0.57,C
+21,44,Estatuto da Criança e do Adolescente,D,preliminar,D,1,0.67,D)
+24,71,Direito do Trabalho,C,preliminar,C,1,0.57,C
+32,75,Direito do Trabalho,A,preliminar,A,1,0.59,A
+4,26,,A,preliminar,B,0,0.57,B
+34,50,Direito Empresarial,C,preliminar,C,1,0.42,C
+21,75,Direito do Trabalho,B,preliminar,B,1,0.52,B
+22,56,Processo Civil,C,definitivo,C,1,0.73,C
+8,7,,B,definitivo,D,0,1.05,D
+29,67,Processo Penal,B,preliminar,C,0,0.53,C
+14,43,,D,preliminar,D,1,0.83,D
+11,75,,B,preliminar,C,0,0.7,C
+26,67,Processo Penal,C,preliminar,C,1,0.67,C
+8,55,,C,definitivo,A,0,1.0,A
+39,6,Ética Profissional,D,definitivo,D,1,0.68,D
+13,74,,D,preliminar,D,1,0.63,D)
+25,38,Direito Civil,D,preliminar,D,1,0.67,D
+14,36,,B,preliminar,B,1,0.47,B
+15,5,,B,definitivo,C,0,0.47,C
+16,47,Direito Empresarial,D,definitivo,D,1,0.76,D
+13,60,,C,preliminar,C,1,0.8,C
+41,4,Ética Profissional,D,definitivo,D,1,0.72,D
+16,6,Ética Profissional,D,definitivo,D,1,0.6,D)
+42,57,Direito Penal,C,definitivo,A,0,0.5,A
+45,5,Ética Profissional,B,definitivo,D,0,0.85,D
+26,46,Direito do Consumidor,C,preliminar,C,1,0.66,C
+31,2,Ética Profissional,B,preliminar,D,0,0.77,D
+28,54,Processo Civil,B,preliminar,B,1,1.67,B
+37,76,Processo do Trabalho,A,definitivo,D,0,0.47,D) A de Luzia e a de Pedro.
+18,80,Processo do Trabalho,A,definitivo,C,0,0.84,C
+29,74,Direito do Trabalho,D,preliminar,D,1,1.26,D)
+38,7,Ética Profissional,D,definitivo,A,0,0.42,A)
+8,52,,C,definitivo,C,1,1.08,C
+45,26,Direito Tributário,C,definitivo,B,0,0.54,B
+34,33,Direito Administrativo,D,preliminar,B,0,0.77,B
+6,40,,A,preliminar,A,1,0.55,A
+38,43,Estatuto da Criança e do Adolescente,C,definitivo,C,1,0.68,C
+47,3,Ética Profissional,D,definitivo,D,1,0.81,D)
+14,25,,C,preliminar,D,0,0.47,D)
+44,77,Processo do Trabalho,D,definitivo,D,1,0.63,D)
+18,47,Direito Empresarial,C,definitivo,C,1,0.87,C
+15,55,,C,definitivo,C,1,0.81,C
+35,6,Ética Profissional,C,preliminar,D,0,0.57,D
+29,12,Direito Constitucional,C,preliminar,C,1,0.61,C
+17,80,Processo do Trabalho,A,definitivo,C,0,0.56,C
+32,27,Direito Tributário,C,preliminar,C,1,0.66,C
+41,25,Direito Tributário,D,definitivo,D,1,0.74,D
+5,20,,D,preliminar,A,0,0.37,A
+37,47,Direito Empresarial,C,definitivo,B,0,0.61,B
+34,78,Processo do Trabalho,A,preliminar,D,0,0.63,D
+25,11,Direito Constitucional,A,preliminar,A,1,0.7,A
+44,1,Ética Profissional,C,definitivo,A,0,0.78,A
+16,21,Direito Internacional,A,definitivo,B,0,0.61,B
+12,57,,C,preliminar,C,1,0.67,C
+7,79,,D,preliminar,A,0,0.97,A
+21,19,Direito Eleitoral,D,preliminar,D,1,0.59,D
+4,9,,C,preliminar,C,1,0.28,C
+19,26,Direito Tributário,C,definitivo,C,1,0.29,C
+27,57,Direito Penal,B,preliminar,B,1,0.71,B
+43,47,Direito Empresarial,A,definitivo,A,1,0.55,A
+38,13,Direito Constitucional,A,definitivo,A,1,0.63,A
+34,49,Direito Empresarial,C,preliminar,C,1,0.59,C
+47,51,Processo Civil,B,definitivo,B,1,0.5,B
+14,32,,B,preliminar,B,1,0.43,B
+47,48,Direito Empresarial,C,definitivo,C,1,0.76,C
+10,43,,A,definitivo,A,1,0.83,A
+20,34,Direito Administrativo,C,definitivo,B,0,0.78,B
+35,37,Direito Civil,D,preliminar,D,1,0.94,D
+46,55,Processo Civil,A,definitivo,A,1,0.64,A
+20,60,Direito Penal,C,definitivo,C,1,0.56,C
+26,36,Direito Ambiental,A,preliminar,A,1,0.72,A)
+43,7,Ética Profissional,D,definitivo,D,1,0.77,D)
+20,33,Direito Administrativo,B,definitivo,D,0,0.64,D
+24,59,Direito Penal,A,preliminar,A,1,0.61,A
+21,4,Ética Profissional,B,preliminar,A,0,0.99,A
+40,18,Direitos Humanos,B,definitivo,B,1,0.47,B
+41,41,Direito Civil,D,definitivo,D,1,0.44,D)
+6,24,,C,preliminar,C,1,0.7,C
+11,80,,C,preliminar,C,1,0.46,C
+33,51,Processo Civil,C,definitivo,C,1,0.57,C
+21,66,Processo Penal,A,preliminar,A,1,0.52,A
+38,42,Direito Civil,A,definitivo,B,0,0.59,B
+21,18,Direitos Humanos,C,preliminar,A,0,0.6,A
+6,61,,B,preliminar,B,1,0.51,B
+37,22,Direito Internacional,A,definitivo,A,1,0.69,A
+38,63,Processo Penal,C,definitivo,B,0,0.7,B
+20,18,Direitos Humanos,C,definitivo,C,1,0.76,C
+39,2,Ética Profissional,D,definitivo,C,0,0.5,C
+6,19,,C,preliminar,C,1,0.3,C
+30,56,Processo Civil,D,preliminar,B,0,0.7,B
+27,13,Direito Constitucional,A,preliminar,A,1,0.91,A
+31,31,Direito Administrativo,B,preliminar,C,0,0.69,C
+24,29,Direito Tributário,D,preliminar,D,1,0.59,D
+40,8,Ética Profissional,A,definitivo,D,0,0.58,D)
+37,62,Direito Penal,B,definitivo,B,1,0.64,B
+42,51,Processo Civil,B,definitivo,B,1,0.71,B
+23,55,Processo Civil,C,definitivo,C,1,0.9,C
+38,10,Filosofia do Direito,A,definitivo,A,1,0.69,A
+13,25,,A,preliminar,A,1,0.37,A
+14,40,,D,preliminar,D,1,0.62,D
+9,35,,D,preliminar,D,1,0.58,D
+8,1,,C,definitivo,C,1,1.04,C
+6,8,,A,preliminar,A,1,0.53,A)
+34,16,Direito Constitucional,A,preliminar,A,1,0.67,A
+5,38,,A,preliminar,A,1,0.83,A
+18,36,Direito Ambiental,C,definitivo,C,1,0.82,C
+36,61,Direito Penal,C,definitivo,C,1,0.69,C
+16,46,Direito do Consumidor,C,definitivo,D,0,0.61,D
+29,50,Direito Empresarial,B,preliminar,C,0,0.56,C
+5,5,,C,preliminar,C,1,0.39,C
+8,9,,C,definitivo,A,0,0.84,A
+44,16,Direito Constitucional,B,definitivo,B,1,0.58,B
+7,65,,A,preliminar,B,0,0.56,B
+9,32,,C,preliminar,C,1,0.51,C
+10,16,,B,definitivo,B,1,0.34,B
+11,33,,D,preliminar,D,1,0.49,D
+25,32,Direito Administrativo,D,preliminar,D,1,0.6,D
+20,14,Direito Constitucional,A,definitivo,A,1,0.54,A
+15,53,,C,definitivo,A,0,0.65,A
+11,14,,D,preliminar,C,0,0.39,C
+17,75,Direito do Trabalho,B,definitivo,D,0,0.49,D
+36,73,Direito do Trabalho,A,definitivo,A,1,0.6,A
+23,44,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.98,D
+42,62,Direito Penal,C,definitivo,D,0,0.8,D
+25,19,Direito Eleitoral,A,preliminar,A,1,0.85,A
+6,10,,D,preliminar,D,1,0.67,D)
+36,1,Ética Profissional,B,definitivo,C,0,0.74,C
+17,24,Direito Financeiro,B,definitivo,B,1,0.83,B
+12,68,,D,preliminar,D,1,0.47,D
+5,26,,C,preliminar,C,1,0.65,C
+18,71,Direito do Trabalho,A,definitivo,A,1,0.55,A
+12,74,,A,preliminar,C,0,0.39,C
+6,25,,D,preliminar,D,1,0.56,D
+29,31,Direito Administrativo,C,preliminar,A,0,0.56,A
+15,43,,A,definitivo,D,0,0.53,D
+39,54,Processo Civil,D,definitivo,D,1,0.77,D
+41,62,Direito Penal,C,definitivo,B,0,0.56,B
+21,30,Direito Administrativo,C,preliminar,C,1,0.49,C
+25,48,Direito Empresarial,B,preliminar,B,1,0.47,B
+43,59,Direito Penal,C,definitivo,C,1,0.56,C
+42,33,Direito Administrativo,A,definitivo,B,0,0.57,B
+45,4,Ética Profissional,C,definitivo,C,1,0.76,C
+40,34,Direito Administrativo,D,definitivo,D,1,0.64,D)
+16,80,Processo do Trabalho,C,definitivo,C,1,0.54,C
+12,8,,C,preliminar,A,0,0.44,A
+27,25,Direito Tributário,A,preliminar,C,0,1.7,C
+47,44,Estatuto da Criança e do Adolescente,B,definitivo,B,1,0.25,B
+38,5,Ética Profissional,C,definitivo,C,1,0.26,C
+39,44,Estatuto da Criança e do Adolescente,B,definitivo,B,1,1.31,B
+34,64,Processo Penal,C,preliminar,C,1,1.27,C
+13,79,,A,preliminar,A,1,0.59,A
+11,28,,B,preliminar,B,1,0.37,B
+42,17,Direitos Humanos,A,definitivo,A,1,0.57,A
+12,14,,C,preliminar,D,0,0.62,D
+25,26,Direito Tributário,B,preliminar,B,1,0.57,B
+46,10,Filosofia do Direito,C,definitivo,C,1,0.36,C
+34,14,Direito Constitucional,A,preliminar,A,1,0.57,A
+29,75,Direito do Trabalho,D,preliminar,D,1,0.65,D)
+18,29,Direito Tributário,A,definitivo,A,1,0.61,A
+28,42,Direito Civil,D,preliminar,D,1,0.41,D
+18,3,Ética Profissional,A,definitivo,C,0,0.49,C
+19,42,Direito Civil,B,definitivo,B,1,0.71,B
+7,19,,C,preliminar,D,0,0.83,D
+18,63,Processo Penal,C,definitivo,D,0,0.51,D)
+21,54,Processo Civil,C,preliminar,D,0,0.64,D
+20,64,Processo Penal,A,definitivo,B,0,0.45,B
+19,55,Processo Civil,D,definitivo,D,1,0.54,D
+15,42,,A,definitivo,C,0,0.48,C
+36,46,Direito do Consumidor,A,definitivo,B,0,0.59,B
+29,13,Direito Constitucional,A,preliminar,A,1,0.8,A
+9,6,,B,preliminar,B,1,0.44,B
+39,19,Direito Eleitoral,A,definitivo,A,1,0.57,A
+26,21,Direito Internacional,D,preliminar,D,1,0.54,D
+37,13,Direito Constitucional,A,definitivo,A,1,0.71,A
+6,45,,C,preliminar,C,1,0.56,C
+11,63,,C,preliminar,C,1,0.66,C
+20,25,Direito Tributário,B,definitivo,B,1,0.42,B
+26,71,Direito do Trabalho,A,preliminar,A,1,0.85,A
+9,13,,C,preliminar,B,0,0.28,B
+13,54,,A,preliminar,B,0,0.48,B
+32,26,Direito Tributário,B,preliminar,D,0,0.52,D
+14,52,,C,preliminar,C,1,0.61,C
+10,13,,D,definitivo,D,1,0.42,D)
+19,3,Ética Profissional,C,definitivo,C,1,0.74,C
+46,13,Direito Constitucional,B,definitivo,B,1,0.73,B
+33,52,Processo Civil,A,definitivo,A,1,0.63,A)
+37,20,Direito Eleitoral,A,definitivo,C,0,0.36,C
+35,36,Direito Ambiental,C,preliminar,D,0,0.86,D
+28,4,Ética Profissional,A,preliminar,D,0,0.8,D
+39,65,Processo Penal,D,definitivo,D,1,0.87,D
+40,71,Direito do Trabalho,B,definitivo,B,1,0.52,B
+10,60,,A,definitivo,A,1,0.72,A
+16,70,Direito Previdenciário,C,definitivo,C,1,0.61,C
+27,65,Processo Penal,D,preliminar,C,0,0.69,C
+31,23,Direito Financeiro,B,preliminar,B,1,0.58,B
+26,72,Direito do Trabalho,B,preliminar,D,0,0.39,D
+45,53,Processo Civil,D,definitivo,C,0,0.6,C
+25,52,Processo Civil,B,preliminar,B,1,0.66,B
+10,54,,D,definitivo,D,1,0.43,D)
+5,80,,D,preliminar,B,0,0.53,B
+26,41,Direito Civil,D,preliminar,D,1,0.49,D
+44,28,Direito Tributário,B,definitivo,B,1,0.65,B
+25,61,Direito Penal,A,preliminar,B,0,0.66,B
+25,78,Processo do Trabalho,B,preliminar,A,0,0.51,A
+31,1,Ética Profissional,D,preliminar,C,0,0.37,C
+7,12,,B,preliminar,B,1,0.86,B
+35,1,Ética Profissional,C,preliminar,C,1,0.85,C
+24,33,Direito Administrativo,B,preliminar,B,1,0.4,B
+31,55,Processo Civil,C,preliminar,C,1,1.21,C
+21,3,Ética Profissional,B,preliminar,C,0,0.7,C
+5,18,,D,preliminar,A,0,0.4,A
+15,65,,C,definitivo,C,1,0.97,C
+46,27,Direito Tributário,B,definitivo,B,1,0.71,B
+17,13,Direito Constitucional,C,definitivo,C,1,0.57,C
+6,34,,D,preliminar,A,0,0.55,A
+12,76,,C,preliminar,C,1,0.58,C
+19,37,Direito Civil,B,definitivo,B,1,0.58,B
+42,32,Direito Administrativo,A,definitivo,D,0,0.77,D
+9,39,,D,preliminar,D,1,0.45,D)
+45,51,Processo Civil,B,definitivo,B,1,0.58,B
+6,18,,A,preliminar,A,1,0.37,A
+31,60,Direito Penal,C,preliminar,C,1,0.58,C
+15,61,,B,definitivo,B,1,0.73,B
+22,32,Direito Administrativo,D,definitivo,D,1,0.49,D
+47,20,Direito Eleitoral,B,definitivo,B,1,0.72,B
+13,77,,B,preliminar,A,0,0.55,A
+7,45,,C,preliminar,D,0,0.79,D
+23,4,Ética Profissional,C,definitivo,A,0,0.58,A
+24,68,Processo Penal,D,preliminar,D,1,0.63,D
+12,53,,A,preliminar,C,0,0.45,C
+45,55,Processo Civil,B,definitivo,B,1,0.62,B
+26,4,Ética Profissional,C,preliminar,C,1,0.75,C
+46,42,Direito Civil,B,definitivo,B,1,0.73,B
+42,4,Ética Profissional,A,definitivo,A,1,0.6,A
+9,45,,D,preliminar,A,0,0.66,A
+47,54,Processo Civil,D,definitivo,D,1,0.77,D
+39,39,Direito Civil,B,definitivo,A,0,0.6,A
+36,79,Processo do Trabalho,C,definitivo,C,1,0.66,C
+40,48,Direito Empresarial,A,definitivo,A,1,0.44,A)
+13,6,,B,preliminar,B,1,0.34,B
+36,60,Direito Penal,D,definitivo,D,1,0.57,D)
+29,11,Direito Constitucional,D,preliminar,D,1,0.92,D
+14,76,,D,preliminar,D,1,0.55,D)
+32,13,Direito Constitucional,B,preliminar,B,1,0.58,B
+40,6,Ética Profissional,C,definitivo,C,1,0.6,C
+14,30,,B,preliminar,B,1,0.65,B
+40,56,Processo Civil,C,definitivo,C,1,1.06,C
+13,35,,D,preliminar,D,1,0.38,D)
+34,28,Direito Tributário,D,preliminar,D,1,0.63,D
+45,9,Filosofia do Direito,B,definitivo,B,1,0.4,B
+29,18,Direitos Humanos,B,preliminar,A,0,1.19,A
+23,9,Filosofia do Direito,D,definitivo,D,1,0.25,D
+39,77,Processo do Trabalho,B,definitivo,B,1,0.38,B
+31,73,Direito do Trabalho,B,preliminar,B,1,0.71,B
+26,5,Ética Profissional,A,preliminar,A,1,0.76,A
+14,70,,C,preliminar,C,1,0.52,C
+45,1,Ética Profissional,A,definitivo,A,1,0.59,A
+30,38,Direito Civil,D,preliminar,D,1,0.7,D
+8,76,,C,definitivo,C,1,0.47,C
+27,33,Direito Administrativo,A,preliminar,D,0,0.49,D
+31,19,Direito Eleitoral,D,preliminar,D,1,0.68,D
+21,60,Direito Penal,A,preliminar,D,0,0.58,D
+6,67,,C,preliminar,C,1,0.41,C
+32,6,Ética Profissional,B,preliminar,B,1,0.62,B
+21,5,Ética Profissional,C,preliminar,C,1,0.65,C
+47,23,Direito Financeiro,A,definitivo,C,0,0.86,C
+37,6,Ética Profissional,C,definitivo,A,0,0.5,A
+32,7,Ética Profissional,D,preliminar,C,0,0.88,C
+4,17,,B,preliminar,B,1,0.41,B
+37,71,Direito do Trabalho,A,definitivo,A,1,0.71,A
+25,12,Direito Constitucional,C,preliminar,C,1,0.42,C
+4,59,,D,preliminar,D,1,0.41,D
+6,41,,C,preliminar,C,1,0.51,C
+9,76,,C,preliminar,C,1,0.32,C
+16,39,Direito Civil,B,definitivo,B,1,0.59,B
+13,30,,A,preliminar,A,1,0.32,A
+17,51,Processo Civil,A,definitivo,B,0,0.4,B
+4,46,,D,preliminar,D,1,0.31,D
+45,14,Direito Constitucional,A,definitivo,A,1,0.62,A
+13,62,,D,preliminar,A,0,0.43,A
+37,11,Direito Constitucional,D,definitivo,D,1,1.8,D)
+35,14,Direito Constitucional,D,preliminar,D,1,0.2,D
+43,70,Direito Previdenciário,D,definitivo,C,0,0.41,C
+31,71,Direito do Trabalho,A,preliminar,A,1,1.22,A
+30,50,Direito Empresarial,A,preliminar,A,1,0.74,A
+34,47,Direito Empresarial,D,preliminar,D,1,0.88,D
+5,37,,A,preliminar,A,1,0.63,A
+44,12,Direito Constitucional,D,definitivo,D,1,0.65,D)
+33,41,Direito Civil,A,definitivo,A,1,0.5,A
+4,43,,A,preliminar,B,0,0.65,B
+9,23,,A,preliminar,A,1,0.39,A
+42,64,Processo Penal,A,definitivo,A,1,0.59,A
+35,69,Direito Previdenciário,D,preliminar,A,0,0.52,A
+33,16,Direito Constitucional,C,definitivo,C,1,0.68,C
+15,48,,C,definitivo,C,1,0.5,C
+36,28,Direito Tributário,A,definitivo,A,1,0.6,A
+8,13,,A,definitivo,B,0,0.82,B
+33,1,Ética Profissional,D,definitivo,D,1,0.4,D
+42,70,Direito Previdenciário,B,definitivo,C,0,0.42,C
+7,77,,D,preliminar,D,1,1.98,D
+15,67,,B,definitivo,B,1,0.8,B
+31,49,Direito Empresarial,A,preliminar,A,1,0.75,A
+16,42,Direito Civil,C,definitivo,C,1,0.47,C
+12,55,,C,preliminar,C,1,0.76,C
+4,56,,C,preliminar,C,1,0.3,C
+18,78,Processo do Trabalho,C,definitivo,C,1,0.6,C
+10,65,,A,definitivo,A,1,0.41,A
+26,51,Processo Civil,D,preliminar,D,1,0.48,D
+6,43,,A,preliminar,A,1,0.62,A
+28,32,Direito Administrativo,C,preliminar,C,1,0.74,C
+9,3,,C,preliminar,D,0,0.47,D)
+16,62,Direito Penal,C,definitivo,C,1,0.66,C
+40,74,Direito do Trabalho,D,definitivo,D,1,0.57,D)
+15,52,,A,definitivo,A,1,0.63,A
+18,79,Processo do Trabalho,A,definitivo,A,1,0.5,A)
+38,9,Filosofia do Direito,A,definitivo,A,1,0.52,A
+16,55,Processo Civil,B,definitivo,A,0,0.5,A)
+39,69,Direito Previdenciário,C,definitivo,A,0,0.53,A
+45,28,Direito Tributário,B,definitivo,B,1,0.72,B
+10,12,,B,definitivo,B,1,0.69,B
+45,62,Direito Penal,B,definitivo,C,0,0.53,C
+5,6,,D,preliminar,D,1,0.41,D)
+21,79,Processo do Trabalho,C,preliminar,A,0,0.49,A
+21,9,Filosofia do Direito,D,preliminar,D,1,0.53,D
+20,53,Processo Civil,D,definitivo,B,0,0.55,B
+47,40,Direito Civil,A,definitivo,A,1,0.6,A
+20,45,Direito do Consumidor,D,definitivo,D,1,0.69,D
+7,11,,B,preliminar,B,1,0.73,B
+22,42,Direito Civil,B,definitivo,B,1,0.41,B
+4,7,,B,preliminar,B,1,0.3,B
+5,73,,D,preliminar,A,0,0.46,A)
+11,8,,B,preliminar,A,0,0.4,A
+43,8,Ética Profissional,C,definitivo,C,1,0.77,C
+14,56,,A,preliminar,C,0,0.68,C
+37,49,Direito Empresarial,A,definitivo,A,1,0.33,A
+16,23,Direito Financeiro,C,definitivo,C,1,0.71,C
+5,44,,A,preliminar,A,1,0.79,A
+24,15,Direito Constitucional,B,preliminar,B,1,0.67,B
+30,35,Direito Ambiental,A,preliminar,A,1,0.86,A
+7,33,,D,preliminar,D,1,0.53,D
+28,34,Direito Administrativo,D,preliminar,D,1,0.51,D)
+28,69,Direito Previdenciário,B,preliminar,C,0,0.86,C
+41,51,Processo Civil,D,definitivo,D,1,0.8,D
+28,50,Direito Empresarial,C,preliminar,C,1,0.47,C
+22,12,Direito Constitucional,D,definitivo,D,1,0.56,D
+32,66,Processo Penal,C,preliminar,C,1,0.6,C
+32,61,Direito Penal,D,preliminar,D,1,0.55,D
+21,14,Direito Constitucional,B,preliminar,B,1,0.46,B
+43,49,Direito Empresarial,D,definitivo,D,1,0.55,D
+11,55,,C,preliminar,D,0,0.49,D
+7,60,,B,preliminar,B,1,2.18,B
+5,7,,C,preliminar,C,1,0.19,C
+35,10,Filosofia do Direito,B,preliminar,B,1,0.27,B
+15,6,,D,definitivo,D,1,1.17,D
+39,61,Direito Penal,D,definitivo,D,1,0.64,D)
+39,15,Direito Constitucional,A,definitivo,A,1,0.63,A
+46,17,Direitos Humanos,B,definitivo,B,1,0.82,B
+29,4,Ética Profissional,C,preliminar,C,1,0.58,C
+46,7,Ética Profissional,C,definitivo,C,1,0.65,C
+29,76,Processo do Trabalho,A,preliminar,B,0,0.47,B
+44,38,Direito Civil,C,definitivo,C,1,0.53,C
+38,80,Processo do Trabalho,D,definitivo,D,1,0.7,D
+14,79,,A,preliminar,A,1,0.64,A)
+15,77,,B,definitivo,B,1,0.44,B
+35,23,Direito Financeiro,B,preliminar,B,1,0.67,B
+25,51,Processo Civil,A,preliminar,A,1,0.47,A
+11,73,,B,preliminar,B,1,0.49,B
+12,26,,A,preliminar,A,1,0.39,A
+17,15,Direito Constitucional,C,definitivo,D,0,0.83,D
+15,80,,C,definitivo,B,0,0.36,B
+40,53,Processo Civil,B,definitivo,B,1,0.88,B
+39,46,Direito do Consumidor,B,definitivo,B,1,0.68,B
+33,67,Processo Penal,D,definitivo,C,0,0.66,C
+13,19,,D,preliminar,B,0,0.48,B
+21,31,Direito Administrativo,D,preliminar,D,1,0.54,D
+26,68,Processo Penal,D,preliminar,D,1,0.54,D
+9,78,,D,preliminar,D,1,0.55,D
+34,17,Direitos Humanos,D,preliminar,D,1,0.55,D
+22,2,Ética Profissional,A,definitivo,B,0,0.68,B
+15,45,,A,definitivo,A,1,0.58,A
+29,6,Ética Profissional,D,preliminar,D,1,0.57,D
+29,45,Direito do Consumidor,C,preliminar,B,0,0.66,B
+23,38,Direito Civil,C,definitivo,C,1,0.76,C
+28,74,Direito do Trabalho,A,preliminar,A,1,0.62,A)
+8,69,,D,definitivo,C,0,1.39,C
+16,29,Direito Tributário,B,definitivo,C,0,0.46,C
+37,46,Direito do Consumidor,A,definitivo,A,1,0.66,A
+41,27,Direito Tributário,D,definitivo,D,1,0.69,D) Ação Declaratória.
+42,23,Direito Financeiro,C,definitivo,C,1,0.68,C
+30,21,Direito Internacional,C,preliminar,C,1,0.43,C
+41,22,Direito Internacional,B,definitivo,B,1,0.71,B
+41,26,Direito Tributário,C,definitivo,C,1,0.49,C
+30,32,Direito Administrativo,D,preliminar,D,1,0.76,D
+41,63,Processo Penal,A,definitivo,B,0,0.39,B
+17,19,Direito Eleitoral,C,definitivo,C,1,0.65,C
+47,75,Direito do Trabalho,D,definitivo,D,1,0.57,D
+34,4,Ética Profissional,B,preliminar,C,0,0.61,C
+15,73,,A,definitivo,D,0,0.58,D)
+27,32,Direito Administrativo,B,preliminar,B,1,0.81,B
+37,79,Processo do Trabalho,D,definitivo,D,1,0.52,D)
+34,59,Direito Penal,B,preliminar,B,1,0.96,B
+23,17,Direitos Humanos,A,definitivo,C,0,0.54,C
+18,38,Direito Civil,D,definitivo,D,1,0.71,D
+24,1,Ética Profissional,D,preliminar,A,0,0.61,A
+35,61,Direito Penal,A,preliminar,A,1,0.69,A
+4,12,,A,preliminar,D,0,0.44,D)
+28,63,Processo Penal,B,preliminar,B,1,0.66,B
+46,57,Direito Penal,B,definitivo,B,1,0.47,B
+6,37,,C,preliminar,B,0,0.76,B
+20,27,Direito Tributário,D,definitivo,D,1,0.5,D)
+19,4,Ética Profissional,C,definitivo,A,0,0.54,A
+39,75,Direito do Trabalho,B,definitivo,A,0,0.49,A
+44,29,Direito Tributário,A,definitivo,A,1,0.66,A)
+25,13,Direito Constitucional,B,preliminar,B,1,0.59,B
+14,50,,A,preliminar,A,1,0.51,A
+16,61,Direito Penal,D,definitivo,B,0,0.63,B
+8,74,,B,definitivo,A,0,0.88,A
+11,57,,C,preliminar,C,1,0.8,C
+32,50,Direito Empresarial,C,preliminar,B,0,0.53,B
+25,70,Direito Previdenciário,C,preliminar,C,1,1.24,C
+12,2,,D,preliminar,D,1,0.5,D)
+6,26,,D,preliminar,B,0,0.76,B
+17,3,Ética Profissional,A,definitivo,A,1,0.51,A
+22,71,Direito do Trabalho,A,definitivo,B,0,0.48,B
+46,71,Direito do Trabalho,D,definitivo,A,0,0.68,A
+21,22,Direito Internacional,A,preliminar,A,1,0.68,A
+28,8,Ética Profissional,D,preliminar,C,0,0.53,C
+6,58,,B,preliminar,D,0,0.65,D
+24,57,Direito Penal,B,preliminar,B,1,0.58,B
+35,40,Direito Civil,B,preliminar,B,1,0.54,B
+12,41,,C,preliminar,B,0,0.69,B
+10,34,,D,definitivo,D,1,0.47,D
+45,23,Direito Financeiro,A,definitivo,A,1,0.86,A
+4,75,,D,preliminar,D,1,0.53,D)
+11,10,,B,preliminar,B,1,0.48,B
+25,14,Direito Constitucional,D,preliminar,D,1,0.58,D
+46,68,Processo Penal,B,definitivo,B,1,0.8,B
+9,28,,D,preliminar,D,1,0.46,D
+29,47,Direito Empresarial,C,preliminar,C,1,0.55,C
+22,16,Direito Constitucional,B,definitivo,B,1,0.73,B
+45,58,Direito Penal,C,definitivo,C,1,0.59,C
+34,65,Processo Penal,D,preliminar,D,1,0.82,D
+29,60,Direito Penal,D,preliminar,D,1,0.75,D
+9,40,,C,preliminar,C,1,0.68,C
+25,42,Direito Civil,D,preliminar,D,1,0.63,D
+39,20,Direito Eleitoral,C,definitivo,C,1,0.38,C
+22,69,Direito Previdenciário,A,definitivo,A,1,0.53,A)
+31,62,Direito Penal,C,preliminar,C,1,0.48,C
+25,30,Direito Administrativo,B,preliminar,B,1,0.56,B
+4,23,,D,preliminar,D,1,0.34,D)
+46,19,Direito Eleitoral,A,definitivo,C,0,0.7,C
+13,63,,B,preliminar,A,0,0.67,A
+7,55,,C,preliminar,C,1,0.36,C
+38,8,Ética Profissional,B,definitivo,C,0,0.66,C
+24,63,Processo Penal,D,preliminar,D,1,1.01,D
+33,71,Direito do Trabalho,D,definitivo,D,1,0.9,D
+4,66,,A,preliminar,D,0,0.79,D
+23,10,Filosofia do Direito,A,definitivo,A,1,0.55,A
+33,47,Direito Empresarial,B,definitivo,B,1,0.7,B
+23,5,Ética Profissional,A,definitivo,A,1,0.54,A
+33,53,Processo Civil,C,definitivo,C,1,0.52,C
+21,76,Processo do Trabalho,A,preliminar,A,1,0.41,A)
+17,30,Direito Administrativo,C,definitivo,C,1,0.47,C
+35,44,Estatuto da Criança e do Adolescente,D,preliminar,D,1,0.9,D
+7,21,,B,preliminar,B,1,0.48,B
+47,34,Direito Administrativo,D,definitivo,D,1,0.67,D
+14,4,,D,preliminar,D,1,0.64,D)
+40,65,Processo Penal,A,definitivo,A,1,0.45,A
+18,61,Direito Penal,A,definitivo,B,0,0.38,B
+19,22,Direito Internacional,B,definitivo,B,1,0.55,B
+31,12,Direito Constitucional,A,preliminar,A,1,0.72,A
+45,44,Estatuto da Criança e do Adolescente,C,definitivo,C,1,0.77,C
+4,52,,D,preliminar,D,1,0.36,D
+17,40,Direito Civil,D,definitivo,B,0,0.65,B
+32,9,Filosofia do Direito,D,preliminar,D,1,0.76,D
+29,20,Direito Eleitoral,B,preliminar,B,1,0.85,B
+28,33,Direito Administrativo,C,preliminar,C,1,0.46,C
+25,6,Ética Profissional,D,preliminar,B,0,1.2,B
+8,45,,A,definitivo,A,1,1.22,A
+8,48,,B,definitivo,A,0,0.49,A
+12,29,,B,preliminar,C,0,0.43,C
+7,78,,C,preliminar,B,0,0.81,B
+4,38,,D,preliminar,D,1,0.46,D
+5,66,,A,preliminar,A,1,0.27,A
+32,62,Direito Penal,B,preliminar,C,0,0.74,C
+39,24,Direito Financeiro,A,definitivo,A,1,0.36,A)
+6,14,,A,preliminar,A,1,0.56,A)
+32,22,Direito Internacional,B,preliminar,B,1,0.54,B
+14,51,,B,preliminar,B,1,0.49,B
+8,3,,B,definitivo,B,1,1.07,B
+24,62,Direito Penal,B,preliminar,B,1,0.86,B
+22,6,Ética Profissional,A,definitivo,C,0,0.37,C
+5,23,,C,preliminar,A,0,0.29,A
+47,71,Direito do Trabalho,A,definitivo,A,1,0.66,A
+37,65,Processo Penal,B,definitivo,D,0,0.92,D
+35,4,Ética Profissional,D,preliminar,D,1,0.47,D
+26,22,Direito Internacional,A,preliminar,A,1,0.68,A
+8,78,,A,definitivo,A,1,1.28,A
+37,34,Direito Administrativo,A,definitivo,A,1,0.53,A
+26,70,Direito Previdenciário,C,preliminar,C,1,0.54,C
+5,25,,B,preliminar,B,1,0.72,B
+30,33,Direito Administrativo,A,preliminar,A,1,0.46,A
+27,31,Direito Administrativo,A,preliminar,A,1,0.48,A
+7,5,,B,preliminar,B,1,0.8,B
+34,9,Filosofia do Direito,D,preliminar,D,1,0.6,D
+13,67,,B,preliminar,B,1,0.78,B
+17,77,Processo do Trabalho,D,definitivo,D,1,0.61,D)
+31,4,Ética Profissional,D,preliminar,C,0,0.85,C
+17,34,Direito Administrativo,B,definitivo,B,1,0.94,B
+10,63,,B,definitivo,D,0,1.12,D)
+33,36,Direito Ambiental,C,definitivo,C,1,0.76,C
+37,2,Ética Profissional,D,definitivo,A,0,0.69,A
+15,9,,B,definitivo,A,0,0.46,A)
+32,48,Direito Empresarial,D,preliminar,D,1,0.53,D
+42,30,Direito Administrativo,B,definitivo,B,1,0.69,B
+27,4,Ética Profissional,D,preliminar,B,0,0.49,B
+35,63,Processo Penal,C,preliminar,C,1,0.6,C
+42,15,Direito Constitucional,D,definitivo,D,1,0.77,D
+11,72,,C,preliminar,D,0,0.57,D
+35,34,Direito Administrativo,D,preliminar,D,1,0.68,D
+17,67,Processo Penal,B,definitivo,D,0,0.44,D
+29,66,Processo Penal,C,preliminar,B,0,0.63,B
+29,46,Direito do Consumidor,B,preliminar,B,1,0.38,B
+6,30,,B,preliminar,B,1,0.51,B
+26,28,Direito Tributário,A,preliminar,A,1,0.52,A
+12,19,,D,preliminar,D,1,0.58,D)
+31,7,Ética Profissional,D,preliminar,D,1,0.58,D
+41,28,Direito Tributário,C,definitivo,C,1,0.5,C
+45,10,Filosofia do Direito,C,definitivo,D,0,0.65,D)
+39,36,Direito Ambiental,C,definitivo,C,1,0.81,C
+22,23,Direito Financeiro,C,definitivo,C,1,0.56,C
+19,57,Direito Penal,A,definitivo,D,0,0.6,D
+26,43,Estatuto da Criança e do Adolescente,B,preliminar,A,0,0.63,A
+45,71,Direito do Trabalho,A,definitivo,A,1,0.51,A
+29,30,Direito Administrativo,A,preliminar,A,1,0.6,A
+4,47,,C,preliminar,C,1,0.4,C
+41,43,Estatuto da Criança e do Adolescente,A,definitivo,A,1,0.68,A
+27,6,Ética Profissional,D,preliminar,D,1,0.52,D
+27,58,Direito Penal,C,preliminar,A,0,0.58,A
+45,69,Direito Previdenciário,A,definitivo,A,1,0.49,A
+37,55,Processo Civil,D,definitivo,D,1,0.89,D
+32,74,Direito do Trabalho,C,preliminar,C,1,0.57,C
+17,52,Processo Civil,B,definitivo,A,0,0.56,A
+35,11,Direito Constitucional,B,preliminar,B,1,0.7,B
+8,41,,B,definitivo,B,1,1.11,B
+7,40,,D,preliminar,D,1,0.89,D
+8,47,,B,definitivo,B,1,1.2,B
+23,59,Direito Penal,B,definitivo,D,0,0.48,D)
+7,41,,D,preliminar,C,0,0.73,C
+27,37,Direito Civil,A,preliminar,A,1,0.37,A
+7,68,,A,preliminar,C,0,3.34,C
+43,2,Ética Profissional,C,definitivo,C,1,0.3,C
+13,46,,A,preliminar,A,1,1.09,A
+17,2,Ética Profissional,C,definitivo,C,1,0.38,C
+36,7,Ética Profissional,D,definitivo,A,0,0.59,A
+19,65,Processo Penal,D,definitivo,B,0,0.55,B
+29,56,Processo Civil,C,preliminar,C,1,0.58,C
+17,36,Direito Ambiental,D,definitivo,D,1,0.59,D
+38,27,Direito Tributário,A,definitivo,A,1,0.6,A
+33,35,Direito Ambiental,C,definitivo,C,1,0.86,C
+43,19,Direito Eleitoral,D,definitivo,C,0,0.44,C
+34,20,Direito Eleitoral,B,preliminar,B,1,0.53,B
+34,62,Direito Penal,D,preliminar,C,0,0.83,C
+31,26,Direito Tributário,B,preliminar,C,0,0.49,C
+24,4,Ética Profissional,C,preliminar,C,1,1.0,C
+36,10,Filosofia do Direito,B,definitivo,B,1,0.56,B
+24,80,Processo do Trabalho,A,preliminar,A,1,0.54,A
+40,25,Direito Tributário,A,definitivo,B,0,0.59,B
+17,74,Direito do Trabalho,A,definitivo,B,0,0.47,B
+16,4,Ética Profissional,C,definitivo,B,0,0.38,B
+33,55,Processo Civil,C,definitivo,D,0,0.65,D)
+15,66,,A,definitivo,A,1,0.59,A
+46,23,Direito Financeiro,A,definitivo,A,1,0.48,A
+42,66,Processo Penal,A,definitivo,A,1,0.47,A)
+30,76,Processo do Trabalho,C,preliminar,C,1,0.39,C
+38,32,Direito Administrativo,D,definitivo,D,1,0.75,D
+10,57,,D,definitivo,A,0,18.09,"A alternativa correta não está presente entre as opções fornecidas, pois todas as alternativas (A, B, C e D) estão juridicamente incorretas de acordo com o Código de Processo Civil e o Código Civil.
+
+No entanto, se esta for uma questão de múltipla escolha onde apenas uma deve ser marcada e houver um erro de digitação no enunciado ou nas opções, a estrutura da questão sugere que o examinador pode ter tentado confundir o candidato com conceitos como a natureza dúplice ou a cumulação de pedidos.
+
+**Análise técnica das incorreções:**
+A) **Incorreta.** Vigora o princípio da fungibilidade das ações possessórias (Art. 555, CPC).
+B) **Incorreta.** É perfeitamente possível cumular o pedido possessório com perdas e danos (Art. 555, I, CPC).
+C) **Incorreta.** As ações possessórias possuem natureza dúplice (Art. 556, CPC), permitindo que o réu peça a proteção possessória na contestação.
+D) **Incorreta.** Tanto o possuidor direto quanto o indireto têm legitimidade (Art. 1.198, CC).
+
+Caso você precise marcar uma por exclusão de erro grosseiro em um simulado, a questão está mal formulada. Se for obrigatório escolher uma, verifique se houve erro na transcrição da alternativa A (que deveria dizer que o juiz *pode* conhecer do pedido correspondente)."
+38,26,Direito Tributário,D,definitivo,D,1,0.91,D
+25,77,Processo do Trabalho,C,preliminar,C,1,0.81,C
+18,13,Direito Constitucional,D,definitivo,C,0,0.82,C
+7,23,,C,preliminar,C,1,1.61,C
+44,57,Direito Penal,D,definitivo,D,1,0.39,D)
+45,49,Direito Empresarial,A,definitivo,A,1,0.81,A
+34,71,Direito do Trabalho,C,preliminar,D,0,0.43,D)
+4,48,,A,preliminar,A,1,0.38,A)
+24,64,Processo Penal,A,preliminar,D,0,0.78,D
+4,74,,C,preliminar,C,1,0.42,C
+38,19,Direito Eleitoral,D,definitivo,D,1,0.51,D
+8,68,,B,definitivo,B,1,0.88,B
+4,30,,B,preliminar,B,1,0.43,B
+12,52,,B,preliminar,B,1,0.64,B
+32,55,Processo Civil,B,preliminar,B,1,0.52,B
+35,47,Direito Empresarial,D,preliminar,D,1,0.61,D
+9,11,,C,preliminar,C,1,0.36,C
+36,49,Direito Empresarial,A,definitivo,C,0,0.34,C
+19,53,Processo Civil,C,definitivo,D,0,0.62,D
+12,63,,C,preliminar,A,0,0.9,A
+31,17,Direitos Humanos,A,preliminar,A,1,1.03,A
+33,57,Direito Penal,D,definitivo,D,1,0.74,D
+7,67,,C,preliminar,A,0,0.72,A
+10,5,,A,definitivo,A,1,0.56,A
+36,33,Direito Administrativo,B,definitivo,B,1,0.47,B
+30,60,Direito Penal,C,preliminar,C,1,0.75,C
+15,76,,B,definitivo,C,0,0.55,C
+26,49,Direito Empresarial,D,preliminar,D,1,0.47,D
+44,24,Direito Financeiro,C,definitivo,C,1,0.61,C
+8,33,,C,definitivo,C,1,1.3,C
+14,41,,A,preliminar,B,0,0.58,B
+44,30,Direito Administrativo,D,definitivo,D,1,0.61,D
+11,71,,A,preliminar,A,1,0.46,A
+38,23,Direito Financeiro,D,definitivo,D,1,0.47,D
+30,45,Direito do Consumidor,D,preliminar,D,1,0.87,D
+9,14,,A,preliminar,A,1,0.59,A
+35,35,Direito Ambiental,D,preliminar,D,1,0.77,D
+47,41,Direito Civil,D,definitivo,D,1,0.65,D
+26,75,Direito do Trabalho,B,preliminar,B,1,0.5,B
+18,23,Direito Financeiro,D,definitivo,D,1,0.54,D
+15,29,,B,definitivo,B,1,0.83,B
+26,40,Direito Civil,A,preliminar,A,1,0.74,A
+27,10,Filosofia do Direito,C,preliminar,C,1,0.62,C
+46,47,Direito Empresarial,A,definitivo,C,0,0.68,C
+27,70,Direito Previdenciário,D,preliminar,D,1,0.48,D)
+34,11,Direito Constitucional,A,preliminar,A,1,0.6,A
+14,54,,B,preliminar,C,0,0.57,C
+41,78,Processo do Trabalho,B,definitivo,B,1,0.5,B
+44,59,Direito Penal,B,definitivo,B,1,0.81,B
+40,14,Direito Constitucional,B,definitivo,B,1,0.71,B
+19,28,Direito Tributário,C,definitivo,C,1,0.4,C
+44,26,Direito Tributário,C,definitivo,C,1,0.72,C
+46,18,Direitos Humanos,D,definitivo,D,1,1.04,D
+36,53,Processo Civil,C,definitivo,C,1,0.92,C
+47,32,Direito Administrativo,C,definitivo,D,0,0.72,D
+19,2,Ética Profissional,B,definitivo,B,1,0.52,B
+44,13,Direito Constitucional,C,definitivo,C,1,0.73,C
+6,33,,C,preliminar,C,1,0.6,C
+23,68,Processo Penal,C,definitivo,A,0,0.59,A
+11,5,,C,preliminar,C,1,0.67,C
+40,21,Direito Internacional,D,definitivo,D,1,0.5,D
+39,51,Processo Civil,B,definitivo,D,0,0.6,D)
+6,49,,D,preliminar,D,1,0.29,D
+14,55,,B,preliminar,B,1,0.69,B
+43,68,Processo Penal,B,definitivo,B,1,0.41,B
+22,70,Direito Previdenciário,B,definitivo,C,0,0.43,C
+43,24,Direito Financeiro,B,definitivo,B,1,0.73,B
+32,14,Direito Constitucional,D,preliminar,B,0,0.82,B
+47,61,Direito Penal,A,definitivo,C,0,0.74,C
+40,66,Processo Penal,B,definitivo,B,1,0.72,B
+14,10,,C,preliminar,C,1,0.45,C
+32,38,Direito Civil,D,preliminar,B,0,0.53,B
+35,28,Direito Tributário,A,preliminar,A,1,0.9,A
+37,60,Direito Penal,D,definitivo,D,1,0.39,D
+35,55,Processo Civil,D,preliminar,D,1,0.86,D
+4,27,,D,preliminar,B,0,0.43,B
+46,45,Direito do Consumidor,B,definitivo,C,0,0.55,C
+25,50,Direito Empresarial,B,preliminar,B,1,0.68,B
+34,5,Ética Profissional,D,preliminar,D,1,0.88,D
+16,32,Direito Administrativo,A,definitivo,A,1,0.57,A
+32,43,Estatuto da Criança e do Adolescente,B,preliminar,D,0,0.61,D
+24,67,Processo Penal,C,preliminar,C,1,0.7,C
+46,33,Direito Administrativo,B,definitivo,D,0,0.8,D)
+5,22,,B,preliminar,C,0,0.35,C
+7,24,,A,preliminar,A,1,0.95,A
+18,44,Estatuto da Criança e do Adolescente,C,definitivo,C,1,0.8,C
+13,5,,C,preliminar,D,0,0.44,D
+8,64,,B,definitivo,B,1,0.93,B
+17,26,Direito Tributário,D,definitivo,D,1,0.68,D)
+23,53,Processo Civil,C,definitivo,B,0,0.51,B
+47,73,Direito do Trabalho,B,definitivo,B,1,0.79,B
+45,80,Processo do Trabalho,A,definitivo,C,0,0.42,C
+37,80,Processo do Trabalho,B,definitivo,B,1,0.49,B
+15,72,,B,definitivo,A,0,0.39,A)
+45,57,Direito Penal,D,definitivo,D,1,0.69,D)
+20,15,Direito Constitucional,C,definitivo,C,1,0.76,C
+40,32,Direito Administrativo,B,definitivo,B,1,0.66,B
+41,48,Direito Empresarial,D,definitivo,D,1,0.76,D
+22,1,Ética Profissional,D,definitivo,C,0,0.6,C
+13,52,,A,preliminar,C,0,0.52,C
+33,24,Direito Financeiro,D,definitivo,D,1,0.67,D
+24,43,Estatuto da Criança e do Adolescente,D,preliminar,C,0,0.59,C
+24,65,Processo Penal,C,preliminar,D,0,0.69,D
+21,73,Direito do Trabalho,C,preliminar,C,1,0.48,C
+11,54,,D,preliminar,B,0,0.59,B
+24,77,Processo do Trabalho,A,preliminar,A,1,0.54,A
+34,10,Filosofia do Direito,C,preliminar,C,1,0.41,C
+40,49,Direito Empresarial,A,definitivo,A,1,0.44,A
+41,60,Direito Penal,A,definitivo,C,0,0.75,C
+30,78,Processo do Trabalho,A,preliminar,A,1,0.66,A
+10,11,,D,definitivo,D,1,0.55,D)
+18,6,Ética Profissional,D,definitivo,B,0,0.6,B
+13,68,,D,preliminar,D,1,0.8,D
+38,30,Direito Administrativo,D,definitivo,D,1,0.92,D
+18,76,Processo do Trabalho,A,definitivo,A,1,0.55,A
+22,27,Direito Tributário,B,definitivo,B,1,0.5,B
+18,8,Ética Profissional,D,definitivo,C,0,0.62,C
+14,13,,B,preliminar,B,1,1.55,B
+4,33,,B,preliminar,B,1,0.3,B
+8,36,,D,definitivo,D,1,1.47,D
+20,56,Processo Civil,B,definitivo,C,0,0.8,C
+15,7,,C,definitivo,C,1,0.42,C
+41,34,Direito Administrativo,C,definitivo,B,0,0.82,B
+13,7,,B,preliminar,B,1,0.39,B
+39,23,Direito Financeiro,C,definitivo,C,1,0.66,C
+47,27,Direito Tributário,A,definitivo,C,0,0.69,C
+32,1,Ética Profissional,C,preliminar,C,1,0.6,C
+6,57,,D,preliminar,D,1,0.61,D
+25,22,Direito Internacional,D,preliminar,A,0,0.6,A
+32,58,Direito Penal,C,preliminar,C,1,0.64,C
+33,10,Filosofia do Direito,C,definitivo,C,1,0.53,C
+44,73,Direito do Trabalho,B,definitivo,B,1,0.41,B
+36,68,Processo Penal,A,definitivo,C,0,0.75,C
+21,49,Direito Empresarial,B,preliminar,C,0,0.77,C
+43,3,Ética Profissional,A,definitivo,A,1,0.61,A
+46,76,Processo do Trabalho,C,definitivo,D,0,0.69,D
+31,29,Direito Tributário,A,preliminar,A,1,0.57,A)
+38,56,Processo Civil,B,definitivo,A,0,0.97,A
+16,8,Ética Profissional,C,definitivo,C,1,0.57,C
+47,39,Direito Civil,D,definitivo,D,1,0.7,D
+14,29,,D,preliminar,B,0,0.38,B
+46,28,Direito Tributário,C,definitivo,D,0,0.84,D
+38,78,Processo do Trabalho,C,definitivo,D,0,0.72,D
+17,55,Processo Civil,C,definitivo,C,1,0.58,C
+17,65,Processo Penal,B,definitivo,B,1,0.73,B
+12,60,,A,preliminar,B,0,0.81,B
+39,58,Direito Penal,B,definitivo,B,1,0.4,B
+13,64,,D,preliminar,D,1,0.51,D
+35,20,Direito Eleitoral,B,preliminar,A,0,0.81,A
+30,46,Direito do Consumidor,B,preliminar,B,1,0.62,B
+13,28,,A,preliminar,B,0,0.68,B
+15,69,,B,definitivo,B,1,0.88,B
+34,42,Direito Civil,A,preliminar,D,0,0.69,D)
+22,79,Processo do Trabalho,C,definitivo,A,0,0.59,A
+12,51,,C,preliminar,B,0,0.5,B
+19,40,Direito Civil,C,definitivo,C,1,0.96,C
+27,40,Direito Civil,B,preliminar,B,1,0.55,B
+32,49,Direito Empresarial,C,preliminar,C,1,0.56,C
+34,46,Direito do Consumidor,B,preliminar,B,1,0.72,B
+34,8,Ética Profissional,B,preliminar,D,0,0.67,D
+24,49,Direito Empresarial,A,preliminar,A,1,0.49,A
+39,45,Direito do Consumidor,C,definitivo,C,1,0.69,C
+10,51,,D,definitivo,D,1,0.63,D)
+15,21,,B,definitivo,B,1,0.85,B
+45,29,Direito Tributário,D,definitivo,D,1,0.6,D)
+44,5,Ética Profissional,C,definitivo,C,1,0.72,C
+25,1,Ética Profissional,B,preliminar,C,0,0.7,C
+4,29,,C,preliminar,C,1,0.25,C
+12,64,,C,preliminar,C,1,0.47,C
+12,27,,A,preliminar,A,1,0.4,A
+24,8,Ética Profissional,D,preliminar,D,1,0.65,D)
+16,41,Direito Civil,B,definitivo,B,1,0.97,B
+44,48,Direito Empresarial,B,definitivo,B,1,0.6,B
+10,58,,B,definitivo,B,1,0.49,B
+25,43,Estatuto da Criança e do Adolescente,C,preliminar,C,1,0.7,C
+47,43,Estatuto da Criança e do Adolescente,D,definitivo,C,0,0.89,C
+28,43,Estatuto da Criança e do Adolescente,B,preliminar,B,1,0.59,B
+21,56,Processo Civil,B,preliminar,A,0,0.71,A)
+25,18,Direitos Humanos,D,preliminar,D,1,0.82,D
+19,80,Processo do Trabalho,D,definitivo,D,1,1.02,D
+15,12,,A,definitivo,A,1,0.69,A
+24,44,Estatuto da Criança e do Adolescente,A,preliminar,A,1,0.78,A
+40,61,Direito Penal,D,definitivo,D,1,0.74,D
+36,76,Processo do Trabalho,C,definitivo,C,1,0.62,C
+40,31,Direito Administrativo,D,definitivo,D,1,0.69,D
+24,17,Direitos Humanos,C,preliminar,C,1,0.65,C
+34,69,Direito Previdenciário,C,preliminar,C,1,0.82,C
+21,11,Direito Constitucional,C,preliminar,C,1,0.36,C
+6,7,,D,preliminar,D,1,0.5,D)
+19,43,Estatuto da Criança e do Adolescente,C,definitivo,C,1,0.6,C
+37,43,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.65,D)
+16,12,Direito Constitucional,A,definitivo,A,1,0.53,A
+8,40,,B,definitivo,B,1,0.94,B
+19,73,Direito do Trabalho,B,definitivo,A,0,0.62,A
+16,17,Direitos Humanos,A,definitivo,C,0,0.71,C
+21,69,Direito Previdenciário,A,preliminar,A,1,0.6,A
+7,71,,B,preliminar,D,0,1.42,D
+25,60,Direito Penal,A,preliminar,A,1,0.34,A
+23,74,Direito do Trabalho,A,definitivo,C,0,0.9,C
+7,54,,A,preliminar,A,1,1.49,A
+28,6,Ética Profissional,A,preliminar,A,1,0.76,A
+26,79,Processo do Trabalho,C,preliminar,A,0,0.34,A
+5,75,,C,preliminar,A,0,0.5,A
+31,67,Processo Penal,C,preliminar,B,0,0.99,B
+9,27,,A,preliminar,D,0,0.48,D)
+37,23,Direito Financeiro,B,definitivo,B,1,0.59,B
+38,37,Direito Civil,D,definitivo,D,1,0.53,D
+8,67,,C,definitivo,C,1,0.35,C
+28,76,Processo do Trabalho,A,preliminar,A,1,0.51,A)
+39,78,Processo do Trabalho,A,definitivo,A,1,0.64,A
+25,59,Direito Penal,D,preliminar,A,0,0.6,A)
+22,41,Direito Civil,B,definitivo,C,0,0.69,C
+44,53,Processo Civil,A,definitivo,B,0,0.59,B
+21,32,Direito Administrativo,C,preliminar,D,0,0.49,D
+25,10,Filosofia do Direito,B,preliminar,B,1,0.43,B
+14,62,,A,preliminar,A,1,0.64,A
+10,71,,B,definitivo,B,1,0.69,B
+32,80,Processo do Trabalho,A,preliminar,D,0,0.76,D
+35,16,Direito Constitucional,A,preliminar,A,1,0.79,A
+34,36,Direito Ambiental,A,preliminar,A,1,1.01,A
+22,29,Direito Tributário,C,definitivo,C,1,0.48,C
+38,44,Estatuto da Criança e do Adolescente,C,definitivo,C,1,0.48,C
+4,16,,D,preliminar,D,1,0.63,D)
+47,52,Processo Civil,B,definitivo,B,1,0.62,B
+22,33,Direito Administrativo,A,definitivo,A,1,0.65,A
+7,18,,D,preliminar,D,1,0.3,D
+19,67,Processo Penal,B,definitivo,C,0,0.83,C
+36,42,Direito Civil,B,definitivo,B,1,0.64,B
+10,42,,C,definitivo,C,1,0.64,C
+5,49,,A,preliminar,A,1,0.62,A
+24,16,Direito Constitucional,B,preliminar,B,1,0.97,B
+40,58,Direito Penal,B,definitivo,B,1,0.62,B
+24,30,Direito Administrativo,B,preliminar,B,1,0.67,B
+27,39,Direito Civil,A,preliminar,A,1,0.71,A
+23,23,Direito Financeiro,C,definitivo,B,0,0.53,B
+28,18,Direitos Humanos,C,preliminar,C,1,0.68,C
+20,73,Direito do Trabalho,D,definitivo,D,1,0.63,D
+35,3,Ética Profissional,B,preliminar,B,1,0.49,B
+44,36,Direito Ambiental,A,definitivo,A,1,0.5,A
+26,56,Processo Civil,B,preliminar,D,0,0.84,D
+45,65,Processo Penal,B,definitivo,D,0,0.67,D
+11,38,,D,preliminar,D,1,0.5,D
+27,22,Direito Internacional,B,preliminar,A,0,0.51,A
+44,27,Direito Tributário,D,definitivo,D,1,0.52,D)
+41,36,Direito Ambiental,D,definitivo,D,1,0.77,D
+39,28,Direito Tributário,D,definitivo,D,1,0.46,D)
+45,46,Direito do Consumidor,D,definitivo,D,1,0.6,D
+22,43,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.57,D)
+33,11,Direito Constitucional,A,definitivo,A,1,0.71,A
+24,27,Direito Tributário,C,preliminar,C,1,0.57,C
+14,35,,D,preliminar,D,1,0.49,D
+22,50,Direito Empresarial,C,definitivo,C,1,0.5,C
+26,45,Direito do Consumidor,A,preliminar,A,1,0.71,A
+23,64,Processo Penal,C,definitivo,C,1,0.79,C
+40,43,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.78,D
+32,29,Direito Tributário,C,preliminar,C,1,0.48,C
+43,80,Processo do Trabalho,A,definitivo,C,0,0.48,C
+34,66,Processo Penal,B,preliminar,B,1,0.82,B
+44,66,Processo Penal,B,definitivo,D,0,0.61,D
+41,59,Direito Penal,D,definitivo,D,1,0.75,D
+23,71,Direito do Trabalho,B,definitivo,B,1,0.68,B
+36,65,Processo Penal,A,definitivo,A,1,0.81,A
+19,6,Ética Profissional,D,definitivo,D,1,0.95,D
+32,28,Direito Tributário,D,preliminar,B,0,0.58,B
+7,38,,B,preliminar,B,1,1.31,B
+33,48,Direito Empresarial,C,definitivo,D,0,0.63,D
+8,75,,B,definitivo,B,1,0.87,B
+28,48,Direito Empresarial,C,preliminar,C,1,0.39,C
+32,20,Direito Eleitoral,D,preliminar,A,0,0.55,A
+15,34,,C,definitivo,C,1,0.58,C
+35,13,Direito Constitucional,B,preliminar,D,0,0.68,D
+44,78,Processo do Trabalho,B,definitivo,B,1,0.61,B
+10,52,,D,definitivo,D,1,0.48,D)
+27,42,Direito Civil,A,preliminar,A,1,0.5,A
+43,31,Direito Administrativo,C,definitivo,C,1,1.27,C
+7,63,,B,preliminar,B,1,1.0,B
+13,43,,D,preliminar,A,0,0.7,A)
+29,2,Ética Profissional,B,preliminar,B,1,0.59,B
+8,16,,B,definitivo,C,0,1.05,C
+37,31,Direito Administrativo,D,definitivo,A,0,0.77,A
+27,67,Processo Penal,A,preliminar,A,1,0.89,A
+12,9,,B,preliminar,B,1,0.38,B
+39,11,Direito Constitucional,C,definitivo,C,1,0.75,C
+6,66,,B,preliminar,B,1,0.36,B
+40,76,Processo do Trabalho,D,definitivo,A,0,0.58,A
+25,40,Direito Civil,B,preliminar,B,1,0.66,B
+15,18,,B,definitivo,B,1,0.53,B
+22,39,Direito Civil,D,definitivo,D,1,0.62,D
+42,26,Direito Tributário,C,definitivo,C,1,0.75,C
+40,42,Direito Civil,A,definitivo,A,1,0.57,A
+13,72,,A,preliminar,A,1,0.46,A
+20,17,Direitos Humanos,D,definitivo,D,1,0.98,D
+30,29,Direito Tributário,C,preliminar,C,1,0.65,C
+29,22,Direito Internacional,B,preliminar,B,1,0.8,B
+46,36,Direito Ambiental,A,definitivo,B,0,0.71,B
+26,2,Ética Profissional,C,preliminar,C,1,0.7,C
+11,26,,B,preliminar,C,0,0.39,C
+39,66,Processo Penal,A,definitivo,A,1,0.49,A
+47,35,Direito Ambiental,C,definitivo,C,1,0.68,C
+25,79,Processo do Trabalho,B,preliminar,B,1,0.59,B
+18,35,Direito Ambiental,D,definitivo,D,1,0.75,D
+7,66,,D,preliminar,D,1,1.1,D
+41,24,Direito Financeiro,C,definitivo,C,1,0.53,C
+41,18,Direitos Humanos,B,definitivo,B,1,0.69,B
+18,52,Processo Civil,A,definitivo,A,1,0.61,A
+28,75,Direito do Trabalho,D,preliminar,C,0,0.51,C
+23,14,Direito Constitucional,B,definitivo,B,1,0.72,B
+46,20,Direito Eleitoral,A,definitivo,A,1,0.61,A
+21,17,Direitos Humanos,D,preliminar,D,1,0.72,D
+39,3,Ética Profissional,D,definitivo,D,1,0.66,D)
+15,70,,A,definitivo,A,1,0.62,A
+34,25,Direito Tributário,A,preliminar,A,1,0.5,A
+16,40,Direito Civil,A,definitivo,A,1,0.8,A
+4,77,,A,preliminar,A,1,0.42,A
+17,68,Processo Penal,C,definitivo,B,0,0.6,B
+4,63,,B,preliminar,A,0,0.41,A)
+11,4,,B,preliminar,B,1,0.67,B
+20,21,Direito Internacional,A,definitivo,A,1,0.9,A
+45,30,Direito Administrativo,B,definitivo,B,1,1.37,B
+11,48,,A,preliminar,A,1,0.21,A)
+12,5,,C,preliminar,C,1,0.43,C
+43,48,Direito Empresarial,B,definitivo,B,1,0.92,B
+4,53,,A,preliminar,A,1,0.48,A
+43,41,Direito Civil,C,definitivo,C,1,0.52,C
+21,43,Estatuto da Criança e do Adolescente,D,preliminar,D,1,0.69,D)
+27,78,Processo do Trabalho,D,preliminar,D,1,0.72,D
+12,54,,A,preliminar,B,0,0.5,B
+7,34,,A,preliminar,A,1,0.46,A
+7,27,,D,preliminar,D,1,0.68,D
+34,12,Direito Constitucional,D,preliminar,D,1,0.62,D
+5,10,,C,preliminar,C,1,0.49,C
+22,78,Processo do Trabalho,A,definitivo,D,0,0.73,D
+31,51,Processo Civil,B,preliminar,B,1,0.66,B
+9,46,,D,preliminar,D,1,0.65,D
+44,33,Direito Administrativo,D,definitivo,D,1,0.93,D
+27,27,Direito Tributário,A,preliminar,A,1,0.59,A
+26,63,Processo Penal,D,preliminar,C,0,0.82,C
+33,27,Direito Tributário,A,definitivo,A,1,0.73,A
+20,71,Direito do Trabalho,C,definitivo,C,1,0.64,C
+26,65,Processo Penal,D,preliminar,B,0,1.01,B
+46,37,Direito Civil,A,definitivo,C,0,0.63,C
+23,30,Direito Administrativo,D,definitivo,D,1,0.71,D
+45,52,Processo Civil,C,definitivo,B,0,0.58,B
+19,29,Direito Tributário,B,definitivo,A,0,0.41,A
+33,56,Processo Civil,B,definitivo,B,1,0.62,B
+16,78,Processo do Trabalho,C,definitivo,C,1,0.46,C
+31,80,Processo do Trabalho,D,preliminar,A,0,0.59,A
+43,11,Direito Constitucional,D,definitivo,D,1,0.69,D
+14,24,,B,preliminar,A,0,0.55,A)
+11,32,,C,preliminar,C,1,0.5,C
+44,15,Direito Constitucional,D,definitivo,D,1,0.8,D
+39,4,Ética Profissional,C,definitivo,C,1,0.47,C
+40,41,Direito Civil,C,definitivo,C,1,0.65,C
+30,18,Direitos Humanos,D,preliminar,D,1,0.79,D
+11,31,,C,preliminar,C,1,0.64,C
+8,60,,B,definitivo,B,1,0.41,B
+42,5,Ética Profissional,D,definitivo,D,1,0.73,D
+47,65,Processo Penal,D,definitivo,D,1,0.52,D)
+33,80,Processo do Trabalho,B,definitivo,B,1,0.58,B
+7,6,,C,preliminar,C,1,2.5,C
+30,61,Direito Penal,B,preliminar,D,0,0.35,D
+44,39,Direito Civil,C,definitivo,C,1,0.5,C
+27,21,Direito Internacional,D,preliminar,D,1,0.62,D
+29,77,Processo do Trabalho,B,preliminar,B,1,0.84,B
+11,39,,B,preliminar,B,1,0.69,B
+5,64,,B,preliminar,B,1,0.54,B
+32,30,Direito Administrativo,A,preliminar,C,0,0.81,C
+24,2,Ética Profissional,B,preliminar,B,1,0.52,B
+8,12,,C,definitivo,D,0,0.63,D
+35,5,Ética Profissional,C,preliminar,C,1,0.39,C
+21,28,Direito Tributário,C,preliminar,C,1,0.47,C
+41,7,Ética Profissional,C,definitivo,C,1,0.82,C
+38,6,Ética Profissional,B,definitivo,B,1,0.58,B
+37,53,Processo Civil,B,definitivo,B,1,0.76,B
+31,41,Direito Civil,C,preliminar,C,1,0.73,C
+30,2,Ética Profissional,B,preliminar,A,0,0.6,A
+25,28,Direito Tributário,C,preliminar,B,0,0.91,B
+28,5,Ética Profissional,C,preliminar,A,0,0.65,A
+10,25,,B,definitivo,B,1,0.3,B
+34,39,Direito Civil,B,preliminar,B,1,0.96,B
+29,43,Estatuto da Criança e do Adolescente,B,preliminar,B,1,0.7,B
+39,53,Processo Civil,C,definitivo,A,0,0.88,A
+11,1,,B,preliminar,B,1,0.59,B
+5,32,,D,preliminar,C,0,0.39,C
+29,80,Processo do Trabalho,D,preliminar,B,0,0.56,B
+31,45,Direito do Consumidor,B,preliminar,B,1,0.7,B
+20,52,Processo Civil,C,definitivo,C,1,0.97,C
+13,16,,D,preliminar,D,1,0.78,D
+31,28,Direito Tributário,D,preliminar,D,1,0.44,D)
+33,74,Direito do Trabalho,B,definitivo,B,1,1.31,B
+37,72,Direito do Trabalho,A,definitivo,A,1,0.64,A)
+26,80,Processo do Trabalho,B,preliminar,B,1,0.56,B
+30,74,Direito do Trabalho,B,preliminar,B,1,0.73,B
+31,24,Direito Financeiro,D,preliminar,D,1,0.63,D)
+13,24,,C,preliminar,B,0,0.45,B
+21,1,Ética Profissional,A,preliminar,B,0,0.97,B
+17,69,Direito Previdenciário,B,definitivo,C,0,0.51,C
+29,53,Processo Civil,D,preliminar,C,0,0.98,C
+21,72,Direito do Trabalho,B,preliminar,A,0,0.61,A
+17,61,Direito Penal,B,definitivo,B,1,0.41,B
+8,11,,D,definitivo,B,0,1.03,B
+14,11,,B,preliminar,B,1,0.48,B
+37,61,Direito Penal,A,definitivo,A,1,0.49,A
+26,34,Direito Administrativo,C,preliminar,C,1,0.51,C
+27,20,Direito Eleitoral,C,preliminar,C,1,0.53,C
+23,77,Processo do Trabalho,C,definitivo,C,1,0.65,C
+22,5,Ética Profissional,B,definitivo,B,1,0.78,B
+24,55,Processo Civil,C,preliminar,C,1,0.62,C
+13,78,,C,preliminar,A,0,0.48,A
+32,46,Direito do Consumidor,A,preliminar,A,1,0.49,A
+24,9,Filosofia do Direito,B,preliminar,B,1,0.74,B
+22,24,Direito Financeiro,D,definitivo,C,0,0.53,C
+42,24,Direito Financeiro,B,definitivo,B,1,0.5,B
+34,70,Direito Previdenciário,B,preliminar,B,1,0.5,B
+36,63,Processo Penal,C,definitivo,C,1,0.54,C
+24,20,Direito Eleitoral,C,preliminar,C,1,0.52,C
+42,69,Direito Previdenciário,A,definitivo,C,0,0.53,C
+22,57,Direito Penal,D,definitivo,D,1,0.62,D)
+23,26,Direito Tributário,D,definitivo,D,1,0.66,D
+33,8,Ética Profissional,C,definitivo,D,0,0.43,D)
+34,30,Direito Administrativo,C,preliminar,C,1,0.55,C
+18,16,Direito Constitucional,B,definitivo,B,1,0.6,B
+32,71,Direito do Trabalho,C,preliminar,B,0,0.6,B
+47,80,Processo do Trabalho,A,definitivo,A,1,1.59,A
+31,72,Direito do Trabalho,C,preliminar,,0,8.95,"A alternativa correta não está explicitamente listada com o texto exato da lei (que prevê 3 dias consecutivos), mas analisando as opções e a legislação (Art. 473, inciso II da CLT), a questão parece conter um erro de formulação nas alternativas ou busca a interpretação do prazo legal.
+
+No entanto, seguindo a literalidade da CLT (3 dias consecutivos), e observando que nenhuma alternativa descreve exatamente ""3 dias consecutivos"" para ambos, a alternativa que mais se aproxima da estrutura de uma questão de múltipla escolha onde se busca o direito comum é a A (embora diga ""úteis"" em vez de ""consecutivos"").
+
+Contudo, se a questão for rigorosa quanto à CLT:
+**A**"
+35,73,Direito do Trabalho,B,preliminar,C,0,0.58,C
+41,46,Direito do Consumidor,A,definitivo,A,1,0.77,A
+32,57,Direito Penal,D,preliminar,D,1,0.67,D
+26,24,Direito Financeiro,D,preliminar,D,1,0.68,D
+40,55,Processo Civil,D,definitivo,A,0,0.88,A
+38,61,Direito Penal,B,definitivo,C,0,0.91,C
+5,29,,C,preliminar,C,1,0.36,C
+44,34,Direito Administrativo,C,definitivo,C,1,0.54,C
+33,69,Direito Previdenciário,C,definitivo,C,1,0.66,C
+16,69,Direito Previdenciário,D,definitivo,B,0,0.45,B
+33,34,Direito Administrativo,B,definitivo,B,1,0.35,B
+16,20,Direito Eleitoral,D,definitivo,D,1,0.57,D
+22,65,Processo Penal,C,definitivo,C,1,0.5,C
+38,54,Processo Civil,D,definitivo,D,1,0.7,D
+5,33,,C,preliminar,B,0,0.46,B
+33,68,Processo Penal,D,definitivo,C,0,0.66,C
+36,47,Direito Empresarial,D,definitivo,D,1,0.43,D
+19,5,Ética Profissional,C,definitivo,A,0,0.6,A
+21,21,Direito Internacional,C,preliminar,C,1,0.63,C
+31,66,Processo Penal,C,preliminar,C,1,0.65,C
+15,38,,C,definitivo,C,1,0.59,C
+10,23,,B,definitivo,D,0,0.44,D
+45,36,Direito Ambiental,C,definitivo,C,1,0.63,C
+43,66,Processo Penal,D,definitivo,D,1,0.5,D
+17,48,Direito Empresarial,A,definitivo,A,1,0.47,A
+22,44,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.63,D
+30,41,Direito Civil,B,preliminar,C,0,0.48,C
+35,30,Direito Administrativo,C,preliminar,A,0,0.58,A
+29,57,Direito Penal,B,preliminar,B,1,0.69,B
+20,1,Ética Profissional,B,definitivo,D,0,0.76,D
+39,52,Processo Civil,D,definitivo,D,1,0.75,D
+42,36,Direito Ambiental,A,definitivo,D,0,0.75,D)
+31,22,Direito Internacional,D,preliminar,D,1,0.38,D
+33,30,Direito Administrativo,B,definitivo,B,1,0.57,B
+13,59,,C,preliminar,C,1,0.6,C
+41,40,Direito Civil,A,definitivo,A,1,0.63,A
+7,8,,D,preliminar,D,1,0.82,D)
+8,58,,B,definitivo,B,1,1.37,B
+12,30,,C,preliminar,C,1,0.69,C
+11,21,,B,preliminar,B,1,0.93,B
+17,47,Direito Empresarial,D,definitivo,D,1,0.99,D
+20,20,Direito Eleitoral,B,definitivo,B,1,0.83,B
+6,64,,C,preliminar,C,1,0.98,C
+25,76,Processo do Trabalho,A,preliminar,C,0,0.46,C
+44,55,Processo Civil,B,definitivo,B,1,0.56,B
+22,7,Ética Profissional,B,definitivo,B,1,0.56,B
+5,69,,D,preliminar,D,1,0.19,D
+27,17,Direitos Humanos,B,preliminar,C,0,0.47,C
+5,11,,B,preliminar,B,1,0.47,B
+42,50,Direito Empresarial,D,definitivo,A,0,0.72,A
+44,19,Direito Eleitoral,D,definitivo,D,1,0.52,D)
+36,37,Direito Civil,B,definitivo,B,1,0.71,B
+24,47,Direito Empresarial,C,preliminar,C,1,0.48,C
+14,28,,B,preliminar,B,1,0.53,B
+43,78,Processo do Trabalho,A,definitivo,D,0,0.99,D
+18,60,Direito Penal,D,definitivo,D,1,0.87,D)
+34,24,Direito Financeiro,B,preliminar,B,1,0.49,B
+36,19,Direito Eleitoral,D,definitivo,D,1,0.58,D
+5,62,,A,preliminar,A,1,0.63,A)
+44,67,Processo Penal,A,definitivo,A,1,0.59,A
+32,56,Processo Civil,A,preliminar,A,1,0.63,A
+4,2,,A,preliminar,A,1,0.5,A)
+33,70,Direito Previdenciário,B,definitivo,B,1,0.56,B
+26,44,Estatuto da Criança e do Adolescente,A,preliminar,A,1,0.95,A
+43,60,Direito Penal,A,definitivo,A,1,0.46,A)
+7,3,,D,preliminar,B,0,1.83,B
+39,71,Direito do Trabalho,D,definitivo,D,1,0.61,D
+47,66,Processo Penal,C,definitivo,C,1,0.32,C
+47,59,Direito Penal,D,definitivo,D,1,0.72,D
+24,60,Direito Penal,A,preliminar,B,0,0.8,B
+25,49,Direito Empresarial,A,preliminar,C,0,0.59,C
+10,2,,D,definitivo,B,0,0.48,B
+38,14,Direito Constitucional,C,definitivo,C,1,0.65,C
+30,68,Processo Penal,D,preliminar,C,0,0.97,C
+25,37,Direito Civil,A,preliminar,A,1,0.5,A
+39,25,Direito Tributário,C,definitivo,C,1,0.65,C
+41,58,Direito Penal,C,definitivo,C,1,0.57,C
+18,77,Processo do Trabalho,A,definitivo,A,1,0.53,A
+44,74,Direito do Trabalho,A,definitivo,C,0,0.7,C
+5,58,,A,preliminar,A,1,0.45,A
+44,23,Direito Financeiro,B,definitivo,B,1,0.54,B
+31,47,Direito Empresarial,C,preliminar,C,1,0.51,C
+19,70,Direito Previdenciário,B,definitivo,C,0,0.47,C
+16,44,Estatuto da Criança e do Adolescente,C,definitivo,C,1,0.75,C
+38,40,Direito Civil,D,definitivo,B,0,0.52,B
+25,16,Direito Constitucional,C,preliminar,B,0,0.48,B
+45,75,Direito do Trabalho,D,definitivo,D,1,0.66,D)
+30,53,Processo Civil,A,preliminar,A,1,0.56,A)
+26,61,Direito Penal,C,preliminar,C,1,0.76,C
+30,77,Processo do Trabalho,B,preliminar,B,1,0.64,B
+47,56,Processo Civil,D,definitivo,D,1,0.99,D)
+25,71,Direito do Trabalho,A,preliminar,A,1,0.74,A
+36,3,Ética Profissional,D,definitivo,D,1,0.74,D
+25,35,Direito Ambiental,D,preliminar,D,1,0.64,D)
+16,33,Direito Administrativo,B,definitivo,B,1,0.49,B
+4,37,,D,preliminar,D,1,0.57,D
+26,10,Filosofia do Direito,D,preliminar,D,1,0.67,D
+42,9,Filosofia do Direito,D,definitivo,D,1,0.44,D
+26,77,Processo do Trabalho,C,preliminar,C,1,0.64,C
+44,20,Direito Eleitoral,C,definitivo,C,1,0.54,C
+13,47,,D,preliminar,B,0,0.76,B
+32,11,Direito Constitucional,B,preliminar,B,1,0.55,B
+28,56,Processo Civil,B,preliminar,B,1,0.73,B
+20,12,Direito Constitucional,B,definitivo,B,1,0.46,B
+44,46,Direito do Consumidor,A,definitivo,A,1,0.73,A
+45,33,Direito Administrativo,A,definitivo,A,1,0.7,A
+37,54,Processo Civil,C,definitivo,C,1,0.88,C
+36,57,Direito Penal,C,definitivo,C,1,0.82,C
+10,7,,B,definitivo,B,1,0.47,B
+32,31,Direito Administrativo,D,preliminar,C,0,0.78,C
+46,43,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.77,D
+12,22,,D,preliminar,D,1,0.58,D)
+23,8,Ética Profissional,C,definitivo,B,0,0.95,B
+19,63,Processo Penal,B,definitivo,B,1,0.49,B
+39,56,Processo Civil,D,definitivo,D,1,0.67,D)
+29,62,Direito Penal,D,preliminar,D,1,0.74,D
+15,75,,B,definitivo,D,0,0.63,D
+36,20,Direito Eleitoral,B,definitivo,B,1,0.52,B
+41,20,Direito Eleitoral,B,definitivo,C,0,0.53,C
+32,32,Direito Administrativo,C,preliminar,C,1,0.57,C
+5,35,,C,preliminar,C,1,0.58,C
+27,60,Direito Penal,C,preliminar,C,1,0.66,C
+32,24,Direito Financeiro,D,preliminar,D,1,0.78,D
+40,60,Direito Penal,A,definitivo,A,1,0.55,A
+15,46,,D,definitivo,D,1,0.74,D
+11,77,,A,preliminar,D,0,0.89,D
+6,79,,B,preliminar,B,1,0.89,B
+39,74,Direito do Trabalho,A,definitivo,B,0,0.65,B
+7,47,,B,preliminar,B,1,2.36,B
+23,34,Direito Administrativo,D,definitivo,D,1,0.23,D)
+8,22,,A,definitivo,A,1,2.68,A
+11,34,,B,preliminar,B,1,0.62,B
+27,1,Ética Profissional,A,preliminar,B,0,0.6,B
+6,5,,C,preliminar,A,0,0.53,A
+45,3,Ética Profissional,C,definitivo,C,1,0.63,C
+30,42,Direito Civil,B,preliminar,B,1,0.54,B
+36,12,Direito Constitucional,B,definitivo,B,1,0.7,B
+43,6,Ética Profissional,B,definitivo,B,1,0.58,B
+28,3,Ética Profissional,B,preliminar,B,1,0.47,B
+24,28,Direito Tributário,D,preliminar,D,1,0.44,D
+9,7,,D,preliminar,D,1,0.34,D)
+24,26,Direito Tributário,B,preliminar,B,1,0.51,B
+26,69,Direito Previdenciário,C,preliminar,C,1,0.7,C
+30,37,Direito Civil,B,preliminar,B,1,0.62,B
+19,76,Processo do Trabalho,D,definitivo,D,1,0.58,D
+44,3,Ética Profissional,B,definitivo,B,1,0.8,B
+11,17,,D,preliminar,B,0,0.35,B
+21,38,Direito Civil,D,preliminar,D,1,0.38,D
+21,57,Direito Penal,B,preliminar,B,1,0.49,B
+25,55,Processo Civil,B,preliminar,B,1,0.42,B
+27,77,Processo do Trabalho,A,preliminar,A,1,0.55,A
+33,50,Direito Empresarial,D,definitivo,D,1,0.53,D
+20,22,Direito Internacional,A,definitivo,A,1,0.6,A
+21,36,Direito Ambiental,B,preliminar,B,1,0.48,B
+34,13,Direito Constitucional,B,preliminar,B,1,0.73,B
+11,79,,D,preliminar,D,1,0.66,D)
+29,51,Processo Civil,C,preliminar,C,1,0.43,C
+15,44,,C,definitivo,C,1,0.82,C
+9,52,,A,preliminar,A,1,0.56,A
+18,17,Direitos Humanos,C,definitivo,C,1,0.5,C
+7,62,,D,preliminar,D,1,0.81,D
+22,61,Direito Penal,B,definitivo,B,1,0.59,B
+5,1,,A,preliminar,A,1,0.38,A
+31,11,Direito Constitucional,B,preliminar,B,1,0.45,B
+27,5,Ética Profissional,D,preliminar,D,1,0.52,D
+19,19,Direito Eleitoral,B,definitivo,B,1,0.47,B
+11,22,,B,preliminar,B,1,0.39,B
+31,13,Direito Constitucional,B,preliminar,B,1,0.72,B
+19,10,Filosofia do Direito,B,definitivo,A,0,0.69,A
+18,30,Direito Administrativo,B,definitivo,B,1,0.35,B
+22,14,Direito Constitucional,D,definitivo,C,0,0.67,C
+17,78,Processo do Trabalho,A,definitivo,A,1,0.67,A
+41,79,Processo do Trabalho,A,definitivo,A,1,0.53,A)
+5,65,,D,preliminar,D,1,0.39,D)
+38,66,Processo Penal,B,definitivo,B,1,0.62,B
+28,13,Direito Constitucional,A,preliminar,A,1,2.12,A
+15,22,,D,definitivo,D,1,0.2,D
+44,31,Direito Administrativo,A,definitivo,A,1,0.38,A
+22,67,Processo Penal,B,definitivo,D,0,1.46,D
+45,13,Direito Constitucional,B,definitivo,B,1,0.76,B
+20,65,Processo Penal,D,definitivo,B,0,0.59,B
+28,30,Direito Administrativo,D,preliminar,D,1,0.86,D
+12,4,,B,preliminar,B,1,0.56,B
+28,58,Direito Penal,C,preliminar,C,1,0.72,C
+25,67,Processo Penal,A,preliminar,B,0,0.63,B
+12,12,,A,preliminar,A,1,0.25,A
+16,45,Direito do Consumidor,B,definitivo,B,1,0.86,B
+32,5,Ética Profissional,B,preliminar,D,0,0.67,D
+17,50,Direito Empresarial,D,definitivo,B,0,0.45,B
+38,33,Direito Administrativo,A,definitivo,B,0,0.77,B
+40,1,Ética Profissional,B,definitivo,B,1,0.45,B
+28,77,Processo do Trabalho,D,preliminar,C,0,0.51,C
+11,68,,A,preliminar,B,0,0.54,B
+38,4,Ética Profissional,A,definitivo,D,0,0.54,D)
+17,54,Processo Civil,A,definitivo,A,1,0.67,A
+45,50,Direito Empresarial,C,definitivo,C,1,0.66,C
+5,77,,D,preliminar,D,1,0.36,D
+7,26,,D,preliminar,D,1,1.53,D
+10,40,,C,definitivo,C,1,0.36,C
+38,70,Direito Previdenciário,B,definitivo,B,1,0.51,B
+31,76,Processo do Trabalho,B,preliminar,B,1,0.45,B
+46,30,Direito Administrativo,D,definitivo,D,1,0.67,D
+38,29,Direito Tributário,C,definitivo,C,1,0.55,C
+32,54,Processo Civil,A,preliminar,A,1,0.48,A
+7,35,,B,preliminar,C,0,1.22,C
+23,37,Direito Civil,A,definitivo,A,1,0.36,A
+42,67,Processo Penal,D,definitivo,D,1,0.75,D
+16,58,Direito Penal,A,definitivo,C,0,0.68,C
+27,11,Direito Constitucional,C,preliminar,C,1,0.65,C
+10,15,,C,definitivo,C,1,0.27,C
+12,21,,C,preliminar,C,1,0.35,C
+24,18,Direitos Humanos,C,preliminar,C,1,0.74,C
+6,22,,B,preliminar,C,0,0.26,C
+42,56,Processo Civil,B,definitivo,B,1,0.59,B
+14,59,,A,preliminar,B,0,0.47,B
+12,49,,B,preliminar,B,1,0.39,B
+22,73,Direito do Trabalho,A,definitivo,A,1,0.41,A
+7,28,,C,preliminar,C,1,0.54,C
+35,76,Processo do Trabalho,A,preliminar,A,1,0.51,A
+23,46,Direito do Consumidor,B,definitivo,C,0,0.6,C
+42,55,Processo Civil,C,definitivo,C,1,0.64,C
+45,35,Direito Ambiental,D,definitivo,D,1,0.79,D
+20,38,Direito Civil,B,definitivo,A,0,0.65,A
+27,49,Direito Empresarial,A,preliminar,A,1,0.87,A
+46,79,Processo do Trabalho,D,definitivo,D,1,0.66,D
+20,67,Processo Penal,A,definitivo,A,1,0.65,A
+41,14,Direito Constitucional,B,definitivo,B,1,0.63,B
+24,39,Direito Civil,D,preliminar,D,1,0.49,D
+23,80,Processo do Trabalho,A,definitivo,A,1,0.7,A
+9,36,,A,preliminar,D,0,0.49,D
+7,70,,B,preliminar,D,0,0.98,D
+4,21,,A,preliminar,D,0,0.24,D
+15,40,,D,definitivo,D,1,0.63,D
+15,74,,D,definitivo,D,1,0.37,D
+9,25,,A,preliminar,A,1,0.31,A
+16,73,Direito do Trabalho,D,definitivo,D,1,0.48,D
+15,25,,D,definitivo,D,1,0.41,D
+44,17,Direitos Humanos,D,definitivo,D,1,0.84,D
+25,31,Direito Administrativo,D,preliminar,D,1,0.53,D
+38,41,Direito Civil,B,definitivo,A,0,0.62,A
+44,35,Direito Ambiental,B,definitivo,B,1,0.69,B
+10,33,,D,definitivo,D,1,0.21,D)
+37,15,Direito Constitucional,C,definitivo,C,1,0.81,C
+43,57,Direito Penal,C,definitivo,C,1,0.39,C
+41,42,Direito Civil,D,definitivo,D,1,0.72,D
+25,44,Estatuto da Criança e do Adolescente,C,preliminar,B,0,0.88,B
+46,21,Direito Internacional,D,definitivo,D,1,0.8,D
+37,75,Direito do Trabalho,B,definitivo,B,1,0.5,B
+6,69,,A,preliminar,A,1,0.4,A
+18,11,Direito Constitucional,C,definitivo,C,1,0.49,C
+24,52,Processo Civil,D,preliminar,C,0,0.48,C
+28,78,Processo do Trabalho,A,preliminar,A,1,0.54,A)
+22,45,Direito do Consumidor,A,definitivo,A,1,0.64,A)
+13,42,,A,preliminar,A,1,0.69,A
+27,74,Direito do Trabalho,A,preliminar,A,1,0.51,A
+16,65,Processo Penal,D,definitivo,D,1,0.46,D
+5,55,,B,preliminar,B,1,0.25,B
+35,78,Processo do Trabalho,A,preliminar,C,0,2.04,C
+20,78,Processo do Trabalho,D,definitivo,D,1,0.22,D
+37,51,Processo Civil,C,definitivo,C,1,1.54,C
+13,61,,D,preliminar,C,0,0.73,C
+15,10,,A,definitivo,C,0,0.46,C
+38,79,Processo do Trabalho,A,definitivo,B,0,0.41,B
+42,1,Ética Profissional,D,definitivo,D,1,0.82,D
+33,42,Direito Civil,C,definitivo,C,1,0.55,C
+10,39,,C,definitivo,C,1,0.47,C
+13,58,,A,preliminar,A,1,0.88,A
+4,61,,B,preliminar,B,1,0.77,B
+5,4,,B,preliminar,C,0,0.55,C
+33,37,Direito Civil,A,definitivo,A,1,0.83,A
+25,33,Direito Administrativo,A,preliminar,A,1,0.66,A
+43,22,Direito Internacional,C,definitivo,C,1,0.89,C
+6,72,,A,preliminar,B,0,0.43,B
+16,59,Direito Penal,C,definitivo,C,1,0.62,C
+30,26,Direito Tributário,C,preliminar,C,1,0.52,C
+23,52,Processo Civil,B,definitivo,B,1,0.54,B
+22,22,Direito Internacional,A,definitivo,A,1,0.83,A
+26,11,Direito Constitucional,D,preliminar,B,0,0.51,B
+46,73,Direito do Trabalho,A,definitivo,C,0,0.48,C
+44,43,Estatuto da Criança e do Adolescente,A,definitivo,B,0,0.64,B
+20,41,Direito Civil,C,definitivo,C,1,0.62,C
+23,33,Direito Administrativo,D,definitivo,D,1,0.51,D
+26,20,Direito Eleitoral,A,preliminar,A,1,0.56,A
+36,69,Direito Previdenciário,D,definitivo,D,1,0.66,D)
+39,8,Ética Profissional,A,definitivo,A,1,0.59,A
+8,15,,D,definitivo,D,1,1.84,D
+43,71,Direito do Trabalho,C,definitivo,C,1,0.69,C
+31,42,Direito Civil,C,preliminar,C,1,0.56,C
+14,16,,B,preliminar,B,1,0.29,B
+41,73,Direito do Trabalho,D,definitivo,D,1,0.59,D
+12,3,,B,preliminar,B,1,0.58,B
+40,52,Processo Civil,D,definitivo,D,1,1.28,D)
+39,67,Processo Penal,A,definitivo,A,1,0.66,A
+22,53,Processo Civil,C,definitivo,C,1,0.55,C
+39,27,Direito Tributário,A,definitivo,C,0,0.58,C
+16,14,Direito Constitucional,C,definitivo,C,1,0.73,C
+30,58,Direito Penal,D,preliminar,D,1,0.72,D
+22,8,Ética Profissional,C,definitivo,C,1,0.48,C
+44,65,Processo Penal,C,definitivo,C,1,0.6,C
+13,39,,D,preliminar,D,1,0.73,D
+40,54,Processo Civil,A,definitivo,D,0,0.57,D
+13,41,,D,preliminar,D,1,0.69,D
+19,46,Direito do Consumidor,A,definitivo,A,1,0.71,A
+14,9,,D,preliminar,D,1,2.15,D
+36,6,Ética Profissional,C,definitivo,C,1,0.18,C
+12,73,,D,preliminar,D,1,0.32,D)
+18,9,Filosofia do Direito,A,definitivo,A,1,1.67,A
+37,24,Direito Financeiro,C,definitivo,C,1,0.66,C
+35,65,Processo Penal,B,preliminar,B,1,0.64,B
+34,38,Direito Civil,B,preliminar,B,1,0.62,B
+40,9,Filosofia do Direito,B,definitivo,B,1,0.48,B
+12,46,,B,preliminar,B,1,0.77,B
+12,75,,D,preliminar,D,1,0.51,D
+26,9,Filosofia do Direito,B,preliminar,B,1,0.61,B
+4,45,,B,preliminar,B,1,0.39,B
+13,10,,C,preliminar,C,1,0.59,C
+37,70,Direito Previdenciário,A,definitivo,A,1,0.57,A)
+47,74,Direito do Trabalho,A,definitivo,A,1,0.71,A
+39,68,Processo Penal,C,definitivo,D,0,0.43,D
+12,80,,B,preliminar,B,1,0.62,B
+21,16,Direito Constitucional,B,preliminar,B,1,0.59,B
+25,20,Direito Eleitoral,A,preliminar,A,1,0.39,A
+19,62,Direito Penal,B,definitivo,A,0,0.71,A
+17,79,Processo do Trabalho,B,definitivo,B,1,0.53,B
+34,79,Processo do Trabalho,A,preliminar,A,1,0.7,A
+47,2,Ética Profissional,B,definitivo,B,1,0.61,B
+44,11,Direito Constitucional,C,definitivo,C,1,0.61,C
+38,47,Direito Empresarial,A,definitivo,A,1,0.49,A
+47,53,Processo Civil,C,definitivo,C,1,0.58,C
+45,73,Direito do Trabalho,D,definitivo,C,0,0.68,C
+31,57,Direito Penal,B,preliminar,B,1,0.71,B
+24,53,Processo Civil,C,preliminar,C,1,0.92,C
+33,28,Direito Tributário,A,definitivo,A,1,0.62,A
+23,51,Processo Civil,D,definitivo,D,1,0.91,D)
+30,4,Ética Profissional,C,preliminar,A,0,0.81,A
+10,9,,D,definitivo,D,1,0.68,D)
+29,37,Direito Civil,D,preliminar,C,0,0.63,C
+18,39,Direito Civil,D,definitivo,B,0,0.63,B
+13,1,,B,preliminar,B,1,0.31,B
+30,47,Direito Empresarial,B,preliminar,A,0,0.8,A
+20,80,Processo do Trabalho,B,definitivo,B,1,0.59,B
+34,57,Direito Penal,A,preliminar,A,1,0.61,A
+34,75,Direito do Trabalho,B,preliminar,B,1,0.52,B
+30,69,Direito Previdenciário,D,preliminar,C,0,0.72,C
+18,46,Direito do Consumidor,C,definitivo,C,1,0.77,C
+22,13,Direito Constitucional,C,definitivo,C,1,0.53,C
+4,69,,C,preliminar,C,1,0.39,C
+14,63,,C,preliminar,C,1,0.48,C
+10,61,,B,definitivo,B,1,0.37,B
+37,63,Processo Penal,D,definitivo,D,1,0.6,D)
+43,50,Direito Empresarial,A,definitivo,A,1,0.76,A
+12,48,,B,preliminar,B,1,0.32,B
+15,2,,C,definitivo,C,1,0.57,C
+38,24,Direito Financeiro,B,definitivo,B,1,0.63,B
+32,60,Direito Penal,C,preliminar,D,0,0.77,D
+13,69,,B,preliminar,A,0,0.73,A
+22,68,Processo Penal,B,definitivo,B,1,0.43,B
+33,60,Direito Penal,D,definitivo,D,1,0.97,D
+6,42,,A,preliminar,A,1,0.98,A
+19,36,Direito Ambiental,C,definitivo,C,1,0.72,C
+9,65,,B,preliminar,C,0,0.66,C
+17,17,Direitos Humanos,C,definitivo,C,1,0.7,C
+33,2,Ética Profissional,D,definitivo,B,0,0.74,B
+9,20,,D,preliminar,D,1,0.51,D
+6,28,,D,preliminar,D,1,0.7,D
+19,69,Direito Previdenciário,D,definitivo,D,1,0.51,D
+22,63,Processo Penal,C,definitivo,A,0,0.52,A
+15,49,,C,definitivo,C,1,0.39,C
+27,34,Direito Administrativo,C,preliminar,C,1,0.48,C
+47,42,Direito Civil,A,definitivo,A,1,0.92,A
+30,54,Processo Civil,C,preliminar,C,1,0.42,C
+13,9,,B,preliminar,B,1,0.49,B
+15,4,,A,definitivo,B,0,0.47,B
+43,25,Direito Tributário,C,definitivo,D,0,0.88,D
+43,55,Processo Civil,B,definitivo,C,0,0.57,C
+44,58,Direito Penal,D,definitivo,A,0,0.57,A
+12,62,,C,preliminar,B,0,0.62,B
+8,59,,B,definitivo,B,1,0.83,B
+33,78,Processo do Trabalho,D,definitivo,D,1,0.58,D
+31,8,Ética Profissional,B,preliminar,C,0,0.65,C
+31,59,Direito Penal,D,preliminar,D,1,0.64,D
+28,16,Direito Constitucional,D,preliminar,D,1,0.7,D
+32,10,Filosofia do Direito,D,preliminar,D,1,0.54,D)
+43,79,Processo do Trabalho,D,definitivo,D,1,0.68,D
+14,78,,B,preliminar,B,1,0.53,B
+14,67,,C,preliminar,C,1,0.58,C
+19,64,Processo Penal,A,definitivo,B,0,0.5,B
+30,72,Direito do Trabalho,D,preliminar,D,1,0.47,D
+34,23,Direito Financeiro,D,preliminar,D,1,0.51,D
+22,40,Direito Civil,A,definitivo,A,1,0.82,A
+34,22,Direito Internacional,D,preliminar,D,1,0.58,D)
+39,55,Processo Civil,D,definitivo,D,1,0.78,D)
+39,32,Direito Administrativo,D,definitivo,D,1,0.83,D
+47,22,Direito Internacional,C,definitivo,C,1,0.48,C
+16,64,Processo Penal,C,definitivo,B,0,0.45,B
+6,80,,A,preliminar,A,1,0.45,A
+21,2,Ética Profissional,D,preliminar,D,1,2.0,D
+34,74,Direito do Trabalho,D,preliminar,D,1,0.2,D
+44,40,Direito Civil,A,definitivo,A,1,0.27,A)
+24,25,Direito Tributário,D,preliminar,D,1,1.35,D)
+22,19,Direito Eleitoral,B,definitivo,B,1,1.14,B
+36,31,Direito Administrativo,C,definitivo,C,1,0.51,C
+6,54,,D,preliminar,D,1,0.41,D
+26,78,Processo do Trabalho,A,preliminar,B,0,0.59,B
+11,49,,D,preliminar,B,0,0.41,B
+13,37,,A,preliminar,A,1,0.54,A
+21,62,Direito Penal,C,preliminar,C,1,0.55,C
+13,2,,B,preliminar,A,0,0.44,A
+42,41,Direito Civil,D,definitivo,C,0,0.66,C
+46,39,Direito Civil,B,definitivo,B,1,0.72,B
+13,51,,B,preliminar,B,1,0.52,B
+10,30,,A,definitivo,A,1,0.48,A
+9,49,,B,preliminar,B,1,0.49,B
+40,27,Direito Tributário,D,definitivo,D,1,0.68,D)
+21,67,Processo Penal,B,preliminar,C,0,0.63,C
+38,38,Direito Civil,A,definitivo,B,0,0.59,B
+40,26,Direito Tributário,C,definitivo,C,1,0.5,C
+11,7,,B,preliminar,B,1,0.41,B
+27,29,Direito Tributário,B,preliminar,D,0,0.73,D
+13,23,,A,preliminar,A,1,0.54,A
+21,45,Direito do Consumidor,B,preliminar,B,1,0.48,B
+22,60,Direito Penal,A,definitivo,A,1,0.74,A
+16,18,Direitos Humanos,B,definitivo,B,1,0.91,B
+33,14,Direito Constitucional,D,definitivo,D,1,0.76,D)
+36,45,Direito do Consumidor,C,definitivo,C,1,0.72,C
+32,39,Direito Civil,A,preliminar,A,1,0.8,A
+29,14,Direito Constitucional,C,preliminar,C,1,0.66,C
+9,53,,D,preliminar,A,0,0.49,A
+44,51,Processo Civil,C,definitivo,C,1,0.68,C
+30,39,Direito Civil,A,preliminar,C,0,0.49,C
+26,1,Ética Profissional,C,preliminar,C,1,0.83,C
+46,60,Direito Penal,A,definitivo,A,1,0.49,A
+20,28,Direito Tributário,A,definitivo,B,0,0.39,B
+45,45,Direito do Consumidor,B,definitivo,B,1,0.74,B
+47,50,Direito Empresarial,D,definitivo,D,1,0.72,D
+4,76,,B,preliminar,C,0,0.43,C
+37,57,Direito Penal,B,definitivo,C,0,0.92,C
+20,72,Direito do Trabalho,A,definitivo,A,1,0.5,A
+31,58,Direito Penal,A,preliminar,C,0,0.8,C
+41,21,Direito Internacional,A,definitivo,A,1,0.46,A
+37,10,Filosofia do Direito,C,definitivo,C,1,0.52,C
+23,50,Direito Empresarial,B,definitivo,B,1,0.42,B
+18,41,Direito Civil,D,definitivo,D,1,0.98,D
+38,21,Direito Internacional,B,definitivo,C,0,0.28,C
+34,32,Direito Administrativo,B,preliminar,B,1,0.59,B
+44,2,Ética Profissional,B,definitivo,A,0,0.49,A
+16,48,Direito Empresarial,D,definitivo,D,1,0.68,D
+16,38,Direito Civil,A,definitivo,A,1,0.55,A
+5,40,,B,preliminar,B,1,0.41,B
+37,30,Direito Administrativo,A,definitivo,A,1,2.37,A
+5,19,,D,preliminar,D,1,0.15,D)
+13,44,,C,preliminar,B,0,0.29,B
+34,76,Processo do Trabalho,D,preliminar,D,1,1.36,D
+47,58,Direito Penal,B,definitivo,C,0,0.84,C
+14,31,,B,preliminar,B,1,0.42,B
+9,17,,D,preliminar,D,1,0.53,D
+8,35,,A,definitivo,A,1,1.2,A
+22,31,Direito Administrativo,C,definitivo,C,1,0.36,C
+12,78,,D,preliminar,D,1,0.59,D)
+22,25,Direito Tributário,A,definitivo,D,0,0.51,D)
+25,64,Processo Penal,B,preliminar,B,1,0.71,B
+28,51,Processo Civil,C,preliminar,C,1,0.6,C
+15,60,,B,definitivo,B,1,0.34,B
+10,80,,B,definitivo,B,1,0.28,B
+35,7,Ética Profissional,B,preliminar,A,0,0.85,A
+26,52,Processo Civil,D,preliminar,A,0,0.44,A)
+40,70,Direito Previdenciário,A,definitivo,C,0,0.56,C
+10,3,,B,definitivo,B,1,0.59,B
+37,21,Direito Internacional,C,definitivo,C,1,0.49,C
+6,13,,B,preliminar,C,0,0.45,C
+37,58,Direito Penal,A,definitivo,D,0,0.41,D
+18,26,Direito Tributário,D,definitivo,D,1,0.96,D
+5,27,,C,preliminar,C,1,0.47,C
+29,16,Direito Constitucional,D,preliminar,C,0,0.72,C
+8,4,,B,definitivo,B,1,1.1,B
+9,55,,C,preliminar,C,1,0.34,C
+41,31,Direito Administrativo,D,definitivo,D,1,0.68,D
+9,42,,A,preliminar,A,1,0.85,A
+42,75,Direito do Trabalho,C,definitivo,C,1,0.66,C
+25,27,Direito Tributário,C,preliminar,C,1,0.53,C
+42,18,Direitos Humanos,B,definitivo,B,1,0.58,B
+15,37,,C,definitivo,D,0,0.46,D)
+36,5,Ética Profissional,B,definitivo,B,1,0.46,B
+19,16,Direito Constitucional,A,definitivo,B,0,0.49,B
+5,24,,A,preliminar,D,0,0.35,D)
+35,56,Processo Civil,A,preliminar,A,1,0.61,A
+23,43,Estatuto da Criança e do Adolescente,D,definitivo,D,1,0.71,D
+47,7,Ética Profissional,B,definitivo,B,1,0.72,B
+47,17,Direitos Humanos,D,definitivo,C,0,0.59,C
+10,14,,D,definitivo,D,1,0.33,D
+33,23,Direito Financeiro,C,definitivo,C,1,0.35,C
+18,12,Direito Constitucional,C,definitivo,C,1,0.49,C
+32,25,Direito Tributário,B,preliminar,C,0,0.59,C
+25,7,Ética Profissional,A,preliminar,A,1,0.7,A
+9,79,,B,preliminar,A,0,0.44,A
+9,38,,B,preliminar,B,1,0.51,B
+43,4,Ética Profissional,A,definitivo,A,1,0.71,A
+5,52,,B,preliminar,B,1,0.35,B
+23,57,Direito Penal,C,definitivo,C,1,0.53,C
+4,57,,C,preliminar,C,1,0.61,C
+37,48,Direito Empresarial,D,definitivo,D,1,0.61,D
+45,12,Direito Constitucional,D,definitivo,D,1,0.66,D)
+15,71,,A,definitivo,A,1,0.36,A
+47,12,Direito Constitucional,A,definitivo,A,1,0.77,A
+45,6,Ética Profissional,A,definitivo,B,0,0.6,B
+10,48,,A,definitivo,A,1,0.38,A
+38,36,Direito Ambiental,C,definitivo,C,1,0.57,C
+22,74,Direito do Trabalho,C,definitivo,C,1,0.39,C
+37,16,Direito Constitucional,B,definitivo,B,1,0.56,B
+34,3,Ética Profissional,A,preliminar,A,1,0.29,A
+40,57,Direito Penal,A,definitivo,D,0,0.57,D)
+29,48,Direito Empresarial,A,preliminar,A,1,0.62,A
+29,61,Direito Penal,D,preliminar,D,1,0.72,D
+13,21,,C,preliminar,C,1,0.61,C
+40,59,Direito Penal,D,definitivo,B,0,0.58,B
+31,54,Processo Civil,C,preliminar,C,1,1.06,C
+45,7,Ética Profissional,D,definitivo,D,1,0.51,D)
+6,70,,A,preliminar,C,0,0.28,C
+18,20,Direito Eleitoral,A,definitivo,A,1,0.49,A
+42,27,Direito Tributário,A,definitivo,C,0,0.73,C
+17,70,Direito Previdenciário,B,definitivo,B,1,0.41,B
+15,51,,C,definitivo,C,1,0.47,C
+12,33,,B,preliminar,B,1,0.28,B
+4,78,,B,preliminar,B,1,0.47,B
+14,53,,B,preliminar,B,1,0.37,B
+35,27,Direito Tributário,B,preliminar,B,1,0.55,B
+36,13,Direito Constitucional,D,definitivo,D,1,0.51,D
+17,9,Filosofia do Direito,C,definitivo,C,1,0.58,C
+21,23,Direito Financeiro,D,preliminar,D,1,0.61,D
+28,47,Direito Empresarial,B,preliminar,B,1,0.72,B
+30,40,Direito Civil,C,preliminar,D,0,0.72,D
+40,7,Ética Profissional,D,definitivo,D,1,0.72,D
+31,79,Processo do Trabalho,B,preliminar,B,1,0.42,B
+40,11,Direito Constitucional,B,definitivo,D,0,0.61,D
+4,41,,C,preliminar,C,1,0.91,C
+23,41,Direito Civil,B,definitivo,B,1,0.78,B
+37,56,Processo Civil,B,definitivo,B,1,0.82,B
+38,72,Direito do Trabalho,D,definitivo,D,1,0.81,D
+4,32,,B,preliminar,B,1,0.39,B
+22,55,Processo Civil,C,definitivo,C,1,0.73,C
+9,73,,A,preliminar,B,0,0.4,B
+23,49,Direito Empresarial,C,definitivo,C,1,0.48,C
+17,29,Direito Tributário,A,definitivo,A,1,0.6,A
+33,44,Estatuto da Criança e do Adolescente,B,definitivo,B,1,0.68,B
+43,12,Direito Constitucional,B,definitivo,B,1,0.57,B
+30,25,Direito Tributário,D,preliminar,D,1,0.53,D)
+35,50,Direito Empresarial,A,preliminar,C,0,0.54,C
+43,63,Processo Penal,D,definitivo,D,1,0.63,D)
+20,75,Direito do Trabalho,A,definitivo,A,1,0.56,A
+26,13,Direito Constitucional,C,preliminar,C,1,0.63,C
+46,80,Processo do Trabalho,B,definitivo,C,0,0.58,C
+39,16,Direito Constitucional,B,definitivo,B,1,0.46,B
+20,69,Direito Previdenciário,D,definitivo,D,1,0.61,D
+13,32,,A,preliminar,A,1,0.36,A
+23,61,Direito Penal,D,definitivo,B,0,0.58,B
+30,48,Direito Empresarial,D,preliminar,C,0,0.59,C
+26,17,Direitos Humanos,C,preliminar,C,1,0.58,C
+7,43,,B,preliminar,B,1,0.69,B
+11,52,,A,preliminar,A,1,0.73,A
+8,32,,B,definitivo,B,1,1.39,B
+21,63,Processo Penal,D,preliminar,D,1,0.66,D
+12,70,,C,preliminar,C,1,0.68,C
+6,2,,C,preliminar,C,1,0.36,C
+5,51,,D,preliminar,D,1,0.3,D)
+26,53,Processo Civil,A,preliminar,A,1,0.54,A
+45,24,Direito Financeiro,D,definitivo,D,1,0.62,D)
+21,24,Direito Financeiro,D,preliminar,D,1,0.74,D
+38,52,Processo Civil,C,definitivo,A,0,0.78,A
+45,38,Direito Civil,D,definitivo,C,0,0.58,C
+42,79,Processo do Trabalho,D,definitivo,D,1,0.87,D
+23,70,Direito Previdenciário,C,definitivo,B,0,0.48,B
+29,39,Direito Civil,C,preliminar,B,0,0.69,B
+33,58,Direito Penal,D,definitivo,C,0,0.58,C
+18,34,Direito Administrativo,A,definitivo,A,1,0.48,A
+22,47,Direito Empresarial,B,definitivo,B,1,0.86,B
+47,46,Direito do Consumidor,D,definitivo,D,1,0.65,D)
+37,36,Direito Ambiental,B,definitivo,B,1,2.67,B
+18,65,Processo Penal,C,definitivo,C,1,0.18,C
+42,58,Direito Penal,A,definitivo,A,1,0.23,A
+41,32,Direito Administrativo,A,definitivo,A,1,1.59,A
+13,53,,D,preliminar,D,1,0.56,D
+43,33,Direito Administrativo,A,definitivo,A,1,0.71,A
+45,19,Direito Eleitoral,C,definitivo,D,0,0.66,D
+46,14,Direito Constitucional,D,definitivo,D,1,0.63,D
+23,58,Direito Penal,B,definitivo,A,0,0.57,A
+44,45,Direito do Consumidor,B,definitivo,B,1,0.55,B
+20,63,Processo Penal,C,definitivo,C,1,0.59,C
+28,20,Direito Eleitoral,B,preliminar,B,1,0.35,B
+29,1,Ética Profissional,D,preliminar,C,0,0.68,C
+18,31,Direito Administrativo,B,definitivo,B,1,0.55,B
+28,59,Direito Penal,D,preliminar,D,1,0.5,D
+42,61,Direito Penal,A,definitivo,C,0,0.52,C
+33,22,Direito Internacional,B,definitivo,B,1,0.39,B
+9,37,,C,preliminar,C,1,0.59,C
+9,30,,B,preliminar,B,1,0.42,B
+15,14,,A,definitivo,A,1,0.66,A
+21,78,Processo do Trabalho,B,preliminar,B,1,0.45,B
+14,7,,D,preliminar,C,0,0.97,C
+24,70,Direito Previdenciário,A,preliminar,C,0,0.6,C
+5,70,,A,preliminar,D,0,0.46,D
+21,58,Direito Penal,C,preliminar,B,0,0.57,B
+44,8,Ética Profissional,C,definitivo,C,1,0.8,C
+12,28,,D,preliminar,D,1,0.45,D
+13,45,,D,preliminar,D,1,0.7,D
+46,25,Direito Tributário,B,definitivo,A,0,0.6,A
+19,72,Direito do Trabalho,A,definitivo,D,0,0.43,D)
+39,59,Direito Penal,B,definitivo,B,1,0.59,B
+28,46,Direito do Consumidor,A,preliminar,A,1,0.53,A
+41,70,Direito Previdenciário,A,definitivo,A,1,0.44,A)
+42,31,Direito Administrativo,C,definitivo,C,1,0.61,C
+8,63,,C,definitivo,C,1,1.03,C
+25,5,Ética Profissional,C,preliminar,C,1,0.93,C
+38,31,Direito Administrativo,A,definitivo,A,1,0.53,A
+14,3,,A,preliminar,A,1,0.63,A
+29,35,Direito Ambiental,A,preliminar,A,1,0.77,A
+16,34,Direito Administrativo,C,definitivo,B,0,0.45,B
+37,45,Direito do Consumidor,C,definitivo,A,0,0.57,A
+33,46,Direito do Consumidor,A,definitivo,A,1,0.49,A
+47,49,Direito Empresarial,A,definitivo,B,0,0.68,B
+12,18,,A,preliminar,B,0,0.4,B
+7,51,,D,preliminar,D,1,0.66,D
+23,48,Direito Empresarial,D,definitivo,A,0,0.42,A)
+41,9,Filosofia do Direito,B,definitivo,B,1,0.5,B
+27,53,Processo Civil,A,preliminar,A,1,0.58,A
+28,35,Direito Ambiental,B,preliminar,A,0,0.65,A
+14,77,,A,preliminar,A,1,0.46,A
+29,41,Direito Civil,D,preliminar,A,0,0.68,A)
+14,60,,C,preliminar,C,1,0.57,C
+15,19,,D,definitivo,B,0,0.57,B
+27,23,Direito Financeiro,B,preliminar,B,1,0.51,B
+5,31,,D,preliminar,D,1,0.58,D
+21,6,Ética Profissional,C,preliminar,C,1,0.74,C
+18,1,Ética Profissional,A,definitivo,A,1,0.77,A
+24,23,Direito Financeiro,B,preliminar,B,1,0.61,B
+27,38,Direito Civil,C,preliminar,C,1,0.56,C
+31,56,Processo Civil,B,preliminar,B,1,0.64,B
+45,79,Processo do Trabalho,A,definitivo,A,1,0.45,A
+18,18,Direitos Humanos,C,definitivo,A,0,0.62,A
+7,46,,B,preliminar,B,1,3.36,B
+5,12,,C,preliminar,C,1,0.18,C
+10,27,,D,definitivo,D,1,0.22,D
+7,61,,A,preliminar,D,0,0.96,D
+24,24,Direito Financeiro,C,preliminar,C,1,0.63,C
+40,30,Direito Administrativo,C,definitivo,C,1,0.61,C
+33,4,Ética Profissional,D,definitivo,C,0,0.41,C
+21,27,Direito Tributário,A,preliminar,B,0,0.46,B
+31,43,Estatuto da Criança e do Adolescente,D,preliminar,D,1,0.73,D)
+38,2,Ética Profissional,D,definitivo,D,1,0.59,D
+46,12,Direito Constitucional,B,definitivo,B,1,0.52,B
+43,40,Direito Civil,A,definitivo,A,1,0.73,A
+46,72,Direito do Trabalho,D,definitivo,D,1,0.5,D
+20,19,Direito Eleitoral,D,definitivo,B,0,0.53,B
+38,71,Direito do Trabalho,D,definitivo,B,0,0.56,B
+11,29,,D,preliminar,D,1,0.45,D
+41,2,Ética Profissional,A,definitivo,B,0,0.81,B
+35,75,Direito do Trabalho,A,preliminar,B,0,0.53,B
+21,77,Processo do Trabalho,B,preliminar,A,0,0.38,A
+21,20,Direito Eleitoral,C,preliminar,C,1,0.76,C
+14,64,,B,preliminar,B,1,0.7,B
+11,43,,C,preliminar,C,1,1.18,C
+11,51,,C,preliminar,C,1,0.93,C
+31,53,Processo Civil,D,preliminar,D,1,0.97,D
+40,35,Direito Ambiental,A,definitivo,A,1,0.75,A
+14,37,,D,preliminar,D,1,0.34,D
+38,3,Ética Profissional,B,definitivo,B,1,0.4,B
+4,14,,C,preliminar,C,1,0.3,C
+44,71,Direito do Trabalho,D,definitivo,D,1,0.51,D
+15,20,,A,definitivo,A,1,0.46,A
+47,77,Processo do Trabalho,B,definitivo,B,1,0.54,B
+17,14,Direito Constitucional,A,definitivo,A,1,0.42,A
+21,39,Direito Civil,D,preliminar,D,1,0.53,D)
+22,48,Direito Empresarial,B,definitivo,B,1,0.37,B
+24,11,Direito Constitucional,D,preliminar,D,1,0.43,D
+4,18,,A,preliminar,C,0,0.39,C
+11,23,,C,preliminar,C,1,0.37,C
+15,58,,C,definitivo,C,1,0.56,C
+42,77,Processo do Trabalho,D,definitivo,D,1,0.59,D)
