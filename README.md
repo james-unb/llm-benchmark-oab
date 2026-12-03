@@ -171,7 +171,15 @@ Se a base padrão (`dados/questoes_oab.csv`) não corresponder ao SHA-256 regist
 
 O GitHub Actions já baixa o histórico completo (`fetch-depth: 0`). Localmente, se necessário, atualize a revisão do repositório e seu histórico; em clones rasos, pode ser necessário `git fetch --unshallow`. Uma base externa informada por `--base` precisa corresponder diretamente ao hash registrado. O validador não baixa URLs nem executa código de commits anteriores.
 
-O suporte é restrito a versões anteriores da **base**: os hashes do avaliador e do prompt ainda precisam corresponder às versões locais. Se a base não puder ser localizada, a validação de um novo resultado falha e o relatório de cobertura indica a incompatibilidade.
+Se a base não puder ser localizada, a validação de um novo resultado falha e o relatório de cobertura indica a incompatibilidade.
+
+### Validação de versões anteriores do avaliador
+
+Se o SHA-256 do avaliador não corresponder ao arquivo local, o validador procura a versão exata de `avaliar_oab.py` em commits alcançáveis pelo HEAD local, considerando diferenças LF/CRLF. Somente versões explicitamente revisadas e registradas em `AVALIADORES_HISTORICOS_APROVADOS` são aceitas. A primeira versão reconhecida é a utilizada nas avaliações dos PRs #7, #16 e #17.
+
+Antes de reutilizar as regras locais de validação, o script compara estruturalmente as definições de `PROMPT`, `CAMPOS`, `SEMENTE`, `gabarito_de`, `carregar_questoes` e `ler_letra` nas duas versões. Nenhum código histórico é importado ou executado. Se as definições divergirem, o hash não for conhecido ou a revisão não estiver disponível, a validação continua falhando. O hash do prompt também precisa corresponder. Mudanças futuras nas regras exigem revisão explícita e, quando necessário, um adaptador próprio.
+
+O relatório informa a origem do avaliador e mantém grupos separados por hash, mesmo quando as regras de validação são compatíveis. Não altere os hashes dos JSONs antigos para adequá-los ao código atual.
 
 Para acompanhar o progresso sem executar comandos, consulte [Testes automatizados no GitHub Actions](https://github.com/james-unb/llm-benchmark-oab/actions/workflows/tests.yml), abra a execução mais recente da branch `main` e veja a seção de cobertura no Summary.
 
