@@ -20,33 +20,57 @@ df["materia"] = df["materia"].fillna("Sem matéria").replace("", "Sem matéria")
 
 # 1. Acurácia por matéria
 st.subheader("Acurácia por matéria")
+# Uma barra por modelo (hue="rotulo"): modelos diferentes não são somados.
 resumo_mat = (
-    df.groupby("materia", as_index=False)
+    df.groupby(["rotulo", "materia"], as_index=False)
     .agg(acertos=("acertou", "sum"), total=("acertou", "count"))
 )
 resumo_mat["acuracia_pct"] = (resumo_mat["acertos"] / resumo_mat["total"]) * 100
-resumo_mat = resumo_mat.sort_values(["acuracia_pct", "total"], ascending=[True, True]).reset_index(drop=True)
 
-altura_mat = max(4.5, len(resumo_mat) * 0.38)
+# Ordem das matérias: piores em cima (acurácia da matéria na seleção atual).
+geral_mat = (
+    df.groupby("materia")
+    .agg(acuracia=("acertou", "mean"), total=("acertou", "count"))
+    .sort_values(["acuracia", "total"])
+)
+ordem_materias = list(geral_mat.index)
+ordem_modelos = sorted(resumo_mat["rotulo"].unique())
+
+altura_mat = max(4.5, len(ordem_materias) * 0.38 * len(ordem_modelos))
 fig_mat, ax_mat = plt.subplots(figsize=(9, altura_mat))
 sns.barplot(
     data=resumo_mat,
     x="acuracia_pct",
     y="materia",
-    color="#4E79A7",
+    hue="rotulo",
+    order=ordem_materias,
+    hue_order=ordem_modelos,
+    palette=mapa_cores,
     ax=ax_mat,
 )
 
-for i, row in resumo_mat.iterrows():
-    texto_barra = f" {pct(row['acertos'] / row['total'])} ({int(row['acertos'])}/{int(row['total'])})"
-    ax_mat.text(row["acuracia_pct"] + 1.0, i, texto_barra, va="center", fontsize=8.5, fontweight="bold")
+# Cada container tem as barras de um modelo, na ordem de ordem_materias
+# (matéria que o modelo não respondeu não ganha barra).
+for container, modelo in zip(ax_mat.containers, ordem_modelos):
+    linhas = (
+        resumo_mat[resumo_mat["rotulo"] == modelo]
+        .set_index("materia")
+        .reindex(ordem_materias)
+        .dropna(subset=["total"])
+    )
+    labels = [
+        f" {pct(r.acertos / r.total)} ({int(r.acertos)}/{int(r.total)})"
+        for r in linhas.itertuples()
+    ]
+    if len(labels) == len(container):
+        ax_mat.bar_label(container, labels=labels, fontsize=8.5, fontweight="bold")
 
 ax_mat.axvline(50, color="#CC3311", linestyle="--", linewidth=1.2, label="Corte 50%")
 ax_mat.set_title("Acurácia por matéria (%)")
 ax_mat.set_xlabel("Acurácia (%)")
 ax_mat.set_ylabel("Matéria")
 ax_mat.set_xlim(0, 118)
-ax_mat.legend(loc="lower right")
+ax_mat.legend(title="Modelo", loc="lower right")
 sns.despine()
 st.pyplot(fig_mat)
 plt.close(fig_mat)

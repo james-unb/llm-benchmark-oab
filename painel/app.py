@@ -17,13 +17,16 @@ def visao_geral():
 
     st.title("Visão geral")
 
-    # 1. Aviso de limitação
-    n_configs = df["configuracao"].nunique() if not df.empty else 0
-    n_provas = df["exame"].nunique() if not df.empty else 0
+    # 1. Aviso de limitação (dados sem filtro: não muda quando se usa o filtro)
+    todos, _ = carregar_respostas()
+    n_configs_total = todos["rotulo"].nunique() if not todos.empty else 0
+    n_provas_total = todos["exame"].nunique() if not todos.empty else 0
+    n_questoes_total = len(todos.drop_duplicates(["numero_exame", "numero_questao"])) if not todos.empty else 0
     st.warning(
-        f"Limitação atual: {n_configs} modelo/configuração avaliado em {n_provas} prova(s) "
-        f"({len(df)} de {elegiveis:,} questões elegíveis). Rodadas com configurações diferentes não são somadas.".replace(",", ".")
+        f"Limitação atual: {n_configs_total} modelo/configuração avaliado em {n_provas_total} prova(s) "
+        f"({n_questoes_total} de {elegiveis:,} questões elegíveis). Rodadas com configurações diferentes não são somadas.".replace(",", ".")
     )
+    n_configs = df["configuracao"].nunique() if not df.empty else 0
     for av in avisos:
         st.caption(f"Aviso de dados: {av}")
 
@@ -35,17 +38,28 @@ def visao_geral():
     qtd = len(df)
     acertos = int(df["acertou"].sum())
     taxa_acerto = acertos / qtd
-    cobertura = qtd / elegiveis
+    # Cobertura: questões distintas (prova + número), não linhas; com dois
+    # modelos na mesma prova, cada questão conta uma vez só.
+    questoes_distintas = len(df.drop_duplicates(["numero_exame", "numero_questao"]))
+    cobertura = questoes_distintas / elegiveis
     tempo_medio = df["segundos"].mean()
     sem_letra = int(df["sem_letra"].sum())
 
-    c1, c2, c3, c4, c5, c6 = st.columns(6)
+    # Duas linhas de três cartões, com o valor curto para não ser cortado;
+    # os detalhes aparecem ao passar o mouse (help).
+    c1, c2, c3 = st.columns(3)
     c1.metric("Modelos / Configs", n_configs)
-    c2.metric("Questões respondidas", f"{qtd} / {elegiveis:,}".replace(",", "."))
-    c3.metric("Cobertura", pct(cobertura))
-    c4.metric("Acurácia", f"{pct(taxa_acerto)} ({acertos}/{qtd})")
-    c5.metric("Tempo médio", f"{tempo_medio:.1f} s".replace(".", ","))
-    c6.metric("Sem letra válida", f"{sem_letra} ({pct(sem_letra / qtd)})")
+    c2.metric("Questões respondidas", qtd,
+              help="Uma linha por questão respondida por cada modelo/configuração.")
+    c3.metric("Cobertura", pct(cobertura),
+              help=f"{questoes_distintas} questões distintas de {elegiveis:,} elegíveis.".replace(",", "."))
+    c4, c5, c6 = st.columns(3)
+    c4.metric("Acurácia", pct(taxa_acerto),
+              help=f"{acertos} acertos em {qtd} questões respondidas.")
+    c5.metric("Tempo médio", f"{tempo_medio:.1f} s".replace(".", ","),
+              help="Média do tempo de resposta por questão.")
+    c6.metric("Sem letra válida", sem_letra,
+              help=f"{pct(sem_letra / qtd)} das respostas. Resposta sem letra de A a D conta como erro.")
 
     # 3. Gráfico: acurácia por prova e modelo, com linha de aprovação (50%)
     st.subheader("Acurácia por prova e modelo")
@@ -96,7 +110,7 @@ def visao_geral():
         df_aprov[["configuracao", "exame", "Desempenho", "Situação (corte 50%)"]].rename(
             columns={"configuracao": "Modelo / Configuração", "exame": "Prova"}
         ),
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )
 
@@ -109,8 +123,15 @@ def visao_geral():
             acertos=("acertou", "sum"),
             total=("acertou", "count"),
             tempo_medio=("segundos", "mean"),
+            sem_letra=("sem_letra", "sum"),
         )
     )
+    questoes_por_config = (
+        df.drop_duplicates(["configuracao", "numero_exame", "numero_questao"])
+        .groupby("configuracao")
+        .size()
+    )
+    ranking["cobertura"] = ranking["configuracao"].map(questoes_por_config) / elegiveis
     ranking["taxa"] = ranking["acertos"] / ranking["total"]
     ranking = ranking.sort_values("taxa", ascending=False).reset_index(drop=True)
     ranking.insert(0, "Posição", ranking.index + 1)
@@ -118,11 +139,15 @@ def visao_geral():
         lambda r: f"{pct(r['taxa'])} ({int(r['acertos'])}/{int(r['total'])})", axis=1
     )
     ranking["Tempo médio (s)"] = ranking["tempo_medio"].map(lambda s: f"{s:.1f}".replace(".", ","))
+    ranking["Cobertura"] = ranking["cobertura"].map(pct)
+    ranking["sem_letra"] = ranking["sem_letra"].astype(int)
     st.dataframe(
-        ranking[["Posição", "configuracao", "provas", "Acurácia", "Tempo médio (s)"]].rename(
-            columns={"configuracao": "Modelo / Configuração", "provas": "Provas"}
+        ranking[["Posição", "configuracao", "provas", "total", "Acurácia", "Tempo médio (s)",
+                 "sem_letra", "Cobertura"]].rename(
+            columns={"configuracao": "Modelo / Configuração", "provas": "Provas",
+                     "total": "Questões", "sem_letra": "Sem letra válida"}
         ),
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )
 
