@@ -53,7 +53,7 @@ plt.close(fig_mat)
 # 2. Acurácia por prova ao longo do tempo
 st.subheader("Acurácia por prova ao longo do tempo")
 resumo_tempo = (
-    df.groupby(["data_exame", "exame", "configuracao"], as_index=False)
+    df.groupby(["data_exame", "exame", "rotulo"], as_index=False)
     .agg(acertos=("acertou", "sum"), total=("acertou", "count"))
     .sort_values("data_exame")
 )
@@ -64,7 +64,7 @@ sns.lineplot(
     data=resumo_tempo,
     x="data_exame",
     y="acuracia_pct",
-    hue="configuracao",
+    hue="rotulo",
     palette=mapa_cores,
     marker="o",
     linewidth=2,

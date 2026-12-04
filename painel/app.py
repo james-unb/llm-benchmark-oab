@@ -50,7 +50,7 @@ def visao_geral():
     # 3. Gráfico: acurácia por prova e modelo, com linha de aprovação (50%)
     st.subheader("Acurácia por prova e modelo")
     resumo_prova = (
-        df.groupby(["exame", "data_exame", "configuracao"], as_index=False)
+        df.groupby(["exame", "data_exame", "rotulo", "configuracao"], as_index=False)
         .agg(acertos=("acertou", "sum"), total=("acertou", "count"))
         .sort_values("data_exame")
     )
@@ -61,13 +61,13 @@ def visao_geral():
         data=resumo_prova,
         x="exame",
         y="acuracia_pct",
-        hue="configuracao",
+        hue="rotulo",
         palette=mapa_cores,
         ax=ax,
     )
     ax.axhline(50, color="#CC3311", linestyle="--", linewidth=1.5, label="Corte de aprovação (50% = 40/80)")
 
-    for container, (_, grp) in zip(ax.containers, resumo_prova.groupby("configuracao", sort=False)):
+    for container, (_, grp) in zip(ax.containers, resumo_prova.groupby("rotulo", sort=False)):
         labels = [
             f"{pct(r.acertos / r.total)} ({int(r.acertos)}/{int(r.total)})"
             for _, r in grp.iterrows()
