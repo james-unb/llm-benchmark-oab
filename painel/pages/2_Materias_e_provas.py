@@ -1,3 +1,4 @@
+import matplotlib.dates as mdates
 import matplotlib.pyplot as plt
 import pandas as pd
 import seaborn as sns
@@ -57,6 +58,7 @@ resumo_tempo = (
     .agg(acertos=("acertou", "sum"), total=("acertou", "count"))
     .sort_values("data_exame")
 )
+resumo_tempo["data_exame"] = pd.to_datetime(resumo_tempo["data_exame"])
 resumo_tempo["acuracia_pct"] = (resumo_tempo["acertos"] / resumo_tempo["total"]) * 100
 
 fig_tmp, ax_tmp = plt.subplots(figsize=(9, 4))
@@ -83,6 +85,8 @@ for _, row in resumo_tempo.iterrows():
     )
 
 ax_tmp.axhline(50, color="#CC3311", linestyle="--", linewidth=1.2, label="Corte 50%")
+ax_tmp.xaxis.set_major_formatter(mdates.DateFormatter("%d/%m/%Y"))
+fig_tmp.autofmt_xdate()
 ax_tmp.set_title("Evolução da acurácia por data do exame (%)")
 ax_tmp.set_xlabel("Data do exame")
 ax_tmp.set_ylabel("Acurácia (%)")
@@ -99,9 +103,9 @@ if n_configs < 2:
     st.info("O mapa de calor modelo × matéria será exibido automaticamente quando houver 2 ou mais modelos/configurações avaliados.")
 else:
     pivot_acuracia = (
-        df.pivot_table(index="materia", columns="configuracao", values="acertou", aggfunc="mean") * 100
+        df.pivot_table(index="materia", columns="rotulo", values="acertou", aggfunc="mean") * 100
     )
-    pivot_contagem = df.pivot_table(index="materia", columns="configuracao", values="acertou", aggfunc="count")
+    pivot_contagem = df.pivot_table(index="materia", columns="rotulo", values="acertou", aggfunc="count")
     anotacoes = pivot_acuracia.copy().astype(str)
     for col in pivot_acuracia.columns:
         for idx in pivot_acuracia.index:
@@ -125,3 +129,4 @@ else:
     ax_hm.set_ylabel("Matéria")
     st.pyplot(fig_hm)
     plt.close(fig_hm)
+    
