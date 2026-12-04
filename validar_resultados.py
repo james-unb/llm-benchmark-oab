@@ -1,9 +1,10 @@
-"""Valida resultados OAB contra a base local ou versionada e o script local.
+"""Valida resultados OAB contra a base local ou versionada e o avaliador compatível.
 
 Exemplo: python validar_resultados.py resultados/resultados_modelo_prova47.csv
-Não baixa URLs nem executa modelos. Busca a base no histórico Git local.
+Não baixa URLs nem executa modelos. Busca versões no histórico Git local.
 """
 import argparse
+import ast
 import csv
 import hashlib
 import html
@@ -54,6 +55,15 @@ def ler_versao(caminho, esperado):
 
 
 CAMINHO_BASE = "dados/questoes_oab.csv"
+CAMINHO_AVALIADOR = "avaliar_oab.py"
+# Versão revisada usada pelos PRs #7, #16 e #17. Não aceitar scripts
+# históricos arbitrários apenas por estarem no Git.
+AVALIADORES_HISTORICOS_APROVADOS = frozenset({
+    "97433ce012f60a1fd59e69f14c10e6803d4c015e59a0d1f708872890fb7b9fb1",
+})
+# Regras efetivamente reutilizadas pelo validador e pela cobertura.
+CONSTANTES_VALIDACAO = {"PROMPT", "CAMPOS", "SEMENTE"}
+FUNCOES_VALIDACAO = {"gabarito_de", "carregar_questoes", "ler_letra"}
 
 
 def git_local(raiz, *args):
@@ -94,6 +104,72 @@ def resolver_base(caminho, esperado):
         return buscar_base_historica(RAIZ, head.stdout.decode("ascii").strip(), esperado)
     except OSError as erro:
         raise ValueError("Git indisponível para localizar a versão da base.") from erro
+
+
+def assinatura_validacao(bruto):
+    """Compara as definições relevantes sem importar ou executar código histórico."""
+    try:
+        arvore = ast.parse(bruto)
+    except (SyntaxError, ValueError) as erro:
+        raise ValueError("Avaliador histórico com sintaxe incompatível.") from erro
+    encontrados = {}
+    for no in arvore.body:
+        nomes = []
+        if isinstance(no, ast.FunctionDef) and no.name in FUNCOES_VALIDACAO:
+            nomes = [no.name]
+        elif isinstance(no, ast.Assign):
+            nomes = [alvo.id for alvo in no.targets
+                     if isinstance(alvo, ast.Name) and alvo.id in CONSTANTES_VALIDACAO]
+        for nome in nomes:
+            if nome in encontrados:
+                raise ValueError(f"Definição duplicada no avaliador: {nome}.")
+            encontrados[nome] = ast.dump(no, include_attributes=False)
+    if encontrados.keys() != CONSTANTES_VALIDACAO | FUNCOES_VALIDACAO:
+        raise ValueError("Avaliador sem todas as regras de validação esperadas.")
+    return encontrados
+
+
+def historico_aprovado(bruto):
+    """Aceita somente versões revisadas, inclusive sua representação LF/CRLF."""
+    lf = bruto.replace(b"\r\n", b"\n")
+    return any(sha256(b) in AVALIADORES_HISTORICOS_APROVADOS
+               for b in (bruto, lf, lf.replace(b"\n", b"\r\n")))
+
+
+@lru_cache(maxsize=8)
+def buscar_avaliador_historico(raiz, head, esperado):
+    historico = git_local(raiz, "log", "--full-history", "--format=%H", head,
+                          "--", CAMINHO_AVALIADOR)
+    if historico.returncode:
+        raise ValueError("Hash incompatível: não foi possível consultar o histórico do avaliador.")
+    for commit in historico.stdout.decode("ascii").splitlines():
+        blob = git_local(raiz, "show", f"{commit}:{CAMINHO_AVALIADOR}")
+        if blob.returncode:
+            continue
+        bruto = bytes_compativeis(blob.stdout, esperado)
+        if bruto is not None:
+            if not historico_aprovado(blob.stdout):
+                raise ValueError("Hash incompatível: versão histórica do avaliador não aprovada.")
+            return bruto, f"Git: {commit}"
+    raise ValueError("Hash incompatível: versão do avaliador não encontrada no histórico Git local.")
+
+
+def resolver_avaliador(esperado):
+    """Prefere o avaliador local; aceita histórico revisado com regras iguais."""
+    atual = Path(A.__file__).read_bytes()
+    if bytes_compativeis(atual, esperado) is not None:
+        return "Local"
+    try:
+        head = git_local(RAIZ, "rev-parse", "--verify", "HEAD")
+        if head.returncode:
+            raise ValueError("Hash incompatível: histórico Git do avaliador indisponível.")
+        antigo, origem = buscar_avaliador_historico(
+            RAIZ, head.stdout.decode("ascii").strip(), esperado)
+    except OSError as erro:
+        raise ValueError("Hash incompatível: Git indisponível para localizar o avaliador.") from erro
+    if assinatura_validacao(antigo) != assinatura_validacao(atual):
+        raise ValueError("Hash incompatível: regras da versão histórica do avaliador divergem.")
+    return origem
 
 
 def inteiro_positivo(v):
@@ -144,7 +220,7 @@ def chave(q):
 def validar(caminho, base, permitir_parcial=False):
     caminho, base = Path(caminho), Path(base)
     c = ler_config(caminho.with_suffix(".json"))
-    ler_versao(Path(A.__file__), c["sha256_script"])
+    origem_avaliador = resolver_avaliador(c["sha256_script"])
     if sha256(A.PROMPT.encode()) != c["sha256_prompt"]:
         raise ValueError("Hash do prompt incompatível.")
     bruto, origem_base = resolver_base(base, c["sha256_dados"])
@@ -215,7 +291,7 @@ def validar(caminho, base, permitir_parcial=False):
             "acuracia": acertos / n, "sem_letra": invalidas,
             "tempo_medio": sum(tempos) / n, "parcial": bool(ausentes),
             "modelo": c["modelo"], "provas": c["prova"], "gabarito": c["gabarito"],
-            "origem_base": origem_base}
+            "origem_base": origem_base, "origem_avaliador": origem_avaliador}
 
 
 def texto_md(valor):
@@ -264,6 +340,13 @@ def gerar_resumo(registros):
         for item in antigas:
             linhas.append(f"- {texto_md(item['arquivo'])}: "
                           f"{texto_md(item['resultado']['origem_base'])}")
+    antigos_avaliadores = [item for item in registros if "erro" not in item
+                          and item["resultado"].get("origem_avaliador", "Local") != "Local"]
+    if antigos_avaliadores:
+        linhas.extend(["", "### Avaliadores recuperados do histórico Git", ""])
+        for item in antigos_avaliadores:
+            linhas.append(f"- {texto_md(item['arquivo'])}: "
+                          f"{texto_md(item['resultado']['origem_avaliador'])}")
     if falhas:
         linhas.extend(["", "### Inconsistências", ""])
         for item in registros:
@@ -296,7 +379,7 @@ def main(argv=None):
             print(f"{status}: {caminho} | {r['respondidas']}/{r['esperadas']} questões | "
                   f"{r['acertos']} acertos | {r['acuracia']:.1%} | "
                   f"{r['sem_letra']} sem letra | {r['tempo_medio']:.2f} s/questão | "
-                  f"Base: {r['origem_base']}")
+                  f"Base: {r['origem_base']} | Avaliador: {r['origem_avaliador']}")
         except (OSError, ValueError, KeyError, TypeError, csv.Error) as e:
             falhou = True
             registros.append({"arquivo": str(caminho), "erro": str(e)})

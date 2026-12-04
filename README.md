@@ -31,7 +31,7 @@ uv run extensao baixar --exame-inicial 2010.2
 uv run extensao extrair
 ```
 
-Os caminhos são relativos à raiz do repositório: PDFs em `provas_oab/` e resultados em `dados/`. O OCR local é acionado quando a codificação do texto do PDF está corrompida; o RapidOCR pode baixar os modelos necessários na primeira execução.
+Os caminhos são relativos à raiz do repositório: PDFs em `provas_oab/` e resultados em `dados/`. O OCR local é acionado quando a codificação do texto do PDF está corrompida; o RapidOCR pode baixar os modelos necessários na primeira execução. Nos cadernos XV e XVI, a leitura por OCR percorre as duas colunas na ordem correta, pois a extração textual desses PDFs fragmenta palavras e mistura trechos. O parser também reconhece cabeçalhos retificados (por exemplo, `Questão 22*`) e números sem espaço (`Questão29`), além de remover cabeçalhos repetidos do caderno que poderiam cair no fim das alternativas.
 
 ## Dados entregues
 
@@ -41,7 +41,7 @@ Os artefatos gerados estão versionados em `dados/`:
 - `questoes_oab.sql`: schema, registros e view, compatíveis com SQLite;
 - `questoes_oab.csv`: CSV UTF-8 com BOM.
 
-Cada linha representa uma questão e inclui número e data do exame, tipo da prova (sempre 1), número da questão, matéria, enunciado, alternativas A–D, respostas preliminar e definitiva, `questao_extraida`, `gabarito_definitivo` e caminhos relativos dos PDFs fonte. Alternativa E não é armazenada. Valores sem fonte ou conteúdo permanecem vazios no CSV e `NULL` no SQLite/SQL.
+Cada linha representa uma questão e inclui número e data do exame, tipo da prova (sempre 1), número da questão, matéria, enunciado, alternativas A–D, respostas preliminar e definitiva, `questao_extraida`, `gabarito_definitivo` e caminhos relativos dos PDFs fonte. Alternativa E não é armazenada. Valores sem fonte ou conteúdo permanecem vazios no CSV e `NULL` no SQLite/SQL. `materia` fica vazia nos exames anteriores ao XVI porque a distribuição histórica não foi validada para receber a classificação automática usada nos cadernos posteriores; não é ausência do enunciado ou da questão.
 
 `resposta_definitiva` contém a resposta final ou `ANULADA`. `gabarito_definitivo` é `true` quando uma fonte oficial confirma a resposta definitiva e `false` quando não há gabarito definitivo separado confirmado. Em edições em que todos os recursos foram indeferidos, a banca manteve o preliminar e não publicou um arquivo definitivo separado: nesses casos, a resposta preliminar continua preenchida, enquanto `resposta_definitiva` e `fonte_gabarito_definitivo` ficam vazias e `gabarito_definitivo` fica `false`. Esse vazio é esperado e não indica falha de coleta de um arquivo existente. Quando comunicado oficial confirma que o preliminar foi mantido integralmente, ele também é registrado como resposta definitiva.
 
@@ -171,7 +171,15 @@ Se a base padrão (`dados/questoes_oab.csv`) não corresponder ao SHA-256 regist
 
 O GitHub Actions já baixa o histórico completo (`fetch-depth: 0`). Localmente, se necessário, atualize a revisão do repositório e seu histórico; em clones rasos, pode ser necessário `git fetch --unshallow`. Uma base externa informada por `--base` precisa corresponder diretamente ao hash registrado. O validador não baixa URLs nem executa código de commits anteriores.
 
-O suporte é restrito a versões anteriores da **base**: os hashes do avaliador e do prompt ainda precisam corresponder às versões locais. Se a base não puder ser localizada, a validação de um novo resultado falha e o relatório de cobertura indica a incompatibilidade.
+Se a base não puder ser localizada, a validação de um novo resultado falha e o relatório de cobertura indica a incompatibilidade.
+
+### Validação de versões anteriores do avaliador
+
+Se o SHA-256 do avaliador não corresponder ao arquivo local, o validador procura a versão exata de `avaliar_oab.py` em commits alcançáveis pelo HEAD local, considerando diferenças LF/CRLF. Somente versões explicitamente revisadas e registradas em `AVALIADORES_HISTORICOS_APROVADOS` são aceitas. A primeira versão reconhecida é a utilizada nas avaliações dos PRs #7, #16 e #17.
+
+Antes de reutilizar as regras locais de validação, o script compara estruturalmente as definições de `PROMPT`, `CAMPOS`, `SEMENTE`, `gabarito_de`, `carregar_questoes` e `ler_letra` nas duas versões. Nenhum código histórico é importado ou executado. Se as definições divergirem, o hash não for conhecido ou a revisão não estiver disponível, a validação continua falhando. O hash do prompt também precisa corresponder. Mudanças futuras nas regras exigem revisão explícita e, quando necessário, um adaptador próprio.
+
+O relatório informa a origem do avaliador e mantém grupos separados por hash, mesmo quando as regras de validação são compatíveis. Não altere os hashes dos JSONs antigos para adequá-los ao código atual.
 
 Para acompanhar o progresso sem executar comandos, consulte [Testes automatizados no GitHub Actions](https://github.com/james-unb/llm-benchmark-oab/actions/workflows/tests.yml), abra a execução mais recente da branch `main` e veja a seção de cobertura no Summary.
 
@@ -193,3 +201,30 @@ python validar_base.py --comparar-ref main --resumo qualidade_base.md
 ```
 
 Use `--pasta` para auditar outra pasta com os três arquivos `questoes_oab.csv`, `questoes_oab.sql` e `questoes_oab.sqlite`. O argumento `--resumo` acrescenta o relatório ao arquivo indicado.
+
+### Comparação entre versões da base
+
+O script `comparar_bases.py` identifica alterações entre duas versões da base de questões disponíveis no histórico Git, sem restaurar arquivos ou executar modelos de linguagem.
+
+A comparação é realizada pela chave composta por número do exame e número da questão, considerando:
+
+- Alterações nos enunciados e nas alternativas A–D;
+- Diferenças exclusivamente relacionadas a espaços em branco;
+- Mudanças de gabarito e de sua fonte;
+- Questões que passaram a ser elegíveis;
+- Questões que deixaram de ser elegíveis;
+- Recomendações de avaliação, reavaliação ou recálculo dos resultados.
+
+Exemplo de execução:
+
+```bash
+python comparar_bases.py --antes 5fdfceec --depois fa69c80 --gabarito preliminar --saida comparacao.csv
+```
+
+Utilize `--gabarito definitivo` para considerar somente questões com gabarito definitivo.
+
+O script apresenta um resumo em JSON no terminal e gera um CSV detalhado das alterações identificadas.
+
+A comparação textual utiliza o conteúdo individual dos campos, independentemente da diferença de comprimento. As recomendações são conservadoras e não representam uma certificação de alterações semânticas, devendo ser complementadas por revisão humana quando necessário.
+
+A execução não realiza chamadas a modelos de linguagem nem modifica a base de dados.
