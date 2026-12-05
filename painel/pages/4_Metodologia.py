@@ -5,6 +5,7 @@ from dados import carregar_respostas, total_elegiveis
 st.title("Metodologia")
 
 elegiveis = f"{total_elegiveis():,}".replace(",", ".")
+elegiveis_preliminar = f"{total_elegiveis('preliminar'):,}".replace(",", ".")
 
 # 1 ---------------------------------------------------------------------
 st.header("De onde vêm os dados")
@@ -25,15 +26,18 @@ adicionada à pasta, ela aparece no painel sem nenhuma mudança no código.
 st.header("Quais questões entram")
 st.markdown(
     f"""
-O painel considera **{elegiveis} questões elegíveis**. Uma questão é elegível
-quando:
+Uma questão é elegível quando:
 
 - o texto da questão foi extraído da prova;
 - as alternativas **A a D** estão preenchidas;
-- o **gabarito é o definitivo** (não o preliminar);
 - a questão **não foi anulada**;
 - ela não pertence às provas **2010.2 e 2010.3**, que ficam de fora porque
   tinham uma alternativa E e o painel trabalha com quatro alternativas.
+
+O total depende da **regra de gabarito** da rodada (campo `gabarito` do JSON):
+são **{elegiveis} questões** com gabarito definitivo e **{elegiveis_preliminar}**
+quando a rodada aceita também o gabarito preliminar. A cobertura de cada
+rodada usa o total da sua regra.
 
 Rodadas com configurações diferentes (temperatura, regra de gabarito) **nunca
 são somadas**: cada configuração aparece separada nos gráficos.
@@ -60,8 +64,10 @@ st.markdown(
 st.header("Limitações")
 st.markdown(
     """
-- Por enquanto há **poucos modelos e poucas provas** avaliados, então as
-  comparações ainda são limitadas.
+- As comparações valem só para os **modelos já avaliados** (lista em
+  "Rodadas carregadas", abaixo).
+- As rodadas completas usam **gabarito preliminar** quando não há definitivo;
+  por isso não são somadas às rodadas de gabarito definitivo.
 - A **matéria está vazia** nas questões anteriores ao exame XVI; elas
   aparecem como "Sem matéria".
 - Cada matéria tem de **2 a 8 questões por prova**, o que torna a acurácia

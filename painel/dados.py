@@ -1,12 +1,11 @@
 """Carregamento e preparo dos dados do painel (Victor de Freitas).
 
 Funções usadas pelas páginas: carregar_respostas(), total_elegiveis(),
-cores() e pct().
+elegiveis_para(), cores() e pct().
 """
 import json
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 import seaborn as sns
 import streamlit as st
@@ -76,6 +75,8 @@ def ler_rodadas():
             f"max_tokens {config.get('max_tokens', '?')} | "
             f"gabarito {config.get('gabarito', '?')}"
         )
+        # Regra de gabarito da rodada: define o denominador da cobertura.
+        df["regra_gabarito"] = str(config.get("gabarito") or "definitivo")
         df["arquivo"] = csv.name
         partes.append(df)
 
@@ -150,12 +151,31 @@ def carregar_respostas():
         "Sem matéria"
     df["sem_letra"] = ~_preenchida(df["resposta_modelo"])
 
-    # rotulo: nome do modelo, ou a configuração completa se o mesmo
-    # modelo tiver mais de uma configuração.
-    varias = df.groupby("modelo")["configuracao"].transform("nunique") > 1
-    df["rotulo"] = np.where(varias, df["configuracao"], df["modelo"])
+    # rotulo: nome do modelo; se o mesmo modelo tiver mais de uma
+    # configuração, entra entre parênteses só o que muda entre elas
+    # (ex.: "gemma4:12b-nvfp4 (gabarito preliminar)").
+    df["rotulo"] = df["modelo"]
+    for modelo, grupo in df.groupby("modelo"):
+        configs = grupo["configuracao"].unique()
+        if len(configs) < 2:
+            continue
+        partes = {c: c.split(" | ")[1:] for c in configs}
+        comuns = set.intersection(*(set(p) for p in partes.values()))
+        for config, campos in partes.items():
+            diferenca = ", ".join(c for c in campos if c not in comuns)
+            df.loc[df["configuracao"] == config, "rotulo"] = \
+                f"{modelo} ({diferenca})"
 
     return df, avisos
+
+
+def elegiveis_para(df):
+    """Denominador da cobertura para as rodadas de df: com alguma rodada
+    de gabarito preliminar, valem as questões com gabarito preliminar;
+    senão, só as de gabarito definitivo."""
+    if not df.empty and (df["regra_gabarito"] == "preliminar").any():
+        return total_elegiveis("preliminar")
+    return total_elegiveis("definitivo")
 
 
 @st.cache_data(ttl=600)

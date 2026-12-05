@@ -96,9 +96,20 @@ else:
 st.subheader("Tempo de resposta")
 mapa_cores = cores()
 
+varios_modelos = df["rotulo"].nunique() > 1
+# Eixo cortado no percentil 99: poucas respostas muito lentas achatariam
+# o resto do gráfico.
+limite = df["segundos"].quantile(0.99)
+limite_txt = f"{limite:.1f}".replace(".", ",")
+st.caption(f"Eixo do tempo cortado em {limite_txt} s (99% das respostas); "
+           "o boxplot não mostra os pontos extremos.")
+
 fig, ax = plt.subplots(figsize=(8, 4))
-sns.histplot(data=df, x="segundos", hue="rotulo", bins=30,
-             palette=mapa_cores, ax=ax)
+sns.histplot(data=df[df["segundos"] <= limite], x="segundos", hue="rotulo",
+             bins=30, palette=mapa_cores,
+             # Com vários modelos, só o contorno: barras cheias se escondem.
+             element="step" if varios_modelos else "bars",
+             fill=not varios_modelos, ax=ax)
 ax.set_title("Distribuição do tempo de resposta")
 ax.set_xlabel("Segundos")
 ax.set_ylabel("Questões")
@@ -111,7 +122,8 @@ plt.close(fig)
 tempos = df.assign(resultado=df["acertou"].map({1: "Acertou", 0: "Errou"}))
 fig, ax = plt.subplots(figsize=(8, 4))
 sns.boxplot(data=tempos, x="resultado", y="segundos",
-            order=["Acertou", "Errou"], color="#88CCEE", ax=ax)
+            order=["Acertou", "Errou"], color="#88CCEE",
+            showfliers=False, ax=ax)
 ax.set_title("Tempo nas questões acertadas e erradas")
 ax.set_xlabel("")
 ax.set_ylabel("Segundos")
