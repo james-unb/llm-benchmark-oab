@@ -186,6 +186,16 @@ Antes de reutilizar as regras locais de validação, o script compara estrutural
 
 O relatório informa a origem do avaliador e mantém grupos separados por hash, mesmo quando as regras de validação são compatíveis. Não altere os hashes dos JSONs antigos para adequá-los ao código atual.
 
+### Validação de avaliações por lista
+
+Para reconstruir a seleção sem depender do arquivo CSV original, o JSON de uma rodada por lista deve registrar `questoes` (caminho informativo), `questoes_selecionadas` (pares de strings `[numero_exame, numero_questao]` solicitados, antes dos filtros) e `sha256_selecao`. Esse contrato corresponde ao avaliador integrado no PR #15.
+
+O hash é o SHA-256 do JSON compacto UTF-8 dos pares normalizados (espaços externos removidos, chaves únicas e ordem lexicográfica), sem quebra de linha final. A função `selecao_questoes.hash_selecao(chaves)` implementa essa regra. O hash verifica consistência, não autentica a origem dos resultados. JSONs sem lista continuam válidos; apenas o caminho, sem chaves e hash, não é suficiente.
+
+A seleção esperada segue a ordem do avaliador: elegibilidade e embaralhamento, filtro de prova, filtro de lista, limite. Questões inelegíveis, inexistentes ou fora das provas escolhidas são contabilizadas como puladas antes do limite. Uma lista sem questão elegível não é aceita. Uma rodada completa por lista não é uma rodada interrompida; questões esperadas ausentes exigem `--permitir-parcial`, e respostas fora da seleção são sempre rejeitadas.
+
+O relatório de cobertura mantém o denominador da base elegível inteira e une apenas resultados do mesmo protocolo (incluindo o hash do avaliador). Listas diferentes não criam grupos por si mesmas. Sobreposições continuam sendo sinalizadas, sem duplicar a cobertura ou calcular acurácia agregada ambígua.
+
 Para acompanhar o progresso sem executar comandos, consulte [Testes automatizados no GitHub Actions](https://github.com/james-unb/llm-benchmark-oab/actions/workflows/tests.yml), abra a execução mais recente da branch `main` e veja a seção de cobertura no Summary.
 
 ### Integridade e qualidade da base OAB

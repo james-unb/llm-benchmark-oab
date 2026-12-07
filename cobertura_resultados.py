@@ -13,8 +13,8 @@ def ordem(chave):
 
 
 def identidade(config):
-    # Prova, limite e caminho dos dados definem a seleção, não o protocolo.
-    return tuple(config[k] for k in A.CONFIG_QUE_TRAVA)
+    # Prova, limite e lista definem a seleção, não o protocolo.
+    return tuple(config[k] for k in V.CONFIG_PROTOCOLO)
 
 
 def descobrir(pasta):
@@ -50,9 +50,11 @@ def consolidar(pasta, base):
                 grupos[id_grupo] = {'config': config, 'elegiveis': elegiveis,
                                     'ocorrencias': defaultdict(dict), 'arquivos': [],
                                     'origem_base': origem_base,
-                                    'origem_avaliador': validacao['origem_avaliador']}
+                                    'origem_avaliador': validacao['origem_avaliador'],
+                                    'rodadas_lista': 0}
             grupo = grupos[id_grupo]
             grupo['arquivos'].append(nome)
+            grupo['rodadas_lista'] += int(validacao['selecao_por_lista'])
             for linha in linhas:
                 grupo['ocorrencias'][V.chave(linha)][nome] = linha['acertou']
         except (OSError, ValueError, KeyError, TypeError, OverflowError, csv.Error) as erro:
@@ -109,6 +111,9 @@ def gerar_relatorio(grupos, excluidos):
         for exame, feitas, esperadas in i['por_exame']:
             status = 'Concluído' if feitas == esperadas else 'Parcial' if feitas else 'Pendente'
             linhas.append(f'| {md(exame)} | {feitas} | {esperadas} | {status} |')
+        if grupo.get('rodadas_lista'):
+            linhas.extend(['', f"Rodadas por lista: {grupo['rodadas_lista']}. "
+                           "O denominador da cobertura continua sendo a base elegível inteira."])
         if repetidas:
             linhas.extend(['', '**Alerta: questões presentes em mais de um arquivo.**',
                            f"Questões com acertos divergentes: {i['divergentes']}. A cobertura conta cada questão apenas uma vez; a acurácia agregada é omitida.", ''])
