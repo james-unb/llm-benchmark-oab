@@ -183,6 +183,7 @@ numero_exame,numero_questao,motivo
 18,74,texto cortado ou alternativas do questionario
 18,77,texto cortado ou alternativas do questionario
 18,80,texto cortado ou alternativas do questionario
+19,21,enunciado ou alternativas com texto de outra questao na base anterior
 19,22,texto cortado ou alternativas do questionario
 19,80,texto cortado ou alternativas do questionario
 20,77,texto cortado ou alternativas do questionario
@@ -199,8 +200,10 @@ numero_exame,numero_questao,motivo
 25,75,texto cortado ou alternativas do questionario
 25,77,texto cortado ou alternativas do questionario
 25,80,texto cortado ou alternativas do questionario
+26,28,enunciado ou alternativas com texto de outra questao na base anterior
 26,29,texto cortado ou alternativas do questionario
 26,80,texto cortado ou alternativas do questionario
+27,28,enunciado ou alternativas com texto de outra questao na base anterior
 27,29,texto cortado ou alternativas do questionario
 27,80,texto cortado ou alternativas do questionario
 28,77,texto cortado ou alternativas do questionario
@@ -216,9 +219,14 @@ numero_exame,numero_questao,motivo
 34,80,texto cortado ou alternativas do questionario
 35,57,texto cortado ou alternativas do questionario
 35,58,texto cortado ou alternativas do questionario
+35,59,enunciado ou alternativas com texto de outra questao na base anterior
 35,69,texto cortado ou alternativas do questionario
 35,70,texto cortado ou alternativas do questionario
 35,71,texto cortado ou alternativas do questionario
+35,72,enunciado ou alternativas com texto de outra questao na base anterior
+35,73,enunciado ou alternativas com texto de outra questao na base anterior
+35,74,enunciado ou alternativas com texto de outra questao na base anterior
+35,77,nao extraida na base anterior (recuperada no PR #13)
 35,80,texto cortado ou alternativas do questionario
 36,80,texto cortado ou alternativas do questionario
 37,80,texto cortado ou alternativas do questionario
