@@ -69,6 +69,7 @@ uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --limite 20              # t
 uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M                          # prova inteira
 uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --prova 46 47            # só os exames XLVI e XLVII
 uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --gabarito preliminar    # inclui questões só com preliminar
+uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --questoes reavaliar/questoes_a_reavaliar.csv --gabarito preliminar
 uv run avaliar_oab.py --modelo google/gemma-4-26b-a4b-it --onde openrouter
 ```
 
@@ -76,6 +77,10 @@ uv run avaliar_oab.py --modelo google/gemma-4-26b-a4b-it --onde openrouter
 
 - `definitivo` (padrão): só questões com gabarito definitivo publicado (1.819 questões na base atual).
 - `preliminar`: usa o preliminar onde não há definitivo (3.485 questões, das quais 1.666 com preliminar). A base não registra se a banca manteve o preliminar, então cada linha do resultado traz `fonte_gabarito` (`definitivo` ou `preliminar`) e o resumo mostra quantas usaram o preliminar.
+
+**Rodar só uma lista de questões.** `--questoes ARQUIVO.csv` aceita um CSV com as colunas `numero_exame` e `numero_questao` e roda apenas essas questões; as que não têm gabarito válido na base são avisadas e puladas. Lista vazia, com questão repetida ou sem nenhuma questão válida é recusada. O arquivo de saída leva o nome da lista, e o `.json` da rodada registra o caminho da lista (`questoes`), os pares normalizados e ordenados (`questoes_selecionadas`) e o `sha256_selecao` deles. Numa retomada, se o conteúdo da lista mudou (mesmo com o mesmo nome de arquivo), o script recusa e pede outro `--saida`. O resumo da rodada indica que a seleção foi POR LISTA e que a acurácia vale só para ela.
+
+**Lista `reavaliar/questoes_a_reavaliar.csv` (seleção inicial).** Traz 243 questões que provavelmente precisam ser refeitas por quem rodou modelos antes do PR #13. Foi montada comparando a base antes e depois do #13, em três partes: (1) 162 questões cujo texto antigo era pelo menos 10% mais curto que o novo, ou que tinham as alternativas do questionário de satisfação; (2) as 73 questões restantes dos exames XV e XVI, cujo texto também foi reconstituído; (3) oito questões apontadas na auditoria da lista, que o corte de 10% não pegava: em sete delas (19/21, 26/28, 27/28, 35/59, 35/72, 35/73 e 35/74) o enunciado ou as alternativas da base anterior traziam texto de outra questão, sem que o texto antigo ficasse 10% mais curto, e a 35/77 não constava como extraída antes do #13. A coluna `motivo` do CSV diz de que parte cada questão veio. O corte de 10% só olha para texto antigo mais curto e é uma escolha provisória: a comparação completa entre as versões da base (`comparar_bases.py`, PR #18) marca bem mais questões com texto alterado, e a lista definitiva deve sair dessa comparação.
 
 **Dividir a prova.** Com `--prova`, cada pessoa roda só os exames combinados; cada divisão vai para um arquivo próprio. Exame pedido que não existe na base dá erro com a lista dos disponíveis.
 
