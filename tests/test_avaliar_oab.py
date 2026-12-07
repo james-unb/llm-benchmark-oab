@@ -145,6 +145,111 @@ class Validacao(unittest.TestCase):
                 contextlib.redirect_stderr(io.StringIO()):
             rodar(["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv"), "--prova", "99"])
 
+    def test_lista_de_questoes_roda_so_as_pedidas_e_avisa_as_puladas(self):
+        with tempfile.TemporaryDirectory() as t:
+            lista = Path(t) / "lista.csv"
+            lista.write_text("numero_exame,numero_questao\n46,2\n47,1\n", encoding="utf-8")  # 47/1 só tem preliminar
+            texto = rodar(["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv"),
+                           "--questoes", str(lista)])
+            linhas = ler_csv(Path(t) / "r.csv")
+        self.assertEqual([(x["numero_exame"], x["numero_questao"]) for x in linhas], [("46", "2")])
+        self.assertIn("1 das 2 questões da lista não entram", texto)
+
+    def lista(self, t, linhas, nome="lista.csv"):
+        p = Path(t) / nome
+        p.write_text("numero_exame,numero_questao\n" + "".join(f"{e},{q}\n" for e, q in linhas), encoding="utf-8")
+        return p
+
+    def test_lista_fica_registrada_no_json_com_hash(self):
+        with tempfile.TemporaryDirectory() as t:
+            lista = self.lista(t, [(" 46", "2 "), ("46", "1")])
+            rodar(["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv"),
+                   "--questoes", str(lista)])
+            config = json.loads((Path(t) / "r.json").read_text(encoding="utf-8"))
+        # Pares sem espaços, em ordem lexicográfica; hash do JSON compacto deles (mesma regra do validador).
+        self.assertEqual(config["questoes_selecionadas"], [["46", "1"], ["46", "2"]])
+        esperado = A.sha256(b'[["46","1"],["46","2"]]')
+        self.assertEqual(config["sha256_selecao"], esperado)
+
+    def test_rodada_sem_lista_nao_grava_selecao(self):
+        with tempfile.TemporaryDirectory() as t:
+            rodar(["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv")])
+            config = json.loads((Path(t) / "r.json").read_text(encoding="utf-8"))
+        self.assertNotIn("sha256_selecao", config)
+        self.assertNotIn("questoes_selecionadas", config)
+
+    def test_retoma_com_a_mesma_lista(self):
+        with tempfile.TemporaryDirectory() as t:
+            lista = self.lista(t, [("46", "1"), ("46", "2")])
+            args = ["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv"),
+                    "--questoes", str(lista)]
+            rodar(args + ["--limite", "1"])
+            texto = rodar(args)
+            linhas = ler_csv(Path(t) / "r.csv")
+        self.assertEqual(len(linhas), 2)
+        self.assertNotIn("PARCIAL", texto)
+
+    def test_recusa_retomada_com_lista_modificada_de_mesmo_nome(self):
+        with tempfile.TemporaryDirectory() as t:
+            lista = self.lista(t, [("46", "1")])
+            args = ["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv"),
+                    "--questoes", str(lista)]
+            rodar(args)
+            self.lista(t, [("46", "1"), ("46", "2")])  # mesmo arquivo, conteúdo novo
+            with self.assertRaises(SystemExit) as e:
+                rodar(args)
+            linhas = ler_csv(Path(t) / "r.csv")
+        self.assertIn("sha256_selecao", str(e.exception.code))
+        self.assertEqual(len(linhas), 1)
+
+    def test_recusa_retomar_rodada_sem_lista_usando_lista(self):
+        with tempfile.TemporaryDirectory() as t:
+            args = ["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv")]
+            rodar(args + ["--limite", "1"])
+            with self.assertRaises(SystemExit) as e:
+                rodar(args + ["--questoes", str(self.lista(t, [("46", "2")]))])
+        self.assertIn("sha256_selecao", str(e.exception.code))
+
+    def test_recusa_retomar_rodada_com_lista_sem_a_lista(self):
+        with tempfile.TemporaryDirectory() as t:
+            args = ["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv")]
+            rodar(args + ["--questoes", str(self.lista(t, [("46", "2")]))])
+            with self.assertRaises(SystemExit) as e:
+                rodar(args)
+        self.assertIn("sha256_selecao", str(e.exception.code))
+
+    def test_recusa_lista_com_questao_repetida(self):
+        with tempfile.TemporaryDirectory() as t:
+            lista = self.lista(t, [("46", "1"), ("46", " 1")])
+            with self.assertRaises(SystemExit) as e:
+                rodar(["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv"),
+                       "--questoes", str(lista)])
+        self.assertIn("repetidas", str(e.exception.code))
+
+    def test_recusa_lista_sem_as_colunas(self):
+        with tempfile.TemporaryDirectory() as t:
+            lista = Path(t) / "lista.csv"
+            lista.write_text("exame,questao\n46,1\n", encoding="utf-8")
+            with self.assertRaises(SystemExit) as e:
+                rodar(["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv"),
+                       "--questoes", str(lista)])
+        self.assertIn("numero_exame", str(e.exception.code))
+
+    def test_recusa_lista_sem_questao_valida(self):
+        with tempfile.TemporaryDirectory() as t, self.assertRaises(SystemExit), \
+                contextlib.redirect_stderr(io.StringIO()):
+            rodar(["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv"),
+                   "--questoes", str(self.lista(t, [("47", "1")]))])  # 47/1 só tem preliminar
+
+    def test_resumo_identifica_rodada_por_lista(self):
+        with tempfile.TemporaryDirectory() as t:
+            lista = self.lista(t, [("46", "1"), ("46", "2"), ("47", "1")])
+            texto = rodar(["--modelo", "m", "--dados", str(base(t)), "--saida", str(Path(t) / "r.csv"),
+                           "--questoes", str(lista)])
+        self.assertIn("Seleção POR LISTA", texto)
+        self.assertIn("3 questões na lista, 2 com gabarito válido", texto)
+        self.assertNotIn("PARCIAL", texto)
+
     def test_limite_zero(self):
         with tempfile.TemporaryDirectory() as t, self.assertRaises(SystemExit), \
                 contextlib.redirect_stderr(io.StringIO()):

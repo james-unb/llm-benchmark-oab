@@ -10,6 +10,7 @@ Exemplos:
     uv run avaliar_oab.py --modelo google/gemma-4-26b-a4b-it --onde openrouter
     uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --prova 46 47
     uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --gabarito preliminar
+    uv run avaliar_oab.py --modelo gemma4:e2b-it-q4_K_M --questoes refazer.csv
 """
 import argparse
 import csv
@@ -114,10 +115,44 @@ def ler_letra(texto):
     return m.group(1) if m else ""
 
 
+def ler_lista_de_questoes(caminho):
+    """Lê a lista (colunas numero_exame,numero_questao) e devolve os pares normalizados e ordenados.
+
+    Recusa lista vazia, chave repetida ou chave mal formada, para o hash da seleção ser inequívoco.
+    """
+    with open(caminho, encoding="utf-8-sig", newline="") as f:
+        leitor = csv.DictReader(f)
+        if not {"numero_exame", "numero_questao"} <= set(leitor.fieldnames or []):
+            sys.exit(f"{caminho}: a lista precisa das colunas numero_exame e numero_questao.")
+        pares = []
+        for n, r in enumerate(leitor, 2):
+            par = ((r["numero_exame"] or "").strip(), (r["numero_questao"] or "").strip())
+            if (not re.fullmatch(r"[1-9][0-9]*(?:\.[1-9][0-9]*)?", par[0])
+                    or not re.fullmatch(r"[1-9][0-9]*", par[1])):
+                sys.exit(f"{caminho}, linha {n}: questão inválida {par}.")
+            pares.append(par)
+    if not pares:
+        sys.exit(f"{caminho}: a lista não tem nenhuma questão.")
+    repetidas = sorted({x for x in pares if pares.count(x) > 1})
+    if repetidas:
+        sys.exit(f"{caminho}: questões repetidas na lista: {repetidas}.")
+    return sorted(pares)
+
+
+def hash_selecao(pares):
+    """SHA-256 do JSON compacto (UTF-8) dos pares ordenados, sem quebra de linha final.
+
+    Mesma regra de selecao_questoes.hash_selecao (PR #20), para o validador reconstruir a seleção.
+    """
+    canonico = json.dumps([list(x) for x in sorted(pares)], ensure_ascii=False, separators=(",", ":"))
+    return sha256(canonico.encode("utf-8"))
+
+
 def nome_saida(a):
     if a.saida:
         return Path(a.saida)
     sufixo = "_prova" + "-".join(a.prova) if a.prova else ""
+    sufixo += "_lista-" + Path(a.questoes).stem if a.questoes else ""
     sufixo += "" if a.gabarito == "definitivo" else "_gabarito-preliminar"
     return PASTA_RESULTADOS / ("resultados_" + re.sub(r"[^\w.-]", "_", a.modelo) + sufixo + ".csv")
 
@@ -131,8 +166,11 @@ def conferir_retomada(saida, config):
     if arq_config.exists():
         antiga = json.loads(arq_config.read_text(encoding="utf-8"))
         diferentes = [k for k in CONFIG_QUE_TRAVA if antiga.get(k) != config[k]]
+        # A lista pode mudar sem mudar de nome (e o nome do arquivo de saída vem dela): compara pelo conteúdo.
+        if antiga.get("sha256_selecao") != config.get("sha256_selecao"):
+            diferentes.append("sha256_selecao")
         if diferentes:
-            linhas = "\n".join(f"  {k}: antes {antiga.get(k)!r}, agora {config[k]!r}" for k in diferentes)
+            linhas = "\n".join(f"  {k}: antes {antiga.get(k)!r}, agora {config.get(k)!r}" for k in diferentes)
             sys.exit(f"A rodada em {saida} foi feita com outra configuração:\n{linhas}\n"
                      "As respostas antigas não valem para esta configuração. Use --saida com outro nome.")
     arq_config.write_text(json.dumps(config, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -144,6 +182,8 @@ def main(argv=None):
     p.add_argument("--onde", choices=["ollama", "openrouter"], default="ollama")
     p.add_argument("--limite", type=int, help="quantas questões rodar (vazio = todas)")
     p.add_argument("--prova", nargs="+", help="só estes exames, pelo numero_exame (ex.: --prova 46 47)")
+    p.add_argument("--questoes", help="CSV com as colunas numero_exame,numero_questao: roda só essas questões "
+                                      "(as que não tiverem gabarito válido na base são avisadas e puladas)")
     p.add_argument("--gabarito", choices=["definitivo", "preliminar"], default="definitivo",
                    help="definitivo: só questões com gabarito definitivo (padrão); "
                         "preliminar: usa o preliminar onde falta o definitivo, marcado no resultado")
@@ -164,15 +204,29 @@ def main(argv=None):
             p.error(f"exame(s) sem questões válidas nesta base: {', '.join(faltam)}. "
                     f"Disponíveis: {', '.join(sorted(existentes, key=lambda s: (len(s), s)))}")
         questoes = [q for q in questoes if q["numero_exame"] in a.prova]
+    pedidas = None
+    if a.questoes:
+        pedidas = ler_lista_de_questoes(a.questoes)
+        conjunto = set(pedidas)
+        questoes = [q for q in questoes if (q["numero_exame"], q["numero_questao"]) in conjunto]
+        if len(questoes) < len(pedidas):
+            print(f"Aviso: {len(pedidas) - len(questoes)} das {len(pedidas)} questões da lista não entram "
+                  f"(sem gabarito {a.gabarito} ou fora da prova escolhida) e foram puladas.")
+        if not questoes:
+            p.error(f"nenhuma questão da lista {a.questoes} tem gabarito {a.gabarito} válido nesta seleção")
     total_selecao = len(questoes)
     questoes = questoes[: a.limite]
 
     saida = nome_saida(a)
     saida.parent.mkdir(parents=True, exist_ok=True)
     config = {"modelo": a.modelo, "onde": a.onde, "temperatura": a.temperatura, "max_tokens": a.max_tokens,
-              "gabarito": a.gabarito, "prova": a.prova, "limite": a.limite, "dados": a.dados,
+              "gabarito": a.gabarito, "prova": a.prova, "questoes": a.questoes, "limite": a.limite, "dados": a.dados,
               "sha256_dados": sha_dados, "sha256_prompt": sha256(PROMPT.encode()), "semente": SEMENTE,
               "sha256_script": sha256(Path(__file__).read_bytes())}
+    if pedidas is not None:
+        # A lista inteira fica no JSON: o validador reconstrói a seleção sem precisar do CSV original.
+        config["questoes_selecionadas"] = [list(x) for x in pedidas]
+        config["sha256_selecao"] = hash_selecao(pedidas)
     conferir_retomada(saida, config)
 
     novo = not saida.exists()
@@ -188,7 +242,7 @@ def main(argv=None):
             raise
         print("\nLimite diário do OpenRouter atingido. Rode o mesmo comando amanhã para continuar.")
 
-    resumir(a, saida, questoes, total_selecao)
+    resumir(a, saida, questoes, total_selecao, pedidas)
 
 
 def responder(a, questoes, saida, feitas, novo):
@@ -222,7 +276,7 @@ def responder(a, questoes, saida, feitas, novo):
             print(f"{i}/{len(questoes)}  gabarito {q['gabarito']}  modelo {letra or '?'}  {segundos:.1f} s")
 
 
-def resumir(a, saida, questoes, total_selecao):
+def resumir(a, saida, questoes, total_selecao, pedidas=None):
     """Resume só as questões da seleção atual; avisa quando ela não é a prova inteira."""
     alvo = {(q["numero_exame"], q["numero_questao"]) for q in questoes}
     with open(saida, encoding="utf-8") as f:
@@ -235,6 +289,9 @@ def resumir(a, saida, questoes, total_selecao):
     acc = sum(int(x["acertou"]) for x in r) / n
     erro = 1.96 * math.sqrt(acc * (1 - acc) / n)
     print(f"\nModelo: {a.modelo}   gabarito: {a.gabarito}   exames: {' '.join(a.prova) if a.prova else 'todos'}")
+    if pedidas is not None:
+        print(f"Seleção POR LISTA: {a.questoes} ({len(pedidas)} questões na lista, {total_selecao} com gabarito "
+              f"válido). A acurácia abaixo vale só para essa lista, não para a prova inteira.")
     print(f"Questões respondidas: {n} de {len(questoes)} pedidas ({total_selecao} na seleção completa)")
     if n < total_selecao:
         print("Rodada PARCIAL: a acurácia abaixo vale só para as questões respondidas, não para a prova inteira.")
