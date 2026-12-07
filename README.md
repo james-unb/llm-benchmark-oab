@@ -186,9 +186,9 @@ Antes de reutilizar as regras locais de validação, o script compara estrutural
 
 O relatório informa a origem do avaliador e mantém grupos separados por hash, mesmo quando as regras de validação são compatíveis. Não altere os hashes dos JSONs antigos para adequá-los ao código atual.
 
-### Validação de avaliações por lista (contrato provisório)
+### Validação de avaliações por lista
 
-Para reconstruir a seleção sem depender do arquivo CSV original, o JSON de uma rodada por lista deve registrar `questoes` (caminho informativo), `questoes_selecionadas` (pares de strings `[numero_exame, numero_questao]` solicitados, antes dos filtros) e `sha256_selecao`. O contrato ainda precisa ser alinhado ao avaliador do PR #15.
+Para reconstruir a seleção sem depender do arquivo CSV original, o JSON de uma rodada por lista deve registrar `questoes` (caminho informativo), `questoes_selecionadas` (pares de strings `[numero_exame, numero_questao]` solicitados, antes dos filtros) e `sha256_selecao`. Esse contrato corresponde ao avaliador integrado no PR #15.
 
 O hash é o SHA-256 do JSON compacto UTF-8 dos pares normalizados (espaços externos removidos, chaves únicas e ordem lexicográfica), sem quebra de linha final. A função `selecao_questoes.hash_selecao(chaves)` implementa essa regra. O hash verifica consistência, não autentica a origem dos resultados. JSONs sem lista continuam válidos; apenas o caminho, sem chaves e hash, não é suficiente.
 

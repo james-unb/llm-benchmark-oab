@@ -1,4 +1,4 @@
-"""Contrato provisório de seleção por lista, sem acessar o CSV original."""
+"""Contrato de seleção por lista, sem acessar o CSV original."""
 import hashlib
 import json
 import re
